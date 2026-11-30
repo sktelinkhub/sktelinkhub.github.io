@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-01",
+ "issue": 2,
+ "range": "2026.11.30 ~ 12.01",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "Nomad eSIM, 가입자 500만 육박…아태 확대·멤버십·스포츠 제휴",
+   "score": 3,
+   "market": [
+    "LotusFlare의 여행 eSIM 브랜드 Nomad가 등록 이용자 약 500만 명에 다가섰다며 아시아·태평양을 다음 성장 축으로 삼겠다고 11월 30일 밝혔습니다. 2025년 말 300만 명 남짓이던 이용자가 1년 새 크게 늘었고, 2025년 1월~2026년 11월 신규 등록의 22% 이상이 아태 거주 여행자였습니다(호주 18%, 인도 10%, 일본·싱가포르·인도네시아 각 8%). 200여 개 목적지를 지원하며, Ookla 2026년 2분기 측정에서 50여 개 여행 eSIM 브랜드 중 다운로드 중간값이 가장 높았다고 내세웠습니다.",
+    "성장 수단은 요금 인하보다 결합과 락인입니다. 데이터 구매 포인트를 다음 요금제나 여행 보상으로 쓰는 5단계 멤버십을 운영하고, beIN SPORTS Asia와 호주오픈·싱가포르 그랑프리 현장 마케팅을 묶었습니다. 다만 보도자료 기반이라 매출·제휴 조건 같은 상업적 수치는 공개되지 않았습니다."
+   ],
+   "implications": [
+    "여행 eSIM 시장이 가격 경쟁에서 품질 지표(속도 측정)·멤버십 포인트·스포츠/미디어 제휴로 차별화하는 단계로 넘어가고 있어, 단순 데이터 상품만으로는 재구매를 붙잡기 어려워집니다.",
+    "Airalo의 영구 eSIM 전환, Holafly의 재판매 프로그램처럼 글로벌 브랜드가 '한 번 설치 후 충전'과 B2B 재판매로 고객 접점을 넓히고 있어, 국내 출국자 시장에도 이런 모델이 빠르게 들어올 수 있습니다.",
+    "SK텔링크는 로밍·eSIM 상품에 국제전화·알뜰폰 포인트를 연계한 멤버십이나 여행·스포츠 이벤트 제휴를 결합해 재구매율을 높이는 방안을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Nomad eSIM·LotusFlare",
+     "what": "11월 30일 등록 이용자가 약 500만 명에 이르렀다고 밝히고, 아태 신규 비중 22% 이상과 5단계 포인트 멤버십, beIN SPORTS Asia 제휴를 공개했습니다.",
+     "name": "The Arabian Post(Media OutReach Newswire)",
+     "url": "https://thearabianpost.com/nomad-esim-approaches-5-million-registered-users-as-asia-pacific-drives-its-next-phase-of-growth/"
+    },
+    {
+     "who": "Airalo",
+     "what": "약 3,000만 고객을 둔 Airalo가 11월 9일부터 12개월에 걸쳐 여행마다 새 eSIM을 까는 방식 대신 자체 망의 단일 eSIM에 요금제를 충전하는 구조로 전환하고 있습니다.",
+     "name": "Travolution",
+     "url": "https://www.travolution.com/en/mobility/airalo-moves-to-a-permanent-esim"
+    },
+    {
+     "who": "Holafly",
+     "what": "11월 23일 여행·IT 기업이 기업용 무제한 eSIM 요금제를 재판매해 마진을 얻는 'Holafly for Resellers'를 내놓고, 다계정 관리·정산 기능을 갖춘 리셀러 센터를 제공했습니다.",
+     "name": "GlobeNewswire",
+     "url": "https://globenewswire.com/news-release/2026/11/23/3408127/0/en/holafly-launches-reseller-program-to-help-businesses-turn-travel-esims-into-a-new-revenue-stream.html"
+    }
+   ],
+   "opportunity": "여행 eSIM에 멤버십·제휴 결합",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "항공·여행사, 스포츠·공연 이벤트 주최사, 카드사 포인트 제휴사",
+    "model": "eSIM 구매 포인트를 국제전화·알뜰폰 요금이나 제휴 혜택으로 쓰게 하는 멤버십 결합과, 기업 출장 고객 대상 재판매 마진 모델입니다.",
+    "next": "자사 eSIM 재구매율과 경쟁 브랜드 멤버십·재판매 조건을 비교해 결합 가능한 포인트 구조를 정리합니다."
+   },
+   "players": [
+    {
+     "name": "Nomad eSIM",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "LotusFlare",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "beIN SPORTS",
+     "role": "제휴",
+     "country": "카타르"
+    },
+    {
+     "name": "Airalo",
+     "role": "사례",
+     "country": "싱가포르"
+    },
+    {
+     "name": "Holafly",
+     "role": "사례",
+     "country": "스페인"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Arabian Post(Media OutReach Newswire)",
+     "url": "https://thearabianpost.com/nomad-esim-approaches-5-million-registered-users-as-asia-pacific-drives-its-next-phase-of-growth/"
+    },
+    {
+     "name": "Travolution",
+     "url": "https://www.travolution.com/en/mobility/airalo-moves-to-a-permanent-esim"
+    }
+   ],
+   "refs": [
+    {
+     "title": "KT, 외국인 '웰컴 요금제'에 하루 2시간 데이터 프리 혜택",
+     "name": "ZDNet Korea",
+     "url": "https://zdnet.co.kr/view/?no=20261130144906",
+     "note": "국내 체류 외국인 대상 요금 경쟁이 이동통신사까지 확산"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "베트남 Viettel, 스타링크 재판매 상용화…해상·기업 시장 겨냥",
+   "score": 3,
+   "market": [
+    "베트남 최대 통신사 Viettel이 Starlink Services Vietnam과 상업 계약을 맺고 스타링크 저궤도 위성 인터넷을 자사 광대역·4G·5G 상품과 함께 판매하기 시작했습니다. 2026년 2월 인허가, 9월 21일 SpaceX와 협약, 11월 16일 재판매 승인을 거쳐 상용화했으며, 국내 요금제와 함께 국제·해상 요금제도 제공합니다. 단말 가격은 약 930만 동, 월 요금은 159만 동부터이고 최대 400Mbps를 내세웁니다.",
+    "베트남은 2031년 1월까지 가입자 60만 명 한도의 시범 사업으로 스타링크를 허용했고, 가정의 약 85%가 이미 유선 광대역을 쓰는 만큼 Viettel은 어선·화물선·크루즈·해상 플랜트 같은 해상, 원격지 기업, 재난 백업 수요를 주 목표로 삼았습니다. 위성 사업자가 직판 대신 현지 1위 통신사를 유통·운영 파트너로 쓰는 구조입니다."
+   ],
+   "implications": [
+    "LEO 위성 인터넷 유통이 '위성사 직판'에서 '현지 통신사 재판매+지상망 결합'으로 자리 잡고 있어, 통신사의 역할은 영업·설치·운영과 지상망 이중화를 묶은 B2B 서비스 제공자로 바뀌고 있습니다.",
+    "주 타깃이 해상·원격지·재난 백업이라는 점은 한국과 같아, 동남아 항로를 오가는 국내 선사·어선 수요를 두고 현지 통신사와의 로밍·연동 협력 여지가 생깁니다.",
+    "SK텔링크는 해상 위성 서비스에 지상 LTE·국제 로밍을 결합한 이중화 패키지와, 해외 재판매 통신사와의 상호 공급 제휴를 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Viettel·Starlink",
+     "what": "11월 27일 상용 출시를 발표하고 국내·국제·해상 요금제를 내놓았으며, 해상·원격지 기업과 재난 백업을 주 고객으로 제시했습니다.",
+     "name": "Total Telecom",
+     "url": "https://totaltele.com/viettel-brings-starlink-broadband-to-vietnam/"
+    },
+    {
+     "who": "Telkom·Amazon Leo",
+     "what": "남아공 Telkom(Openserve)이 11월 Amazon Leo 공인 유통사가 되어 BCX·Telkom Business를 통해 광케이블·모바일·관리형 서비스와 묶어 광업·농업·물류·관광 등에 공급하기로 했습니다.",
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21154-telkom-signs-distribution-deal-with-amazon-leo-for-south-africa.html"
+    },
+    {
+     "who": "KT SAT·Skylo",
+     "what": "스타링크 국내 재판매에 이어 11월 Skylo 위성 IoT 국내 판매권을 확보해 해상·물류·원격 시설 모니터링 시장을 겨냥하고 있습니다.",
+     "name": "뉴스토마토",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1320121"
+    }
+   ],
+   "opportunity": "해상 위성+지상망 이중화 패키지",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "국내 선사·수산업체, 동남아 현지 통신사(위성 재판매 사업자)",
+    "model": "위성 인터넷과 연안 LTE·국제 로밍을 하나의 계약으로 묶은 월정액 관리형 서비스로, 장비 판매와 운영 수수료를 함께 얻는 구조입니다.",
+    "next": "동남아 항로 운항 선박 고객의 통신 이용 현황과 현지 위성 재판매 통신사 연동 가능성을 조사합니다."
+   },
+   "players": [
+    {
+     "name": "Viettel",
+     "role": "주체",
+     "country": "베트남"
+    },
+    {
+     "name": "Starlink",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Telkom",
+     "role": "사례",
+     "country": "남아공"
+    },
+    {
+     "name": "Amazon Leo",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "KT SAT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Skylo",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Total Telecom",
+     "url": "https://totaltele.com/viettel-brings-starlink-broadband-to-vietnam/"
+    },
+    {
+     "name": "VietnamNet",
+     "url": "https://vietnamnet.vn/en/viettel-officially-launches-starlink-satellite-internet-in-vietnam-2579136.html"
+    }
+   ],
+   "refs": [
+    {
+     "title": "독일군, Telesat Lightspeed 용량 임시 임차 협상",
+     "name": "SpaceQ",
+     "url": "https://spaceq.ca/telesat-bundeswehr-interim-lightspeed-deal/",
+     "note": "스타링크 대안을 찾는 정부 수요가 LEO 용량 선구매로 이어지는 흐름(계약 미체결)"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "headline": "과기정통부, 풀MVNO 제도안 행정예고…대역폭 도매·접속 180일",
+   "score": 4,
+   "market": [
+    "과학기술정보통신부가 11월 30일 알뜰폰이 자체 설비로 '홀로서기'할 수 있도록 하는 전기통신사업법 시행령 개정안과 도매제공 조건 고시안을 행정예고했습니다. 빌링·요금산정·가입자 인증 중 하나 이상을 갖춘 부분 MVNO와 교환·접속 설비까지 갖춘 풀MVNO를 구분하고(자본금 30억 원 이상, 단순 재판매 10억 원, IoT 데이터 전용 3억 원), 풀MVNO에는 일정 망 용량을 미리 사는 대역폭 기반 도매 대가를 적용합니다. 상호접속은 협정 후 180일 안에 완료해야 하고, 통신사는 고시 시행 3개월 안에 설비별 이용료·최소 이용료·용량 구매 단위를 공개해야 합니다.",
+    "음성·데이터·문자 결합 요금제와 부가서비스도 의무 도매 대상에 포함되고, 재판매 사업자는 통신사 사전 동의 없이 서면 통보만으로 다른 알뜰폰에 재판매할 수 있게 됩니다. 의견 수렴 기한은 고시 12월 21일, 시행령 2027년 1월 11일입니다. 같은 날 국회에는 통신3사 자회사 알뜰폰 점유율을 50%로 묶는 법안도 발의돼, 알뜰폰 경쟁의 축이 '요금 재판매'에서 '설비 보유와 자체 상품 설계'로 옮겨 갈 가능성이 커졌습니다."
+   ],
+   "implications": [
+    "대역폭 단위 도매와 접속 기한 의무화로 자체 코어·빌링을 가진 사업자가 데이터 무제한·IoT·결합 상품을 직접 설계할 여지가 커지며, 단순 재판매 사업자와의 원가·상품 격차가 벌어질 수 있습니다.",
+    "통신사 계열 알뜰폰 점유율 규제 법안이 함께 논의되는 만큼, 계열 사업자는 가입자 확대보다 ARPU·부가서비스·B2B·IoT 회선처럼 규제 영향이 작은 영역으로 성장 축을 옮길 필요가 있습니다.",
+    "SK텔링크는 부분·풀MVNO 전환 시 비용과 상품 자유도를 비교하고, 확보한 설비를 중소 알뜰폰에 재판매하는 MVNE 사업 가능성을 함께 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Uniden·Optus",
+     "what": "호주 가전업체 Uniden이 Optus망 알뜰폰을 12월 1일 출시하며 월 8호주달러부터의 선불 요금제와 자사 블랙박스·보안카메라용 데이터 전용 요금제를 내놓아 기기 판매와 회선을 묶었습니다.",
+     "name": "EFTM",
+     "url": "https://eftm.com/2026/11/uniden-mobile-debuts-prepaid-4g-data-only-and-5g-phone-plans-down-under-284205"
+    },
+    {
+     "who": "Revolut·Vodafone",
+     "what": "핀테크 Revolut이 11월 아일랜드에서 Vodafone망 5G 무약정 요금제를 앱 내 eSIM 개통으로 출시하고, 카드 결제로 쌓은 포인트로 통신비를 낼 수 있게 했습니다.",
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1109/1598466-revolut-phone-market/"
+    },
+    {
+     "who": "Air New Zealand·One NZ",
+     "what": "11월 항공사 Air New Zealand가 One NZ와 손잡고 140여 개 목적지 여행 eSIM과 국내 선불 요금제를 함께 내놓았습니다.",
+     "name": "TelcoNews NZ",
+     "url": "https://telconews.co.nz/story/air-new-zealand-launches-mobile-service-with-one-nz"
+    }
+   ],
+   "opportunity": "부분·풀MVNO 설비 기반 상품·MVNE",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "코어·빌링 솔루션 기업, 자체 설비가 없는 중소 알뜰폰, IoT 단말 제조사",
+    "model": "대역폭 기반 도매로 데이터·IoT 상품을 자체 설계하고, 확보한 설비를 중소 알뜰폰에 MVNE 형태로 제공해 플랫폼 수수료를 얻는 구조입니다.",
+    "next": "고시안의 대역폭 도매 산정 방식과 설비 요건을 바탕으로 부분 MVNO 전환 비용·효과를 시산하고 의견 제출(12월 21일) 여부를 검토합니다."
+   },
+   "players": [
+    {
+     "name": "Uniden",
+     "role": "사례",
+     "country": "호주"
+    },
+    {
+     "name": "Optus",
+     "role": "사례",
+     "country": "호주"
+    },
+    {
+     "name": "Revolut",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Vodafone",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Air New Zealand",
+     "role": "사례",
+     "country": "뉴질랜드"
+    },
+    {
+     "name": "One NZ",
+     "role": "사례",
+     "country": "뉴질랜드"
+    }
+   ],
+   "sources": [
+    {
+     "name": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026113017504928033"
+    },
+    {
+     "name": "아주경제",
+     "url": "https://www.ajunews.com/view/20261130135324965"
+    }
+   ],
+   "refs": [
+    {
+     "title": "통신3사 자회사 알뜰폰 점유율 50% 제한 법안 발의",
+     "name": "아주경제",
+     "url": "https://www.ajunews.com/view/20261130135324965",
+     "note": "휴대폰 회선만 산정, 초과 시 신규 모집 중단; 계열 알뜰폰 가입자는 6월 기준 492만 명(47%)"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "headline": "티머니, IPX와 '레니니' 봉제인형 교통카드…편의점 예약판매",
+   "score": 2,
+   "market": [
+    "티머니가 IPX(옛 라인프렌즈)의 캐릭터 '레니니'를 봉제인형 형태로 만든 교통카드를 11월 30일 공개하고 12월 6일까지 GS25·CU·세븐일레븐에서 예약 판매에 들어갔습니다. 가격은 2만 5천 원이며, 다리를 접어 벨크로로 고정하고 고리로 가방·벨트에 걸 수 있게 만들었습니다. 12월 21일부터는 스토리웨이와 티머니 온라인숍에서 일반 판매합니다.",
+    "11월 말 미피 카드에 이어 캐릭터 IP와 굿즈 형태를 결합한 한정 교통카드를 연이어 내놓으며, 교통카드를 결제 수단이자 수집형 상품으로 파는 전략을 이어 가고 있습니다. 편의점 예약 판매로 재고 부담을 줄이고 수요를 미리 확인하는 방식도 함께 쓰고 있습니다."
+   ],
+   "implications": [
+    "교통카드의 가치가 충전 기능보다 캐릭터 IP·형태(인형·키링)에서 나오면서 카드 단가를 2만 원대까지 끌어올리는 고부가 굿즈 시장이 형성되고 있습니다.",
+    "편의점 예약 판매와 외국인 전용 카드(신세계면세점), 외국인 특화 모두의카드(한패스, 2027년 2월) 등 유통·고객군별 결합 상품이 늘어나 카드 사업자에게는 IP·유통 제휴 역량이 중요해집니다.",
+    "SK텔링크 Smart Card 사업은 방한객용 eSIM·교통카드 결합이나 캐릭터 IP 한정판처럼 통신 상품과 카드를 묶은 기획 상품을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "티머니·IPX",
+     "what": "11월 30일 레니니 봉제인형 교통카드를 2만 5천 원에 편의점 3사 예약 판매(12월 6일까지)로 내놓고 12월 21일 일반 판매에 들어갑니다.",
+     "name": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=785819"
+    },
+    {
+     "who": "신세계면세점·티머니",
+     "what": "11월 29일 공항철도 전용 외국인 티머니를 1만 5천 원(1만 원 선충전)에 판매하고 면세점 멤버십·쇼핑지원금을 결합했다고 밝혔습니다.",
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/industry/distribution/6369357"
+    },
+    {
+     "who": "한패스·카카오뱅크",
+     "what": "12월 1일부터 13~18세도 모두의카드를 쓸 수 있게 된 데 이어, 2027년 2월부터 한패스의 국내 체류 외국인용, 카카오뱅크의 청소년용 특화 카드가 발급될 예정입니다.",
+     "name": "세계일보",
+     "url": "https://www.segye.com/newsView/20261125507329"
+    }
+   ],
+   "opportunity": "통신 상품 결합 기획 교통카드",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "캐릭터 IP 보유사, 편의점·면세점 유통사, 외국인 대상 송금·핀테크 기업",
+    "model": "교통카드에 eSIM·국제전화 혜택이나 캐릭터 굿즈를 묶은 한정 기획 상품을 예약 판매하고, 카드 판매 마진과 통신 가입 전환을 함께 노리는 구조입니다.",
+    "next": "캐릭터·외국인 특화 교통카드의 판매 채널과 가격대를 정리하고, 자사 통신 상품과 묶을 수 있는 IP·유통 후보를 추립니다."
+   },
+   "players": [
+    {
+     "name": "티머니",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "IPX",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "신세계면세점",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "한패스",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "카카오뱅크",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=785819"
+    }
+   ],
+   "refs": [
+    {
+     "title": "모두의카드, 12월부터 청소년 이용 확대",
+     "name": "세계일보",
+     "url": "https://www.segye.com/newsView/20261125507329",
+     "note": "2027년 2월 외국인·청소년·청년 특화 카드 추가"
+    }
+   ],
+   "follows": [
+    "2026-11-25-54"
+   ]
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "SKT, 5G SA 슬라이싱 무료 체험…'품질 등급' 요금 실험 시작",
+   "score": 3,
+   "market": [
+    "SK텔레콤이 12월 1일 5G SA를 상용화하며 고객 1만 명 대상 네트워크 슬라이싱 무료 체험(2027년 2월 28일까지)과 제조·물리 AI·산업안전·공공 4개 분야 B2B 실증을 시작했습니다. 체험은 무제한 또는 월 100GB 이상 요금제 가입자를 대상으로 혼잡한 도심·출퇴근 지하철에서 품질을 측정하고, B2B는 SK하이닉스 팹, OMRON 물류 로봇, SK인천석유화학 사족보행 로봇, 건설 현장 AI CCTV 등에 적용합니다.",
+    "데이터 양이 아니라 혼잡 시 품질·우선순위를 파는 상품의 첫 단계입니다. 해외에서는 Singtel이 속도 등급 3단계 요금제를, 영국 EE가 월 5파운드를 더 받는 슬라이싱 요금제를 운영하고 있지만, 국내 3사는 아직 SA·슬라이싱 전용 요금제 계획이 없으며 출시하려면 과기정통부와 협의가 필요합니다."
+   ],
+   "implications": [
+    "통신 수익모델이 '데이터 용량'에서 '품질 보장·우선 접속' 과금으로 넓어질 수 있어, 방송 중계·물류 로봇·공공 안전처럼 품질을 돈으로 사는 업종이 새 고객군이 됩니다.",
+    "SA·슬라이싱이 알뜰폰에 도매로 제공되지 않으면 품질 등급 상품 경쟁에서 알뜰폰이 밀릴 수 있어, 신규 망 기능의 도매 범위가 차기 도매 협상의 핵심 의제가 될 가능성이 있습니다.",
+    "SK텔링크는 위성·LTE 이중화와 슬라이싱을 묶은 기업용 '품질 보장 회선'이나 행사·중계용 단기 상품처럼 B2B 결합 상품 가능성을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "SK텔레콤",
+     "what": "12월 1일 SA·VoNR 상용화와 함께 슬라이싱 무료 체험 1만 명을 모집하고 SK하이닉스·OMRON 등과 산업 현장 실증을 시작했습니다.",
+     "name": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2654550"
+    },
+    {
+     "who": "Singtel",
+     "what": "혼잡 시 최대 2배(중간 등급)·4배(프리미엄) 빠른 속도를 보장하는 3단계 속도 등급 요금제를 운영하고 있습니다.",
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261130000794"
+    },
+    {
+     "who": "EE",
+     "what": "영국 EE는 기존 요금에 월 5파운드를 더 받는 슬라이싱 요금제를 내놓아 품질 과금을 상품화했습니다.",
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261130000794"
+    }
+   ],
+   "opportunity": "기업용 품질 보장 회선 결합 상품",
+   "opp_detail": {
+    "target": "알뜰폰·위성",
+    "partner": "방송·행사 중계사, 물류·제조 로봇 운영사, 공공 안전 기관 납품 사업자",
+    "model": "슬라이싱 회선(도매 제공 시)과 위성·LTE 백업을 묶은 월정액 또는 단기 이벤트형 품질 보장 상품으로, 일반 회선보다 높은 단가를 받는 구조입니다.",
+    "next": "SA·슬라이싱 도매 제공 계획을 통신사와 확인하고, 품질 보장 수요가 큰 B2B 업종 후보를 정리합니다."
+   },
+   "players": [
+    {
+     "name": "SK텔레콤",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "SK하이닉스",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "OMRON",
+     "role": "제휴",
+     "country": "일본"
+    },
+    {
+     "name": "Singtel",
+     "role": "사례",
+     "country": "싱가포르"
+    },
+    {
+     "name": "EE",
+     "role": "사례",
+     "country": "영국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2654550"
+    },
+    {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261130000794"
+    }
+   ],
+   "refs": [
+    {
+     "title": "아고다·CJ올리브영, 방한객 K-뷰티 쇼핑 제휴",
+     "name": "뉴스플릭스",
+     "url": "https://www.newsflix.co.kr/news/articleView.html?idxno=33376",
+     "note": "여행 예약 플랫폼과 리테일의 인바운드 결합(12월 14일~1월 30일 체크인)"
+    }
+   ],
+   "follows": [
+    "2026-11-30-53"
+   ]
+  }
+ ]
+}
