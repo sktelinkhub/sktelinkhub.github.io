@@ -98,6 +98,45 @@ def issue_body(d, R, all_keys=True):
     return signal_box(d["items"], R) + f'<div class="bz-grid">{"".join(cards)}</div>'
 
 
+def list_row(it, B, show_theme):
+    hay = " ".join([it["headline"], it["theme"], summary_of(it), it["opportunity"], case_text(it)] + it["implications"]
+                   + [str(v) for v in it["opp_detail"].values()]).lower()
+    opp = f'<p class="bz-opp"><b>잠재 기회</b>{E(it["opportunity"])}</p>' if it["opportunity"] else ""
+    return (f'<li data-q="{E(hay)}"><span class="d">{B.short(it["idate"])}</span><div>'
+            f'<div class="bz-meta">{"<span class=bz-theme>" + E(it["theme"]) + "</span>" if show_theme else ""}'
+            f'<span class="bz-star" aria-label="중요도 {it["score"]}점">{stars(it["score"])}</span></div>'
+            f'<h3><a class="t" href="../articles/{it["id"]}.html">{E(it["headline"])}</a></h3>'
+            f'<p>{E(summary_of(it))}</p>{opp}</div></li>')
+
+
+LIST_JS = """<script>
+(function(){
+document.querySelectorAll('[data-bzlist]').forEach(function(w){
+  var rows=[].slice.call(w.querySelectorAll('.bz-list>li')); if(!rows.length){w.querySelector('.bz-tool').hidden=true;return;}
+  var inp=w.querySelector('input'), sel=w.querySelector('select'), pager=w.querySelector('.bz-pager'),
+      cnt=w.querySelector('.bz-count'), none=w.querySelector('.bz-none'), page=1, size=5;
+  try{var v=localStorage.getItem('bzSize'); if(v){size=+v; sel.value=v;}}catch(e){}
+  function hits(){var q=inp.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);
+    return rows.filter(function(r){var h=r.getAttribute('data-q');return q.every(function(t){return h.indexOf(t)>-1;});});}
+  function btn(label,p,dis,cur,aria){var b=document.createElement('button');b.type='button';b.textContent=label;
+    if(aria)b.setAttribute('aria-label',aria); if(dis)b.disabled=true; if(cur){b.className='on';b.setAttribute('aria-current','page');}
+    b.onclick=function(){page=p;draw();w.scrollIntoView({block:'start',behavior:'smooth'});}; pager.appendChild(b);}
+  function draw(){var h=hits(), pages=Math.max(1,Math.ceil(h.length/size)); if(page>pages)page=pages;
+    rows.forEach(function(r){r.hidden=true;}); h.slice((page-1)*size,page*size).forEach(function(r){r.hidden=false;});
+    none.hidden=h.length>0; cnt.textContent=(inp.value.trim()?'검색 결과 ':'전체 ')+h.length+'건';
+    pager.innerHTML=''; if(pages<2)return;
+    btn('‹',page-1,page===1,false,'이전 페이지');
+    var a=Math.max(1,page-2), b=Math.min(pages,a+4); a=Math.max(1,b-4);
+    for(var i=a;i<=b;i++)btn(String(i),i,false,i===page);
+    btn('›',page+1,page===pages,false,'다음 페이지');}
+  inp.addEventListener('input',function(){page=1;draw();});
+  sel.addEventListener('change',function(){size=+sel.value;page=1;try{localStorage.setItem('bzSize',sel.value);}catch(e){}draw();});
+  draw();
+});
+})();
+</script>"""
+
+
 def build_biz(B, issues_daily, arts):
     """B: build 모듈(head/header/footer/write/kdate/md/short 등 재사용)."""
     root = B.ROOT
@@ -105,41 +144,59 @@ def build_biz(B, issues_daily, arts):
     L = issues_daily[-1]
     chips = "".join(f'<a href="{{R}}biz/{s}.html">{E(t)}</a>' for _, t, s in BIZ_THEMES)
 
-    # 부문별 페이지
-    all_items = sorted([it for d in biz for it in d["items"]], key=lambda x: x["id"], reverse=True)
-    for key, title, slug in BIZ_THEMES:
-        its = [it for it in all_items if it["key"] == key]
-        rows = "".join(f'<li><span class="d">{B.short(it["idate"])}</span><div><span class="kick s">{E(title)} · 중요도 {stars(it["score"])}</span>'
-                       f'<h3><a class="t" href="../articles/{it["id"]}.html">{E(it["headline"])}</a></h3><p>{E(summary_of(it))}</p></div></li>' for it in its)
-        out = B.head(f"{title} · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+    # 탭 + 목록 페이지 (전체 = biz/index.html, 부문별 = biz/<slug>.html)
+    all_items = sorted(sorted([it for d in biz for it in d["items"]], key=lambda x: x["id"]), key=lambda x: x["idate"], reverse=True)
+    tabs_def = [("ALL", "전체", "index")] + [(k, t, s) for k, t, s in BIZ_THEMES]
+    latest_d = biz[-1] if biz else None
+    for key, title, slug in tabs_def:
+        its = all_items if key == "ALL" else [it for it in all_items if it["key"] == key]
+        tabs = "".join(f'<a href="{s2}.html"{" class=on aria-current=page" if s2 == slug else ""}>{E(t2)}'
+                       f'<span>{len(all_items) if k2 == "ALL" else sum(1 for x in all_items if x["key"] == k2)}</span></a>'
+                       for k2, t2, s2 in tabs_def)
+        rows = "".join(list_row(it, B, key == "ALL") for it in its)
+        lead = ""
+        if key == "ALL" and latest_d:
+            lead = (f'<div class="label"><h2>최신 호</h2><span>{E(B.kdate(latest_d["date"]))} · 수집 범위 {E(latest_d.get("range", ""))}'
+                    f' · <a href="{latest_d["date"]}.html">카드로 보기 ›</a></span></div>' + signal_box(latest_d["items"], "../"))
+        desc = ("국제통신 · 위성통신 · MVNO · Smart Card · 신사업 시그널 — 평일 아침, 원문을 확인한 사업 관점 분석" if key == "ALL"
+                else f"{title} 부문 — 사업자의 신기술 도입·사업 확대·결합 사례와 SK텔링크 잠재 기회")
+        past = ""
+        if key == "ALL" and biz:
+            past = ('<details class="bz-past"><summary>호별로 보기</summary><ul>' +
+                    "".join(f'<li><a href="{d["date"]}.html">{E(B.kdate(d["date"]))} · 제{d.get("issue", "")}호</a>'
+                            f'<small>{len(d["items"])}개 부문</small></li>' for d in reversed(biz)) + '</ul></details>')
+        out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 <div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a></div>
-<div class="page-head"><h1>{E(title)}</h1><p>사업 인텔리전스 · {E(title)} 부문 분석 전체 {len(its)}건 · 최신순</p></div>
-<div class="secchips bz-chips">{chips.replace('{R}', '../')}</div>
-<ul class="list">{rows}</ul>
-{'' if its else '<p class="empty-msg">아직 분석이 없습니다.</p>'}""" + B.footer()
+<nav class="bz-tabs" aria-label="사업 부문">{tabs}</nav>
+<div class="page-head bz-head"><h1>{E('사업 인텔리전스' if key == 'ALL' else title)}</h1><p>{E(desc)}</p></div>
+{lead}
+<section class="bz-list-wrap" data-bzlist>
+<div class="bz-tool">
+<div class="bz-search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+<input type="search" placeholder="{E('전체' if key == 'ALL' else title)}에서 검색 (기업·키워드·기회)" aria-label="검색"></div>
+<span class="bz-count" aria-live="polite"></span>
+<label class="bz-size">보기 <select aria-label="한 페이지에 보기"><option value="5">5개씩</option><option value="10">10개씩</option><option value="15">15개씩</option><option value="20">20개씩</option></select></label>
+</div>
+<ul class="bz-list">{rows}</ul>
+<p class="empty-msg bz-none" hidden>검색 결과가 없습니다.</p>
+{'' if its else '<p class="empty-msg">아직 분석이 없습니다.</p>'}
+<nav class="bz-pager" aria-label="페이지"></nav>
+</section>
+{past}
+""" + LIST_JS + B.footer()
         B.write(f"biz/{slug}.html", out)
 
     # 호별 + 목록(index)
     past = "".join(f'<li><span class="d">{B.short(d["date"])}</span><div><h3><a class="t" href="{d["date"]}.html">{E(B.kdate(d["date"]))} 사업 인텔리전스</a></h3>'
                    f'<p>{E(" · ".join(it["headline"] for it in d["items"][:2]))}</p></div></li>' for d in reversed(biz))
+    issue_tabs = "".join(f'<a href="{s2}.html">{E(t2)}</a>' for _, t2, s2 in tabs_def)
     for i, d in enumerate(biz):
         out = B.head(f"{B.kdate(d['date'])} 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-<div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a></div>
-<div class="page-head"><h1>사업 인텔리전스</h1><p>{E(B.kdate(d['date']))} · 수집 범위 {E(d.get('range', ''))}</p></div>
+<div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a> › {E(B.kdate(d['date']))}</div>
+<nav class="bz-tabs" aria-label="사업 부문">{issue_tabs}</nav>
+<div class="page-head bz-head"><h1>사업 인텔리전스 제{d.get('issue', '')}호</h1><p>{E(B.kdate(d['date']))} · 수집 범위 {E(d.get('range', ''))}</p></div>
 {issue_body(d, '../')}""" + B.footer()
         B.write(f"biz/{d['date']}.html", out)
-    if biz:
-        d = biz[-1]
-        latest = f"""<div class="label"><h2>최신 호</h2><span>{E(B.kdate(d['date']))} · 수집 범위 {E(d.get('range', ''))} · <a href="{d['date']}.html">이 호만 보기</a></span></div>
-{issue_body(d, '../')}"""
-    else:
-        latest = '<p class="empty-msg">첫 호는 2026년 12월 1일(화) 아침에 발행됩니다.</p>'
-    out = B.head(f"사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-<div class="page-head"><h1>사업 인텔리전스</h1><p>국제통신 · 위성통신 · MVNO · Smart Card · 신사업 시그널 — 평일 아침, 원문을 확인한 사업 관점 분석</p></div>
-<div class="secchips bz-chips">{chips.replace('{R}', '../')}</div>
-{latest}
-<div class="label"><h2>지난 호</h2></div><ul class="list">{past or '<li><span></span><p>아직 없습니다.</p></li>'}</ul>""" + B.footer()
-    B.write("biz/index.html", out)
 
     # 상세 페이지
     amap = {x["id"]: x for x in all_items}
