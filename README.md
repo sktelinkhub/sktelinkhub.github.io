@@ -52,10 +52,11 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
   {"date": "YYYY-MM-DD", "issue": N, "range": "YYYY.MM.DD ~ MM.DD",
    "themes": [ {"key": "INTL_COMM|SATELLITE|MVNO|SMART_CARD|EMERGING_OPPORTUNITY",
                 "headline": "핵심 헤드라인", "score": 1~5,
-                "market": ["시장 분석 문단", ...],          # 2~3문단, 첫 문장은 목록·메일 요약으로 쓰임
-                "implications": ["시사점1", "시사점2"],       # 1~2개
-                "cases": "사례(확인된 기업·사건)",
-                "opportunity": "잠재 기회(30자 이내)",
+                "market": ["시장 분석 문단", ...],          # 1~2문단, 첫 문장은 목록·메일 요약으로 쓰임
+                "implications": ["시사점1", "시사점2", "시사점3"],  # 2~3개
+                "cases": [{"who": "사업자", "what": "무엇을 어떻게(도입·확대·결합)", "name": "매체", "url": "..."}],  # 2~3개
+                "opportunity": "잠재 기회 한 줄(30자 이내, 카드·메일용)",
+                "opp_detail": {"target": "대상 사업", "partner": "협력 대상", "model": "추진 방식", "next": "검토할 첫 단계"},
                 "sources": [{"name": "매체", "url": "..."}],  # 주요 분석 근거 원문
                 "refs": [{"title": "함께 볼 뉴스 제목", "name": "매체", "url": "...", "note": "한 줄"}],  # 최대 2
                 "follows": ["이전 사업 인텔리전스 ID"] } ] }

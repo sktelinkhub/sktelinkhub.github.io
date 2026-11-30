@@ -40,13 +40,28 @@ def load_biz(root):
             it = dict(it)
             it.update(id=f"{d['date']}-{50 + n}", theme=title, slug=slug, idate=d["date"], issue=d.get("issue", 0),
                       score=int(it.get("score", 3)), market=it.get("market", []) if isinstance(it.get("market"), list) else [it.get("market", "")],
-                      implications=it.get("implications", []), cases=it.get("cases", ""), opportunity=it.get("opportunity", ""),
+                      implications=it.get("implications", []), cases=norm_cases(it.get("cases", "")), opportunity=it.get("opportunity", ""),
+                      opp_detail=it.get("opp_detail", {}) or {},
                       sources=it.get("sources", []), refs=it.get("refs", []), follows=it.get("follows", []))
             d["items"].append(it)
         d["items"].sort(key=lambda x: x["id"])
         issues.append(d)
     issues.sort(key=lambda x: x["date"])
     return issues
+
+
+def norm_cases(c):
+    """cases: 예전 형식(문자열) 또는 새 형식([{who, what, name, url}])."""
+    if isinstance(c, str):
+        return [{"who": "", "what": c, "name": "", "url": ""}] if c.strip() else []
+    return [x for x in c if isinstance(x, dict) and (x.get("what") or x.get("who"))]
+
+
+OPP_LABELS = [("target", "대상 사업"), ("partner", "협력 대상"), ("model", "추진 방식"), ("next", "검토할 첫 단계")]
+
+
+def case_text(it):
+    return " ".join(f'{c.get("who", "")} {c.get("what", "")}' for c in it["cases"])
 
 
 def summary_of(it):
@@ -143,8 +158,15 @@ def build_biz(B, issues_daily, arts):
             market = "".join(f"<p>{E(p)}</p>" for p in it["market"] if p)
             imp = "".join(f"<li>{E(p)}</li>" for p in it["implications"] if p)
             imp = f'<h2 class="imp">시사점</h2><ol class="bz-imp">{imp}</ol>' if imp else ""
-            cases = f'<h2 class="imp">사례</h2><p>{E(it["cases"])}</p>' if it["cases"] else ""
-            opp = f'<div class="bz-oppbox"><b>잠재 기회</b>{E(it["opportunity"])}</div>' if it["opportunity"] else ""
+            cases = "".join(
+                f'<li>{"<b>" + E(c["who"]) + "</b> " if c.get("who") else ""}{E(c.get("what", ""))}'
+                f'{" <a class=src href=" + chr(34) + E(c["url"]) + chr(34) + ">" + E(c.get("name") or "출처") + "</a>" if c.get("url") else ""}</li>'
+                for c in it["cases"])
+            cases = f'<h2 class="imp">사례</h2><ul class="bz-cases">{cases}</ul>' if cases else ""
+            od = it["opp_detail"]
+            rows = "".join(f'<dt>{lab}</dt><dd>{E(od[k])}</dd>' for k, lab in OPP_LABELS if od.get(k))
+            opp = (f'<div class="bz-oppbox"><b>SK텔링크 잠재 기회</b><p class="bz-opp-t">{E(it["opportunity"])}</p>'
+                   f'{"<dl>" + rows + "</dl>" if rows else ""}</div>') if it["opportunity"] else ""
             srcs = "".join(f'<li><a href="{E(s["url"])}">{E(s["name"])}</a></li>' for s in it["sources"])
             refs = "".join(f'<li><a href="{E(r["url"])}">{E(r["title"])}</a> <small>{E(r.get("name", ""))}</small>'
                            f'{"<p>" + E(r["note"]) + "</p>" if r.get("note") else ""}</li>' for r in it["refs"])
@@ -193,4 +215,4 @@ def home_block(biz):
 
 def search_entries(all_items, short):
     return [{"id": it["id"], "t": it["headline"], "s": it["theme"], "y": "사업 인텔리전스", "d": short(it["idate"]),
-             "x": " ".join(it["market"] + it["implications"] + [it["cases"], it["opportunity"]])} for it in all_items]
+             "x": " ".join(it["market"] + it["implications"] + [case_text(it), it["opportunity"]] + [str(v) for v in it["opp_detail"].values()])} for it in all_items]

@@ -271,3 +271,12 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .bz-home a:hover .t{text-decoration:underline;text-underline-offset:3px}
 .bz-home .bz-star{padding-left:12px}
 @media(max-width:760px){.bz-grid{grid-template-columns:minmax(0,1fr)}.bz-home .bz-star{display:none}}
+
+.bz-cases{margin:0 0 8px;padding-left:20px}
+.bz-cases li{margin:0 0 10px;line-height:1.7}
+.bz-cases a.src{font-size:13px;color:#2e6f8e;margin-left:4px}
+.bz-oppbox .bz-opp-t{margin:0 0 6px;font-weight:700;font-size:17px}
+.bz-oppbox dl{margin:8px 0 0;display:grid;grid-template-columns:110px 1fr;gap:6px 12px;font-size:15px;color:#7c2d12}
+.bz-oppbox dt{font-weight:700;color:#9a3412}
+.bz-oppbox dd{margin:0}
+@media(max-width:600px){.bz-oppbox dl{grid-template-columns:1fr}.bz-oppbox dd{margin-bottom:6px}}
