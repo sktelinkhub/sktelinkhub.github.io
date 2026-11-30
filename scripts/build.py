@@ -13,7 +13,7 @@ import json, glob, os, re, html, datetime, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_NAME = "AI Link"
-SITE_URL = "https://papaleon23.github.io/ai-daily-letter/"
+SITE_URL = "https://sktelinkhub.github.io/"
 SECTORS = [("ICT/통신", "ict"), ("미디어", "media"), ("AI/빅데이터", "ai-data"), ("모빌리티", "mobility"),
            ("로봇", "robot"), ("헬스케어", "health"), ("소비재", "consumer"), ("금융", "finance"),
            ("제조·에너지", "industry"), ("공공·정책", "policy")]

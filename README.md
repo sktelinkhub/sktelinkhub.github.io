@@ -1,7 +1,7 @@
 # AI Link
 
 SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter, 매월 첫 영업일 월간 리뷰를 발행합니다.
-사이트: https://papaleon23.github.io/ai-daily-letter/
+사이트: https://sktelinkhub.github.io/
 
 ## 구조
 - `data/YYYY-MM-DD.json` — 호별 데이터 (Today's Pick 5건 + 분야별 소식). 형식은 기존 파일 참고.
