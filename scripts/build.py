@@ -93,8 +93,8 @@ def head(title, R):
 
 def header(R, latest, current=None):
     nav = "".join(f'<a href="{R}sectors/{s}.html"{" aria-current=page" if current == n else ""}>{E(n)}</a>' for n, s in SECTORS)
-    nav += f'<a class="nav-biz" href="{R}biz/index.html"{" aria-current=page" if current == "biz" else ""}>사업 인텔리전스</a>'
     nav += f'<a href="{R}monthly/"{" aria-current=page" if current == "monthly" else ""}>월간 리뷰</a>'
+    nav += f'<a class="nav-biz" href="{R}biz/index.html"{" aria-current=page" if current == "biz" else ""}>사업 인텔리전스</a>'
     return f"""
 <div class="top"><span><b id="today">{E(kdate(latest['date']))}</b> <span class="latest">· 최신 <a class="u" href="{R}{latest['date']}.html">제{latest['issue']}호</a> {md(latest['date'])} 발행</span></span></div>
 <header class="mast">
