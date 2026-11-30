@@ -377,3 +377,4 @@ a.bz-arrow:hover,button.bz-arrow:hover:not(:disabled){background:var(--ink);colo
 .bz-ititle>span{display:block}
 .bz-dmsg{margin:-8px 0 14px;text-align:center;font-size:14px;color:#9a3412}
 .bz-tabs+.bz-issues{margin-top:22px}
+.bz-tabs+.post-head{margin-top:26px}

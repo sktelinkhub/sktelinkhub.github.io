@@ -223,7 +223,6 @@ def build_biz(B, issues_daily, arts):
         rows = "".join(list_row(it, B, key == "ALL") for it in its)
         lead = issue_carousel(biz, B) if key == "ALL" and biz else ""
         out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-<div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a></div>
 <nav class="bz-tabs" aria-label="사업 부문">{tabs}</nav>
 {lead}
 {"" if key == "ALL" else LIST_TPL.format(rows=rows, ph=E(title), empty="" if its else "<p class=empty-msg>아직 분석이 없습니다.</p>")}
@@ -238,7 +237,6 @@ def build_biz(B, issues_daily, arts):
         prv = f'<a class="bz-arrow" href="{biz[i-1]["date"]}.html" aria-label="이전 호">‹</a>' if i > 0 else '<span class="bz-arrow off">‹</span>'
         nxt = f'<a class="bz-arrow" href="{biz[i+1]["date"]}.html" aria-label="다음 호">›</a>' if i < len(biz) - 1 else '<span class="bz-arrow off">›</span>'
         out = B.head(f"{B.kdate(d['date'])} 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-<div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a> › {E(B.kdate(d['date']))}</div>
 <nav class="bz-tabs" aria-label="사업 부문">{issue_tabs}</nav>
 <section class="bz-issues"><div class="bz-inav">{prv}<div class="bz-ititle"><h2>{E(B.kdate(d['date']))}</h2><span>수집 범위 {E(d.get('range', ''))}</span></div>{nxt}</div>
 {issue_body(d, '../')}</section>""" + B.footer()
@@ -277,7 +275,7 @@ def build_biz(B, issues_daily, arts):
             others = "".join(f'<li><a href="{x["id"]}.html"{" aria-current=page" if x["id"] == it["id"] else ""}>'
                              f'<span><span class="t">{E(x["headline"])}</span><small>{E(x["theme"])} · {stars(x["score"])}</small></span></a></li>' for x in d["items"])
             out = B.head(f"{it['headline']} · 사업 인텔리전스 · {B.SITE_NAME}", R) + B.header(R, L, "biz") + f"""
-<div class="crumb"><a href="{R}index.html">홈</a> › <a href="{R}biz/index.html">사업 인텔리전스</a> › <a href="{R}biz/{it['slug']}.html">{E(it['theme'])}</a></div>
+<nav class="bz-tabs" aria-label="사업 부문">{''.join(f'<a href="{R}biz/{s2}.html"{" class=on" if s2 == it["slug"] else ""}>{E(t2)}</a>' for _, t2, s2 in tabs_def)}</nav>
 <header class="post-head">
 <span class="kick">사업 인텔리전스 · {E(it['theme'])} · 중요도 <span class="bz-star">{stars(it['score'])}</span></span>
 <h1>{E(it['headline'])}</h1>
