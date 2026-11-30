@@ -195,15 +195,23 @@ def build_home(issues, arts, monthly):
         rows = "".join(f"""<li><a class="t" href="articles/{a['id']}.html">{'<em class="pick">Pick</em>' if a['pick'] and a['issue'] == L['issue'] else ''}{E(a['title'])}</a><span>{md(a['date'])}</span></li>""" for a in its[:3])
         cards.append(f"""<section class="sec-card"><header><a href="sectors/{s}.html">{E(n)}</a><span>전체 {len(its)}건</span></header><ul>{rows or '<li class="empty">아직 등록된 소식이 없습니다</li>'}</ul></section>""")
     y, w, _ = datetime.date.fromisoformat(L["date"]).isocalendar()
-    wk = [a for a in arts if a["pick"] and datetime.date.fromisoformat(a["idate"]).isocalendar()[:2] == (y, w)][:10]
-    week = "".join(f"""<li><a href="articles/{a['id']}.html"><span class="rank">{i}</span><span><span class="t">{E(a['title'])}</span><small>{E(a['sec'])} · {md(a['date'])}</small></span></a></li>""" for i, a in enumerate(wk, 1))
+    # 이번 주 주요 소식: 이번 주 각 호의 Pick을 순위별로 번갈아 뽑아 5건
+    # (각 호 1위를 최신 호부터 먼저 → 그다음 각 호 2위 …). 월요일엔 그날 1~5위, 금요일엔 요일별 1위 5건.
+    wk_issues = [x for x in reversed(issues) if datetime.date.fromisoformat(x["date"]).isocalendar()[:2] == (y, w)]
+    wk = []
+    for r in range(1, 6):
+        for x in wk_issues:
+            a = next((a for a in x["arts"] if a["pick"] == r), None)
+            if a and len(wk) < 5:
+                wk.append(a)
+    week = "".join(f"""<li><a href="articles/{a['id']}.html"><span class="rank">{i}</span><span><span class="t">{E(a['title'])}</span><span class="sum">{E(a['points'][0] if a.get('points') else a.get('summary', ''))}</span><small>{E(a['sec'])} · {md(a['date'])}</small></span></a></li>""" for i, a in enumerate(wk, 1))
     if monthly:
         mf, mt = monthly[0]
         mblock = f"""<a class="monthly" href="monthly/{E(mf)}" style="display:block"><span class="kick s">최신호</span><h4 class="t">{E(mt)}</h4><p>Insight Report와 10개 분야별 월간 리뷰, 규제 동향을 정리했습니다.</p></a>"""
     else:
         mblock = """<div class="monthly"><span class="kick s">AI Link 월간 리뷰 · 2026년 11월호</span><h4>12월 1일(화) 첫 발행 예정</h4><p>한 달간 가장 임팩트 있었던 흐름을 Insight Report로 깊게 다루고, 10개 분야별 월간 리뷰와 규제 동향을 정리합니다.</p></div>"""
     nums = number_cards(L, "")
-    past = "".join(f'<li><a href="{x["date"]}.html"><span class="t">제{x["issue"]}호 · {E(kdate(x["date"]))}</span><small>{E(x["picks"][0]["title"])} 외 Pick 4건</small></a></li>' for x in reversed(issues[-5:]))
+    past = "".join(f'<li><a href="{x["date"]}.html"><span class="t">제{x["issue"]}호 · {E(kdate(x["date"]))}</span><small>{E(x["picks"][0]["title"])} 외 Pick 4건</small></a></li>' for x in reversed(issues[-3:]))
     out = head(SITE_NAME, "") + header("", L) + f"""
 <div class="label"><h2>Today's Pick</h2><span>제{L['issue']}호 · 수집 범위 {E(L['range'])} · <a href="{L['date']}.html">이번 호 전체 보기</a></span></div>
 <div class="hero">{hero}<ol class="side">{side}</ol></div>

@@ -73,7 +73,10 @@ nav.cats a[aria-current]{font-weight:700}
 .week li:first-child a{border-top:0}
 .rank{font:700 28px/1 "Noto Serif KR",serif;color:var(--slate)}
 .week li:first-child .rank{color:var(--red)}
-.week .t{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.week .t{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.week .sum{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4a4a4a;font-size:14px;margin-top:3px}
+.lower>section:first-child{display:flex;flex-direction:column}
+.lower .week{flex:1;display:flex;flex-direction:column;justify-content:space-between}
 .week small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
 .monthly{background:var(--panel);padding:22px;border-left:4px solid var(--slate)}
 .monthly h4{font:700 24px/1.3 "Noto Serif KR",serif;margin:8px 0}
