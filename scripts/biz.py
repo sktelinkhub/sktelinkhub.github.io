@@ -138,13 +138,27 @@ document.querySelectorAll('[data-bzlist]').forEach(function(w){
 </script>"""
 
 
+LIST_TPL = """<section class="bz-list-wrap" data-bzlist>
+<div class="bz-tool">
+<form class="bz-search" role="search" onsubmit="return false"><input type="search" placeholder="{ph}에서 검색 (기업·키워드·기회)" aria-label="검색"><button type="submit">검색</button></form>
+<label class="bz-size">보기 <select aria-label="한 페이지에 보기"><option value="5">5개씩</option><option value="10">10개씩</option><option value="15">15개씩</option><option value="20">20개씩</option></select></label>
+</div>
+<ul class="bz-list">{rows}</ul>
+<p class="empty-msg bz-none" hidden>검색 결과가 없습니다.</p>
+{empty}
+<nav class="bz-pager" aria-label="페이지"></nav>
+</section>"""
+
+
 def issue_carousel(biz, B):
-    panes = "".join(f'<div class="bz-ipane" data-title="{E(B.kdate(d["date"]))}" data-range="{E(d.get("range", ""))}" data-href="{d["date"]}.html"'
+    panes = "".join(f'<div class="bz-ipane" data-date="{d["date"]}" data-title="{E(B.kdate(d["date"]))}" data-range="{E(d.get("range", ""))}"'
                     f'{"" if i == len(biz) - 1 else " hidden"}>{issue_body(d, "../")}</div>' for i, d in enumerate(biz))
     return f"""<section class="bz-issues" data-issues>
 <div class="bz-inav"><button type="button" class="bz-arrow" data-go="-1" aria-label="이전 호">‹</button>
-<div class="bz-ititle"><h2></h2><span></span></div>
+<div class="bz-ititle"><button type="button" class="bz-date" aria-label="날짜 선택"><h2></h2><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2"/></svg></button>
+<input type="date" class="bz-dpick" min="{biz[0]["date"]}" max="{biz[-1]["date"]}" value="{biz[-1]["date"]}" aria-label="날짜 선택"><span></span></div>
 <button type="button" class="bz-arrow" data-go="1" aria-label="다음 호">›</button></div>
+<p class="bz-dmsg" hidden></p>
 {panes}</section>"""
 
 
@@ -171,62 +185,20 @@ def dash_payload(biz, all_items, root):
 
 DASH_JS = r"""<script>
 (function(){
-var D=window.BZ; if(!D)return;
-function day(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}
-var today=new Date(); today=new Date(today.getFullYear(),today.getMonth(),today.getDate());
-function ago(s){return Math.round((today-day(s))/864e5);}
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function stars(n){return '★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n);}
-var TN={}; D.themes.forEach(function(t){TN[t[0]]=t[1];});
-function card(v,unit,label,sub){return '<div class="ncard"><strong class="nv">'+esc(v)+(unit?'<span class="unit">'+unit+'</span>':'')+'</strong><span class="nl">'+esc(label)+'</span><span class="ns">'+esc(sub)+'</span></div>';}
-document.querySelectorAll('[data-dash]').forEach(function(w){
-  var key=w.getAttribute('data-dash'), P=30;
-  function draw(){
-    var all=D.items.filter(function(x){return key==='ALL'||x.k===key;});
-    var cur=all.filter(function(x){var a=ago(x.d);return a>=0&&a<P;}), prev=all.filter(function(x){var a=ago(x.d);return a>=P&&a<2*P;});
-    var hot=cur.filter(function(x){return x.s>=4;}), avg=cur.length?(cur.reduce(function(a,x){return a+x.s;},0)/cur.length).toFixed(1):'–';
-    var per='최근 '+P+'일';
-    var k=card(cur.length,'건','분석 건수',per)+card(hot.length,'건','주목 시그널 (★4 이상)',per)+card(avg,cur.length?'점':'','평균 중요도','5점 만점');
-    if(key==='ALL'){var c={};cur.forEach(function(x){c[x.k]=(c[x.k]||0)+1;});var best=Object.keys(c).sort(function(a,b){return c[b]-c[a];})[0];
-      var tops=best?Object.keys(c).filter(function(x){return c[x]===c[best];}):[];
-      k+=card(!best?'–':(tops.length>1?'동률':TN[best]),'','가장 활발한 부문',!best?'분석 없음':(tops.length>1?tops.length+'개 부문 각 '+c[best]+'건':c[best]+'건'));}
-    else{var dlt=cur.length-prev.length;k+=card((dlt>0?'+':'')+dlt,'건','직전 '+P+'일 대비',' 직전 '+prev.length+'건 → 최근 '+cur.length+'건');}
-    w.querySelector('.bz-kpi').innerHTML=k;
-    var ch=w.querySelector('.bz-chart'), h='';
-    if(key==='ALL'){w.querySelector('.bz-ch-t').textContent='부문별 분석 건수 · 평균 중요도';
-      var mx=1;D.themes.forEach(function(t){var n=cur.filter(function(x){return x.k===t[0];}).length;if(n>mx)mx=n;});
-      D.themes.forEach(function(t){var xs=cur.filter(function(x){return x.k===t[0];}),n=xs.length,av=n?(xs.reduce(function(a,x){return a+x.s;},0)/n).toFixed(1):'–';
-        h+='<div class="hb"><span class="hl">'+esc(t[1])+'</span><span class="ht"><i style="width:'+(n/mx*100)+'%"></i></span><span class="hv">'+n+'건 · ★'+av+'</span></div>';});
-    }else{w.querySelector('.bz-ch-t').textContent='기간별 분석 건수 추이';
-      var nb={15:5,30:6,90:6}[P], step=P/nb, mx2=1, bk=[];
-      for(var i=nb-1;i>=0;i--){var lo=i*step,hi=(i+1)*step,xs=cur.filter(function(x){var a=ago(x.d);return a>=lo&&a<hi;});
-        var st=new Date(today-(hi-1)*864e5);bk.push({n:xs.length,hot:xs.filter(function(x){return x.s>=4;}).length,l:(st.getMonth()+1)+'/'+st.getDate()});if(xs.length>mx2)mx2=xs.length;}
-      h='<div class="vb">'+bk.map(function(b){return '<div class="vc"><span class="vv">'+b.n+'</span><span class="vt"><i style="height:'+(b.n/mx2*100)+'%"></i>'+(b.hot?'<i class="hot" style="height:'+(b.hot/mx2*100)+'%"></i>':'')+'</span><span class="vl">'+b.l+'~</span></div>';}).join('')+'</div><p class="bz-legend"><i></i>분석 건수 <i class="hot"></i>★4 이상</p>';}
-    ch.innerHTML=h;
-    var ol=w.querySelector('.bz-dlist'), lt=w.querySelector('.bz-li-t'), rows;
-    if(key==='ALL'){lt.textContent='주목 시그널 Top 5';
-      rows=cur.slice().sort(function(a,b){return b.s-a.s||(a.d<b.d?1:-1);}).filter(function(x){return x.s>=4;}).slice(0,5).map(function(x){
-        return '<li><a href="../articles/'+x.id+'.html"><span class="bz-theme">'+esc(x.t)+'</span>'+esc(x.h)+'</a><small>'+x.d.slice(5).replace('-','/')+' · '+stars(x.s)+'</small></li>';});
-    }else{lt.textContent='최근 잠재 기회';
-      rows=cur.filter(function(x){return x.o;}).slice(0,5).map(function(x){
-        return '<li><a href="../articles/'+x.id+'.html">'+esc(x.o)+'</a><small>'+x.d.slice(5).replace('-','/')+(x.g?' · 대상 사업: '+esc(x.g):'')+'</small></li>';});}
-    ol.innerHTML=rows.length?rows.join(''):'<li class="none">'+(key==='ALL'?'이 기간에 ★4 이상 시그널이 없습니다.':'이 기간에 정리된 잠재 기회가 없습니다.')+'</li>';
-    w.querySelector('.bz-pn').textContent=P;
-    var T=(D.trend.periods||{})[String(P)]||{}, tx=T[key]||[];
-    w.querySelector('.bz-trend ul').innerHTML=tx.length?tx.map(function(t){return '<li>'+esc(t)+'</li>';}).join(''):'<li class="none">이 기간의 흐름 분석은 다음 발행 때 갱신됩니다.</li>';
-    w.querySelector('.bz-trend small').textContent=D.trend.updated?('분석 기준일 '+D.trend.updated.replace(/-/g,'.')+(D.trend.basis?' · '+D.trend.basis:'')):'';
-  }
-  w.querySelectorAll('.bz-period button').forEach(function(b){b.onclick=function(){P=+b.getAttribute('data-p');
-    w.querySelectorAll('.bz-period button').forEach(function(x){x.classList.toggle('on',x===b);});draw();};});
-  draw();
-});
 document.querySelectorAll('[data-issues]').forEach(function(w){
-  var ps=[].slice.call(w.querySelectorAll('.bz-ipane')), i=ps.length-1, pv=w.querySelector('[data-go="-1"]'), nx=w.querySelector('[data-go="1"]');
+  var ps=[].slice.call(w.querySelectorAll('.bz-ipane')), i=ps.length-1, pv=w.querySelector('[data-go="-1"]'), nx=w.querySelector('[data-go="1"]'),
+      dp=w.querySelector('.bz-dpick'), msg=w.querySelector('.bz-dmsg');
   function show(){ps.forEach(function(p,j){p.hidden=j!==i;});var p=ps[i];
     w.querySelector('.bz-ititle h2').textContent=p.getAttribute('data-title');
-    w.querySelector('.bz-ititle span').innerHTML='수집 범위 '+esc(p.getAttribute('data-range'))+' · <a href="'+p.getAttribute('data-href')+'">이 호 페이지 ›</a>';
-    pv.disabled=i===0; nx.disabled=i===ps.length-1;}
-  pv.onclick=function(){if(i>0){i--;show();}}; nx.onclick=function(){if(i<ps.length-1){i++;show();}};
+    w.querySelector('.bz-ititle>span').textContent='수집 범위 '+p.getAttribute('data-range');
+    dp.value=p.getAttribute('data-date'); pv.disabled=i===0; nx.disabled=i===ps.length-1;}
+  pv.onclick=function(){if(i>0){i--;msg.hidden=true;show();}}; nx.onclick=function(){if(i<ps.length-1){i++;msg.hidden=true;show();}};
+  w.querySelector('.bz-date').onclick=function(){try{dp.showPicker();}catch(e){dp.focus();dp.click();}};
+  dp.addEventListener('change',function(){var v=dp.value; if(!v)return; var j=-1;
+    for(var k=ps.length-1;k>=0;k--){if(ps[k].getAttribute('data-date')<=v){j=k;break;}}
+    if(j<0)j=0; var hit=ps[j].getAttribute('data-date')===v; i=j; show();
+    msg.hidden=hit; if(!hit)msg.textContent=v.replace(/-/g,'.')+'에는 발행된 호가 없어 '+(ps[j].getAttribute('data-date')<v?'가장 가까운 이전 호':'첫 호')+'를 보여드립니다.';});
   if(ps.length)show();
 });
 })();
@@ -243,31 +215,19 @@ def build_biz(B, issues_daily, arts):
     # 탭 + 목록 페이지 (전체 = biz/index.html, 부문별 = biz/<slug>.html)
     all_items = sorted(sorted([it for d in biz for it in d["items"]], key=lambda x: x["id"]), key=lambda x: x["idate"], reverse=True)
     tabs_def = [("ALL", "전체", "index")] + [(k, t, s) for k, t, s in BIZ_THEMES]
-    dash_data = dash_payload(biz, all_items, root)
     for key, title, slug in tabs_def:
         its = all_items if key == "ALL" else [it for it in all_items if it["key"] == key]
         tabs = "".join(f'<a href="{s2}.html"{" class=on aria-current=page" if s2 == slug else ""}>{E(t2)}'
                        f'<span>{len(all_items) if k2 == "ALL" else sum(1 for x in all_items if x["key"] == k2)}</span></a>'
                        for k2, t2, s2 in tabs_def)
         rows = "".join(list_row(it, B, key == "ALL") for it in its)
-        lead = dash_html(key, title)
-        if key == "ALL" and biz:
-            lead += issue_carousel(biz[-60:], B)
+        lead = issue_carousel(biz, B) if key == "ALL" and biz else ""
         out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 <div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a></div>
 <nav class="bz-tabs" aria-label="사업 부문">{tabs}</nav>
 {lead}
-<section class="bz-list-wrap" data-bzlist>
-<div class="bz-tool">
-<form class="bz-search" role="search" onsubmit="return false"><input type="search" placeholder="{E('전체' if key == 'ALL' else title)}에서 검색 (기업·키워드·기회)" aria-label="검색"><button type="submit">검색</button></form>
-<label class="bz-size">보기 <select aria-label="한 페이지에 보기"><option value="5">5개씩</option><option value="10">10개씩</option><option value="15">15개씩</option><option value="20">20개씩</option></select></label>
-</div>
-<ul class="bz-list">{rows}</ul>
-<p class="empty-msg bz-none" hidden>검색 결과가 없습니다.</p>
-{'' if its else '<p class="empty-msg">아직 분석이 없습니다.</p>'}
-<nav class="bz-pager" aria-label="페이지"></nav>
-</section>
-""" + dash_data + DASH_JS + LIST_JS + B.footer()
+{"" if key == "ALL" else LIST_TPL.format(rows=rows, ph=E(title), empty="" if its else "<p class=empty-msg>아직 분석이 없습니다.</p>")}
+""" + (DASH_JS if key == "ALL" else LIST_JS) + B.footer()
         B.write(f"biz/{slug}.html", out)
 
     # 호별 + 목록(index)

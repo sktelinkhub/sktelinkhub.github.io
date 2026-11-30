@@ -369,3 +369,11 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 a.bz-arrow:hover,button.bz-arrow:hover:not(:disabled){background:var(--ink);color:#fff}
 .bz-arrow:disabled,.bz-arrow.off{border-color:#ddd;color:#ccc;cursor:default}
 @media(max-width:800px){.bz-dgrid{grid-template-columns:1fr}.bz-kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bz-ititle{position:relative}
+.bz-date{border:0;background:none;padding:2px 6px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:var(--ink)}
+.bz-date:hover h2{text-decoration:underline;text-underline-offset:4px}
+.bz-date svg{color:var(--slate)}
+.bz-dpick{position:absolute;left:50%;top:100%;width:1px;height:1px;opacity:0;border:0;padding:0;pointer-events:none}
+.bz-ititle>span{display:block}
+.bz-dmsg{margin:-8px 0 14px;text-align:center;font-size:14px;color:#9a3412}
+.bz-tabs+.bz-issues{margin-top:22px}
