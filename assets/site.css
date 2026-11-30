@@ -193,6 +193,7 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .sh-btn:hover{border-color:var(--ink);background:#f6f7f8}
 .sh-btn:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
 .sh-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sh-btn[hidden]{display:none}
 .sh-msg{font-size:13px;color:var(--slate);min-height:1em}
 .share-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 0;padding:16px 18px;background:var(--panel)}
 .share-end>span{font-weight:700;font-size:15px}

@@ -158,6 +158,8 @@ def week_views():
 
 
 ICON_LINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>'
+ICON_TG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 2.8 11.6c-.9.4-.9 1.6.1 1.9l4.6 1.4 1.8 5.4c.3.8 1.3 1 1.9.4l2.6-2.5 4.7 3.5c.7.5 1.7.1 1.9-.8L23 5.9c.2-1-.7-1.8-1.5-1.4Z"/><path d="m7.6 14.8 10-6.3-7.6 7.4"/></svg>'
+ICON_SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'
 ICON_MAIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>'
 
 
@@ -169,11 +171,16 @@ def share_bar(a, cls=""):
     subject = f"[AI Link] {a['title']}"
     body = f"{a['title']}\n\n{summ}\n\n기사 보기: {url}\n\n— SKTL AI Link"
     mail = f"mailto:?subject={quote(subject)}&body={quote(body)}"
-    return (f'<div class="share {cls}"><button type="button" class="sh-btn sh-copy" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
-            f'<a class="sh-btn" href="{E(mail)}">{ICON_MAIL}<span>메일로 보내기</span></a><span class="sh-msg" role="status" aria-live="polite"></span></div>')
+    tg = f"https://t.me/share/url?url={quote(url, safe='')}&text={quote(a['title'])}"
+    return (f'<div class="share {cls}">'
+            f'<button type="button" class="sh-btn sh-native" hidden data-url="{E(url)}" data-title="{E(a["title"])}">{ICON_SHARE}<span>공유하기</span></button>'
+            f'<button type="button" class="sh-btn sh-copy" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
+            f'<a class="sh-btn" href="{E(mail)}">{ICON_MAIL}<span>메일</span></a>'
+            f'<a class="sh-btn" href="{E(tg)}" target="_blank" rel="noopener">{ICON_TG}<span>텔레그램</span></a>'
+            f'<span class="sh-msg" role="status" aria-live="polite"></span></div>')
 
 
-SHARE_JS = """<script>document.querySelectorAll('.sh-copy').forEach(b=>b.addEventListener('click',async()=>{const u=b.dataset.url,m=b.parentNode.querySelector('.sh-msg');let ok=false;try{await navigator.clipboard.writeText(u);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=u;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}m.textContent=ok?'링크를 복사했습니다':'복사하지 못했습니다. 주소창의 링크를 이용해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>m.textContent='',2500)}))</script>"""
+SHARE_JS = """<script>if(navigator.share&&matchMedia('(pointer:coarse)').matches){document.querySelectorAll('.sh-native').forEach(b=>{b.hidden=false;b.addEventListener('click',()=>navigator.share({title:b.dataset.title,url:b.dataset.url}).catch(()=>{}))})}document.querySelectorAll('.sh-copy').forEach(b=>b.addEventListener('click',async()=>{const u=b.dataset.url,m=b.parentNode.querySelector('.sh-msg');let ok=false;try{await navigator.clipboard.writeText(u);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=u;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}m.textContent=ok?'링크를 복사했습니다':'복사하지 못했습니다. 주소창의 링크를 이용해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>m.textContent='',2500)}))</script>"""
 
 
 def hit_js(aid):
