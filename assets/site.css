@@ -185,3 +185,15 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .kick .big1{display:inline-block;font-size:28px;line-height:1;margin-right:10px;vertical-align:-5px}
 .top b{font-weight:500;color:var(--ink)}
 .top .latest a{color:var(--slate)}
+
+/* 기사 공유 */
+.post-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.share{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sh-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border:1px solid #cfd5da;background:#fff;color:var(--ink);font:600 13px/1 "Noto Sans KR",sans-serif;cursor:pointer;text-decoration:none;transition:border-color .15s,background .15s}
+.sh-btn:hover{border-color:var(--ink);background:#f6f7f8}
+.sh-btn:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+.sh-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sh-msg{font-size:13px;color:var(--slate);min-height:1em}
+.share-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 0;padding:16px 18px;background:var(--panel)}
+.share-end>span{font-weight:700;font-size:15px}
+@media (prefers-reduced-motion:reduce){.sh-btn{transition:none}}

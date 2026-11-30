@@ -13,6 +13,7 @@ import json, glob, os, re, html, datetime, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_NAME = "AI Link"
+SITE_URL = "https://papaleon23.github.io/ai-daily-letter/"
 SECTORS = [("ICT/통신", "ict"), ("미디어", "media"), ("AI/빅데이터", "ai-data"), ("모빌리티", "mobility"),
            ("로봇", "robot"), ("헬스케어", "health"), ("소비재", "consumer"), ("금융", "finance"),
            ("제조·에너지", "industry"), ("공공·정책", "policy")]
@@ -154,6 +155,25 @@ def week_views():
     """data/meta/views.json: {"updated": "YYYY-MM-DD", "week": "YYYY-Www", "counts": {기사ID: 이번 주 조회수}}"""
     p = os.path.join(ROOT, "data", "meta", "views.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+ICON_LINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>'
+ICON_MAIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>'
+
+
+def share_bar(a, cls=""):
+    """기사 공유: 링크 복사 + 메일로 보내기(Outlook 등 기본 메일 앱의 새 메일 창)."""
+    from urllib.parse import quote
+    url = f"{SITE_URL}articles/{a['id']}.html"
+    summ = (a.get("points") or [a.get("summary") or ""])[0]
+    subject = f"[AI Link] {a['title']}"
+    body = f"{a['title']}\n\n{summ}\n\n기사 보기: {url}\n\n— SKTL AI Link"
+    mail = f"mailto:?subject={quote(subject)}&body={quote(body)}"
+    return (f'<div class="share {cls}"><button type="button" class="sh-btn sh-copy" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
+            f'<a class="sh-btn" href="{E(mail)}">{ICON_MAIL}<span>메일로 보내기</span></a><span class="sh-msg" role="status" aria-live="polite"></span></div>')
+
+
+SHARE_JS = """<script>document.querySelectorAll('.sh-copy').forEach(b=>b.addEventListener('click',async()=>{const u=b.dataset.url,m=b.parentNode.querySelector('.sh-msg');let ok=false;try{await navigator.clipboard.writeText(u);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=u;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}m.textContent=ok?'링크를 복사했습니다':'복사하지 못했습니다. 주소창의 링크를 이용해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>m.textContent='',2500)}))</script>"""
 
 
 def hit_js(aid):
@@ -302,13 +322,14 @@ def build_articles(issues, arts):
 <header class="post-head">
 <span class="kick">{E(kick)}{E(tagline(a))}</span>
 <h1>{E(a['title'])}</h1>
-<span class="meta">{E(kdate(a['date']))} · <a class="u" href="{R}{a['idate']}.html">제{a['issue']}호 Daily Letter에 수록</a></span>
+<div class="post-meta"><span class="meta">{E(kdate(a['date']))} · <a class="u" href="{R}{a['idate']}.html">제{a['issue']}호 Daily Letter에 수록</a></span>{share_bar(a)}</div>
 </header>
 <div class="post-grid">
 <div>
 <article class="post">
 {body}
 <div class="srcs"><h2>원 출처</h2><ul>{srcs}</ul></div>
+<div class="share-end"><span>이 소식을 팀과 나누기</span>{share_bar(a, "end")}</div>
 </article>
 {pn}
 <section class="related"><div class="label"><h3>{E(a['sec'])} 관련 소식</h3><a href="{R}sectors/{SLUG[a['sec']]}.html">전체 보기 ›</a></div><ul class="list">{''.join(item_li(x, R) for x in rel) or '<li><span></span><p>아직 다른 소식이 없습니다.</p></li>'}</ul></section>
@@ -319,7 +340,7 @@ def build_articles(issues, arts):
 <section class="side-box"><h2>분야별 보기</h2><div class="secchips">{chips}</div></section>
 </aside>
 </div>
-""" + hit_js(a["id"]) + footer()
+""" + SHARE_JS + hit_js(a["id"]) + footer()
             write(f"articles/{a['id']}.html", out)
 
 
