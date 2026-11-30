@@ -57,12 +57,14 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
                 "cases": [{"who": "사업자", "what": "무엇을 어떻게(도입·확대·결합)", "name": "매체", "url": "..."}],  # 2~3개
                 "opportunity": "잠재 기회 한 줄(30자 이내, 카드·메일용)",
                 "opp_detail": {"target": "대상 사업", "partner": "협력 대상", "model": "추진 방식", "next": "검토할 첫 단계"},
+                "players": [{"name": "사업자명(표기 통일)", "role": "주체|제휴|사례", "country": "국가"}],  # 사업자 탭·사업자 페이지
                 "sources": [{"name": "매체", "url": "..."}],  # 주요 분석 근거 원문
                 "refs": [{"title": "함께 볼 뉴스 제목", "name": "매체", "url": "...", "note": "한 줄"}],  # 최대 2
                 "follows": ["이전 사업 인텔리전스 ID"] } ] }
   ```
   분석할 소식이 없는 부문은 themes에서 뺀다(페이지에 "없음"으로 표시).
 - ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/<ID>.html`.
+- 사업자: `biz/players.html`(목록), `biz/players/<slug>.html`(사업자별 타임라인). 사례의 사업자명은 자동 링크.
 - 페이지: `biz/index.html`(최신 호+지난 호), `biz/YYYY-MM-DD.html`, `biz/<intl|satellite|mvno|smartcard|emerging>.html`. 홈에 최신 호 블록, 검색에 포함.
 - 현황판 흐름 분석: `data/meta/biz_trend.json` = {"updated": "YYYY-MM-DD", "basis": "분석 기준 설명", "periods": {"15": {"ALL": [...], "INTL_COMM": [...], ...}, "30": {...}, "90": {...}}} — 기간·탭별 2~3문장 bullet. 숫자 카드·그래프는 사이트가 data/biz 에서 자동 집계.
 - 메일: `templates/mail_biz.html` → `mail/biz-latest.json` (type "biz", id "biz-YYYY-MM-DD").

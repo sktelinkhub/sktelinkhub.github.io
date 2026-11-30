@@ -8,6 +8,8 @@ data/biz/YYYY-MM-DD.json 을 읽어
 를 만든다. 스키마는 README.md "사업 인텔리전스" 절 참고.
 """
 import glob
+import hashlib
+import re
 import json
 import os
 from html import escape as E
@@ -42,6 +44,7 @@ def load_biz(root):
                       score=int(it.get("score", 3)), market=it.get("market", []) if isinstance(it.get("market"), list) else [it.get("market", "")],
                       implications=it.get("implications", []), cases=norm_cases(it.get("cases", "")), opportunity=it.get("opportunity", ""),
                       opp_detail=it.get("opp_detail", {}) or {},
+                      players=[x for x in it.get("players", []) if isinstance(x, dict) and x.get("name")],
                       sources=it.get("sources", []), refs=it.get("refs", []), follows=it.get("follows", []))
             d["items"].append(it)
         d["items"].sort(key=lambda x: x["id"])
@@ -138,6 +141,44 @@ document.querySelectorAll('[data-bzlist]').forEach(function(w){
 </script>"""
 
 
+ROLE_ORDER = {"주체": 0, "제휴": 1, "사례": 2}
+
+
+def pslug(name):
+    a = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    return a if a and name.isascii() else "p-" + hashlib.md5(name.encode("utf-8")).hexdigest()[:8]
+
+
+def build_players(all_items):
+    P = {}
+    for it in all_items:  # 최신순
+        for x in it["players"]:
+            n = x["name"].strip()
+            e = P.setdefault(n, {"name": n, "slug": pslug(n), "country": x.get("country", ""), "hits": []})
+            if not e["country"] and x.get("country"):
+                e["country"] = x["country"]
+            if not any(h[0]["id"] == it["id"] for h in e["hits"]):
+                e["hits"].append((it, x.get("role", "")))
+    return sorted(P.values(), key=lambda e: (-len(e["hits"]), -int(e["hits"][0][0]["idate"].replace("-", "")), e["name"]))
+
+
+def tab_bar(tabs_def, R, active, counts=None, nplayers=None):
+    h = "".join(f'<a href="{R}biz/{s2}.html"{" class=on aria-current=page" if s2 == active else ""}>{E(t2)}'
+                f'{"<span>" + str(counts[k2]) + "</span>" if counts else ""}</a>' for k2, t2, s2 in tabs_def)
+    h += (f'<a class="sep{" on" if active == "players" else ""}" href="{R}biz/players.html"'
+          f'{" aria-current=page" if active == "players" else ""}>사업자{"<span>" + str(nplayers) + "</span>" if nplayers is not None else ""}</a>')
+    return f'<nav class="bz-tabs" aria-label="사업 부문">{h}</nav>'
+
+
+def link_players(text, players, R):
+    out = E(text)
+    for x in sorted(players, key=lambda x: -len(x["name"])):
+        n = E(x["name"])
+        if n in out:
+            out = out.replace(n, f'\x00{pslug(x["name"])}\x01{n}\x02', 1)
+    return re.sub("\x00(.*?)\x01(.*?)\x02", lambda m: f'<a class="pl" href="{R}biz/players/{m.group(1)}.html">{m.group(2)}</a>', out)
+
+
 LIST_TPL = """<section class="bz-list-wrap" data-bzlist>
 <div class="bz-tool">
 <form class="bz-search" role="search" onsubmit="return false"><input type="search" placeholder="{ph}에서 검색 (기업·키워드·기회)" aria-label="검색"><button type="submit">검색</button></form>
@@ -215,29 +256,68 @@ def build_biz(B, issues_daily, arts):
     # 탭 + 목록 페이지 (전체 = biz/index.html, 부문별 = biz/<slug>.html)
     all_items = sorted(sorted([it for d in biz for it in d["items"]], key=lambda x: x["id"]), key=lambda x: x["idate"], reverse=True)
     tabs_def = [("ALL", "전체", "index")] + [(k, t, s) for k, t, s in BIZ_THEMES]
+    players = build_players(all_items)
+    counts = {k2: (len(all_items) if k2 == "ALL" else sum(1 for x in all_items if x["key"] == k2)) for k2, _, _ in tabs_def}
     for key, title, slug in tabs_def:
         its = all_items if key == "ALL" else [it for it in all_items if it["key"] == key]
-        tabs = "".join(f'<a href="{s2}.html"{" class=on aria-current=page" if s2 == slug else ""}>{E(t2)}'
-                       f'<span>{len(all_items) if k2 == "ALL" else sum(1 for x in all_items if x["key"] == k2)}</span></a>'
-                       for k2, t2, s2 in tabs_def)
+        tabs = tab_bar(tabs_def, "../", slug, counts, len(players))
         rows = "".join(list_row(it, B, key == "ALL") for it in its)
         lead = issue_carousel(biz, B) if key == "ALL" and biz else ""
         out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-<nav class="bz-tabs" aria-label="사업 부문">{tabs}</nav>
+{tabs}
 {lead}
 {"" if key == "ALL" else LIST_TPL.format(rows=rows, ph=E(title), empty="" if its else "<p class=empty-msg>아직 분석이 없습니다.</p>")}
 """ + (DASH_JS if key == "ALL" else LIST_JS) + B.footer()
         B.write(f"biz/{slug}.html", out)
 
+    # 사업자 목록 + 사업자별 페이지
+    prow = []
+    for e in players:
+        secs = []
+        for h, _ in e["hits"]:
+            if h["theme"] not in secs:
+                secs.append(h["theme"])
+        hay = " ".join([e["name"], e["country"]] + secs + [h["headline"] for h, _ in e["hits"]]).lower()
+        prow.append(f'<li data-q="{E(hay)}"><span class="d">{B.short(e["hits"][0][0]["idate"])}</span><div>'
+                    f'<div class="bz-meta">{"".join("<span class=bz-theme>" + E(t) + "</span>" for t in secs)}</div>'
+                    f'<h3><a class="t" href="players/{e["slug"]}.html">{E(e["name"])}</a> <small class="bz-pc">{E(e["country"])}</small></h3>'
+                    f'<p>언급 {len(e["hits"])}건 · 최근: {E(e["hits"][0][0]["headline"])}</p></div></li>')
+    out = B.head(f"사업자 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+{tab_bar(tabs_def, "../", "players", counts, len(players))}
+{LIST_TPL.format(rows="".join(prow), ph="사업자", empty="" if players else "<p class=empty-msg>아직 등장한 사업자가 없습니다.</p>")}
+""" + LIST_JS + B.footer()
+    B.write("biz/players.html", out)
+    for e in players:
+        R2 = "../../"
+        secs = []
+        for h, _ in e["hits"]:
+            if h["theme"] not in secs:
+                secs.append(h["theme"])
+        tl = []
+        for h, role in e["hits"]:
+            case = next((c for c in h["cases"] if e["name"] in c.get("who", "")), None)
+            what = case["what"] if case else summary_of(h)
+            tl.append(f'<li><span class="d">{B.short(h["idate"])}</span><div><div class="bz-meta"><span class="bz-theme">{E(h["theme"])}</span>'
+                      f'{"<span class=bz-role>" + E(role) + "</span>" if role else ""}<span class="bz-star">{stars(h["score"])}</span></div>'
+                      f'<h3><a class="t" href="{R2}articles/{h["id"]}.html">{E(h["headline"])}</a></h3><p>{E(what)}</p>'
+                      f'{"<p class=bz-opp><b>잠재 기회</b>" + E(h["opportunity"]) + "</p>" if h["opportunity"] else ""}</div></li>')
+        out = B.head(f"{e['name']} · 사업자 · 사업 인텔리전스 · {B.SITE_NAME}", R2) + B.header(R2, L, "biz") + f"""
+{tab_bar(tabs_def, R2, "players")}
+<div class="bz-phead"><h1>{E(e['name'])}</h1><p>{E(e['country'])}{" · " if e['country'] else ""}{E(" · ".join(secs))} · 언급 {len(e['hits'])}건</p></div>
+<section class="bz-list-wrap"><ul class="bz-list bz-tl">{"".join(tl)}</ul></section>
+<p class="bz-back"><a href="../players.html">‹ 사업자 목록</a></p>
+""" + B.footer()
+        B.write(f"biz/players/{e['slug']}.html", out)
+
     # 호별 + 목록(index)
     past = "".join(f'<li><span class="d">{B.short(d["date"])}</span><div><h3><a class="t" href="{d["date"]}.html">{E(B.kdate(d["date"]))} 사업 인텔리전스</a></h3>'
                    f'<p>{E(" · ".join(it["headline"] for it in d["items"][:2]))}</p></div></li>' for d in reversed(biz))
-    issue_tabs = "".join(f'<a href="{s2}.html">{E(t2)}</a>' for _, t2, s2 in tabs_def)
+    issue_tabs = tab_bar(tabs_def, "../", "")
     for i, d in enumerate(biz):
         prv = f'<a class="bz-arrow" href="{biz[i-1]["date"]}.html" aria-label="이전 호">‹</a>' if i > 0 else '<span class="bz-arrow off">‹</span>'
         nxt = f'<a class="bz-arrow" href="{biz[i+1]["date"]}.html" aria-label="다음 호">›</a>' if i < len(biz) - 1 else '<span class="bz-arrow off">›</span>'
         out = B.head(f"{B.kdate(d['date'])} 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-<nav class="bz-tabs" aria-label="사업 부문">{issue_tabs}</nav>
+{issue_tabs}
 <section class="bz-issues"><div class="bz-inav">{prv}<div class="bz-ititle"><h2>{E(B.kdate(d['date']))}</h2><span>수집 범위 {E(d.get('range', ''))}</span></div>{nxt}</div>
 {issue_body(d, '../')}</section>""" + B.footer()
         B.write(f"biz/{d['date']}.html", out)
@@ -260,7 +340,7 @@ def build_biz(B, issues_daily, arts):
             imp = "".join(f"<li>{E(p)}</li>" for p in it["implications"] if p)
             imp = f'<h2 class="imp">시사점</h2><ol class="bz-imp">{imp}</ol>' if imp else ""
             cases = "".join(
-                f'<li>{"<b>" + E(c["who"]) + "</b> " if c.get("who") else ""}{E(c.get("what", ""))}'
+                f'<li>{"<b>" + link_players(c["who"], it["players"], R) + "</b> " if c.get("who") else ""}{E(c.get("what", ""))}'
                 f'{" <a class=src href=" + chr(34) + E(c["url"]) + chr(34) + ">" + E(c.get("name") or "출처") + "</a>" if c.get("url") else ""}</li>'
                 for c in it["cases"])
             cases = f'<h2 class="imp">사례</h2><ul class="bz-cases">{cases}</ul>' if cases else ""
@@ -274,8 +354,12 @@ def build_biz(B, issues_daily, arts):
             refs = f'<div class="srcs bz-refs"><h2>함께 볼 뉴스</h2><ul>{refs}</ul></div>' if refs else ""
             others = "".join(f'<li><a href="{x["id"]}.html"{" aria-current=page" if x["id"] == it["id"] else ""}>'
                              f'<span><span class="t">{E(x["headline"])}</span><small>{E(x["theme"])} · {stars(x["score"])}</small></span></a></li>' for x in d["items"])
+            ps = sorted(it["players"], key=lambda x: ROLE_ORDER.get(x.get("role", ""), 3))
+            pbox = ('<section class="side-box"><h2>이 분석에 등장한 사업자 <a href="' + R + 'biz/players.html">전체 ›</a></h2><ul class="bz-pside">' +
+                    "".join(f'<li><a href="{R}biz/players/{pslug(x["name"])}.html">{E(x["name"])}</a><small>{E(x.get("role", ""))}'
+                            f'{" · " + E(x["country"]) if x.get("country") else ""}</small></li>' for x in ps) + '</ul></section>') if ps else ""
             out = B.head(f"{it['headline']} · 사업 인텔리전스 · {B.SITE_NAME}", R) + B.header(R, L, "biz") + f"""
-<nav class="bz-tabs" aria-label="사업 부문">{''.join(f'<a href="{R}biz/{s2}.html"{" class=on" if s2 == it["slug"] else ""}>{E(t2)}</a>' for _, t2, s2 in tabs_def)}</nav>
+{tab_bar(tabs_def, R, it["slug"])}
 <header class="post-head">
 <span class="kick">사업 인텔리전스 · {E(it['theme'])} · 중요도 <span class="bz-star">{stars(it['score'])}</span></span>
 <h1>{E(it['headline'])}</h1>
@@ -295,7 +379,7 @@ def build_biz(B, issues_daily, arts):
 </div>
 <aside class="post-side" aria-label="함께 볼 분석">
 <section class="side-box"><h2>이 호의 사업 인텔리전스 <a href="{R}biz/{it['idate']}.html">전체 ›</a></h2><ul>{others}</ul></section>
-<section class="side-box"><h2>부문별 보기</h2><div class="secchips">{chips.replace('{R}', R)}</div></section>
+{pbox}
 </aside>
 </div>
 """ + B.SHARE_JS + B.kakao_js() + B.hit_js(it["id"]) + B.footer()

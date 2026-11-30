@@ -58,7 +58,49 @@
     }
    ],
    "refs": [],
-   "follows": []
+   "follows": [],
+   "players": [
+    {
+     "name": "WhatsApp",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Meta",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Reliance Jio",
+     "role": "제휴",
+     "country": "인도"
+    },
+    {
+     "name": "Verizon",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Smart Axiata",
+     "role": "제휴",
+     "country": "캄보디아"
+    },
+    {
+     "name": "Smart Communications",
+     "role": "제휴",
+     "country": "필리핀"
+    },
+    {
+     "name": "ING",
+     "role": "사례",
+     "country": "네덜란드"
+    },
+    {
+     "name": "Gigs",
+     "role": "사례",
+     "country": "미국"
+    }
+   ]
   },
   {
    "key": "SATELLITE",
@@ -107,7 +149,39 @@
     }
    ],
    "refs": [],
-   "follows": []
+   "follows": [],
+   "players": [
+    {
+     "name": "케이앤에스아이앤씨",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "KX넥스지",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "Iridium",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Satellite Connect Europe",
+     "role": "사례",
+     "country": "유럽"
+    },
+    {
+     "name": "Vodafone",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "AST SpaceMobile",
+     "role": "사례",
+     "country": "미국"
+    }
+   ]
   },
   {
    "key": "MVNO",
@@ -158,7 +232,19 @@
     }
    ],
    "refs": [],
-   "follows": []
+   "follows": [],
+   "players": [
+    {
+     "name": "LG유플러스",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "SK텔레콤",
+     "role": "주체",
+     "country": "한국"
+    }
+   ]
   },
   {
    "key": "SMART_CARD",
@@ -211,7 +297,24 @@
     }
    ],
    "refs": [],
-   "follows": []
+   "follows": [],
+   "players": [
+    {
+     "name": "신세계면세점",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "티머니",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "파스모",
+     "role": "사례",
+     "country": "일본"
+    }
+   ]
   },
   {
    "key": "EMERGING_OPPORTUNITY",
@@ -254,7 +357,24 @@
     }
    ],
    "refs": [],
-   "follows": []
+   "follows": [],
+   "players": [
+    {
+     "name": "LF",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "신세계면세점",
+     "role": "사례",
+     "country": "한국"
+    }
+   ]
   }
  ]
 }

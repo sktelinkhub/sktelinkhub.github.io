@@ -378,3 +378,21 @@ a.bz-arrow:hover,button.bz-arrow:hover:not(:disabled){background:var(--ink);colo
 .bz-dmsg{margin:-8px 0 14px;text-align:center;font-size:14px;color:#9a3412}
 .bz-tabs+.bz-issues{margin-top:22px}
 .bz-tabs+.post-head{margin-top:26px}
+/* 사업자 */
+.bz-tabs a.sep{margin-left:auto;border-left:1px solid var(--rule)}
+.bz-phead{margin:28px 0 8px}
+.bz-phead h1{font:700 34px/1.25 "Noto Serif KR",serif;margin:0 0 6px}
+.bz-phead p{margin:0;color:var(--mute);font-size:15px}
+.bz-role{display:inline-block;font-size:12px;font-weight:700;color:#9a3412;border:1px solid #fdba74;padding:2px 7px;margin-right:10px}
+.bz-pc{font:500 13px "Noto Sans KR",sans-serif;color:var(--mute);margin-left:6px}
+.bz-meta .bz-theme+.bz-theme{margin-left:-4px}
+a.pl{color:inherit;text-decoration:underline;text-decoration-color:#9bb8c7;text-underline-offset:3px}
+a.pl:hover{color:var(--slate)}
+.bz-pside{list-style:none;margin:0;padding:0}
+.bz-pside li{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.bz-pside li a{color:var(--ink);font-weight:600}
+.bz-pside li a:hover{text-decoration:underline;text-underline-offset:3px}
+.bz-pside small{color:var(--mute);font-size:12px;white-space:nowrap}
+.bz-back{margin:24px 0 40px;font-size:15px}
+.bz-back a{color:var(--slate);font-weight:700}
+@media(max-width:600px){.bz-tabs a.sep{margin-left:0}}
