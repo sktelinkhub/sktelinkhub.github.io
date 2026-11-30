@@ -319,3 +319,53 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .bz-past li{padding:8px 0;border-bottom:1px solid var(--rule);display:flex;gap:10px;align-items:baseline}
 .bz-past small{color:var(--mute)}
 @media(max-width:600px){.bz-list>li{grid-template-columns:1fr;gap:4px}.bz-tabs a{padding:11px 14px 10px;font-size:14px}.bz-search{min-width:100%}}
+/* 사업 인텔리전스 현황판 */
+.bz-dash{margin:28px 0 36px}
+.bz-dash-top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+.bz-dash-top h2{font:700 20px/1.3 "Noto Serif KR",serif;margin:0}
+.bz-period{display:flex;border:1px solid var(--ink)}
+.bz-period button{border:0;background:#fff;font:inherit;font-size:14px;font-weight:700;padding:7px 16px;cursor:pointer;color:var(--ink)}
+.bz-period button+button{border-left:1px solid var(--ink)}
+.bz-period button.on{background:var(--ink);color:#fff}
+.bz-kpi .ncard:hover{transform:none}
+.bz-kpi .nv{font-size:clamp(28px,3vw,38px)}
+.bz-dgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.bz-box{border:1px solid var(--rule);padding:16px 18px;background:#fff}
+.bz-box h3{font:700 15px/1.4 "Noto Sans KR",sans-serif;margin:0 0 14px}
+.hb{display:grid;grid-template-columns:96px 1fr 92px;align-items:center;gap:10px;margin:0 0 11px;font-size:14px}
+.hb .ht{height:14px;background:#eef2f4;position:relative}
+.hb .ht i{position:absolute;left:0;top:0;bottom:0;background:var(--slate)}
+.hb .hv{color:var(--mute);font-size:13px;text-align:right;white-space:nowrap}
+.vb{display:flex;align-items:flex-end;gap:10px;height:150px}
+.vc{flex:1;display:flex;flex-direction:column;align-items:center;height:100%;gap:4px}
+.vt{flex:1;width:70%;max-width:44px;position:relative;background:#f3f5f6}
+.vt i{position:absolute;left:0;right:0;bottom:0;background:var(--slate)}
+.vt i.hot{background:#c8102e;width:45%;left:auto}
+.vv{font-size:13px;font-weight:700}
+.vl{font-size:12px;color:var(--mute);white-space:nowrap}
+.bz-legend{margin:10px 0 0;font-size:12px;color:var(--mute)}
+.bz-legend i{display:inline-block;width:10px;height:10px;background:var(--slate);margin:0 4px 0 10px;vertical-align:-1px}
+.bz-legend i:first-child{margin-left:0}
+.bz-legend i.hot{background:#c8102e}
+.bz-dlist{margin:0;padding:0 0 0 20px}
+.bz-dlist li{margin:0 0 11px;line-height:1.5}
+.bz-dlist li a{color:var(--ink);font-weight:600;font-size:15px}
+.bz-dlist li a:hover{text-decoration:underline;text-underline-offset:3px}
+.bz-dlist li small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.bz-dlist .bz-theme{font-size:11px;padding:2px 6px;margin-right:6px}
+.bz-dlist li.none,.bz-trend li.none{list-style:none;margin-left:-20px;color:var(--mute);font-weight:400}
+.bz-trend{margin-top:16px;background:var(--panel);border-left:4px solid var(--slate);padding:16px 20px}
+.bz-trend h3{font:700 15px/1.4 "Noto Sans KR",sans-serif;margin:0 0 10px}
+.bz-trend ul{margin:0;padding-left:20px}
+.bz-trend li{margin:0 0 8px;font-size:15px;line-height:1.7}
+.bz-trend small{color:var(--mute);font-size:12px}
+/* 호별 카드 (날짜 좌우 이동) */
+.bz-issues{margin:0 0 40px}
+.bz-inav{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--ink);padding-bottom:12px;margin:0 0 18px}
+.bz-ititle{flex:1;text-align:center}
+.bz-ititle h2{font:700 20px/1.3 "Noto Serif KR",serif;margin:0}
+.bz-ititle span{font-size:13px;color:var(--mute)}
+.bz-arrow{width:40px;height:40px;border:1px solid var(--ink);background:#fff;font-size:22px;line-height:36px;text-align:center;cursor:pointer;color:var(--ink);padding:0;display:inline-block;box-sizing:border-box}
+a.bz-arrow:hover,button.bz-arrow:hover:not(:disabled){background:var(--ink);color:#fff}
+.bz-arrow:disabled,.bz-arrow.off{border-color:#ddd;color:#ccc;cursor:default}
+@media(max-width:800px){.bz-dgrid{grid-template-columns:1fr}.bz-kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
