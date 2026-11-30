@@ -25,3 +25,9 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 1. `data/`에 새 JSON 추가
 2. `python3 scripts/build.py`
 3. commit & push → GitHub Pages 자동 반영
+
+## 조회수 (이번 주 주요 소식)
+
+- `data/meta/site.json` — `{"hit_url": "<Apps Script 웹 앱 /exec 주소>"}`. 값이 있으면 기사 페이지가 열릴 때 조회 신호를 보낸다(브라우저당 기사별 하루 1회).
+- `data/meta/views.json` — 매일 작업이 Google 시트 "AI Link 조회수"(hits: date, id, count)에서 이번 주(ISO 주, 월~일) 날짜 행만 기사별로 합산해 쓴다: `{"updated": "YYYY-MM-DD", "week": "YYYY-Www", "counts": {"기사ID": 숫자}}`.
+- 홈 "이번 주 주요 소식" 5건 = 이번 주 기사 중 조회수 높은 순 → 부족하면 각 호 Pick 순위(1위들 최신 호부터, 다음 2위들…)로 채움.

@@ -144,6 +144,27 @@ def item_li(a, R):
 
 
 # ---------- pages ----------
+def site_conf():
+    """data/meta/site.json: {"hit_url": 조회수 웹 앱 주소}"""
+    p = os.path.join(ROOT, "data", "meta", "site.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def week_views():
+    """data/meta/views.json: {"updated": "YYYY-MM-DD", "week": "YYYY-Www", "counts": {기사ID: 이번 주 조회수}}"""
+    p = os.path.join(ROOT, "data", "meta", "views.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def hit_js(aid):
+    url = site_conf().get("hit_url", "")
+    if not url:
+        return ""
+    return ("<script>(()=>{try{const k='v:%s:'+new Date().toISOString().slice(0,10);"
+            "if(localStorage.getItem(k))return;localStorage.setItem(k,'1')}catch(e){}"
+            "new Image().src=%s+'?a=hit&id=%s&t='+Date.now()})()</script>") % (aid, json.dumps(url), aid)
+
+
 def nv_size(v):
     """숫자 카드 값이 카드 폭을 넘지 않도록 길이에 따라 글자 크기 단계를 고른다."""
     w = 0.0
@@ -198,11 +219,14 @@ def build_home(issues, arts, monthly):
     # 이번 주 주요 소식: 이번 주 각 호의 Pick을 순위별로 번갈아 뽑아 5건
     # (각 호 1위를 최신 호부터 먼저 → 그다음 각 호 2위 …). 월요일엔 그날 1~5위, 금요일엔 요일별 1위 5건.
     wk_issues = [x for x in reversed(issues) if datetime.date.fromisoformat(x["date"]).isocalendar()[:2] == (y, w)]
-    wk = []
-    for r in range(1, 6):
+    wk_arts = [a for x in wk_issues for a in x["arts"]]
+    V = week_views()
+    cnt = V.get("counts", {}) if V.get("week") == f"{y}-W{w:02d}" else {}
+    wk = sorted((a for a in wk_arts if cnt.get(a["id"], 0) > 0), key=lambda a: -cnt[a["id"]])[:5]
+    for r in range(1, 6):  # 조회가 부족하면 각 호 Pick 순위로 채움
         for x in wk_issues:
             a = next((a for a in x["arts"] if a["pick"] == r), None)
-            if a and len(wk) < 5:
+            if a and a not in wk and len(wk) < 5:
                 wk.append(a)
     week = "".join(f"""<li><a href="articles/{a['id']}.html"><span class="rank">{i}</span><span><span class="t">{E(a['title'])}</span><span class="sum">{E(a['points'][0] if a.get('points') else a.get('summary', ''))}</span><small>{E(a['sec'])} · {md(a['date'])}</small></span></a></li>""" for i, a in enumerate(wk, 1))
     if monthly:
@@ -295,7 +319,7 @@ def build_articles(issues, arts):
 <section class="side-box"><h2>분야별 보기</h2><div class="secchips">{chips}</div></section>
 </aside>
 </div>
-""" + footer()
+""" + hit_js(a["id"]) + footer()
             write(f"articles/{a['id']}.html", out)
 
 
