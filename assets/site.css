@@ -146,6 +146,9 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .ncard:hover{transform:translateY(-2px)}
 .ncard:hover .u{text-decoration:underline;text-underline-offset:3px}
 .nv{font:700 clamp(30px,3.4vw,42px)/1.1 "Noto Serif KR",serif;color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+.nv .unit{font-size:.5em;font-weight:700;letter-spacing:0;margin:0 .06em;vertical-align:baseline}
+.nv.m{font-size:clamp(28px,2.9vw,38px)}
+.nv.s{font-size:clamp(22px,2.4vw,33px);letter-spacing:-.02em}
 .nl{font-size:15px;line-height:1.5;flex:1}
 .ns{font-size:12px;color:var(--mute)}
 .ns .u{color:var(--slate)}

@@ -144,6 +144,27 @@ def item_li(a, R):
 
 
 # ---------- pages ----------
+def nv_size(v):
+    """숫자 카드 값이 카드 폭을 넘지 않도록 길이에 따라 글자 크기 단계를 고른다."""
+    w = 0.0
+    for m in re.finditer(r"[0-9][0-9.,]*|[^0-9]+", v):
+        t = m.group(0)
+        if t[0].isdigit():
+            w += sum(0.3 if c in ",." else 0.62 for c in t)
+        else:
+            w += 0.5 * sum(1.0 if ord(c) > 0x2E80 else (0.3 if c == " " else 0.6) for c in t)
+    return "" if w <= 5.4 else (" m" if w <= 7 else " s")
+
+
+def nv_html(v):
+    """숫자는 크게 두고, 숫자가 아닌 단위(조·억·원·%·GW·대 등)는 작은 글씨로 감싼다."""
+    out = []
+    for m in re.finditer(r"[0-9][0-9.,]*|[^0-9]+", v):
+        t = m.group(0)
+        out.append(E(t) if t[0].isdigit() else '<small class="unit">%s</small>' % E(t))
+    return "".join(out)
+
+
 def number_cards(d, R, title="숫자로 보는 오늘"):
     amap = {a["id"]: a for a in d["arts"]}
     cards = []
@@ -151,7 +172,7 @@ def number_cards(d, R, title="숫자로 보는 오늘"):
         a = amap.get(f"{d['date']}-{nb['ref']}")
         if not a:
             continue
-        cards.append(f"""<a class="ncard" href="{R}articles/{a['id']}.html"><strong class="nv">{E(nb['value'])}</strong><span class="nl">{E(nb['label'])}</span><span class="ns">{E(nb.get('source', ''))} · <span class="u">관련 기사 →</span></span></a>""")
+        cards.append(f"""<a class="ncard" href="{R}articles/{a['id']}.html"><strong class="nv{nv_size(nb['value'])}">{nv_html(nb['value'])}</strong><span class="nl">{E(nb['label'])}</span><span class="ns">{E(nb.get('source', ''))} · <span class="u">관련 기사 →</span></span></a>""")
     if not cards:
         return ""
     return f"""<div class="label"><h2>{title}</h2></div><div class="ngrid">{''.join(cards)}</div>"""
