@@ -1,0 +1,251 @@
+{
+ "date": "2026-11-27",
+ "issue": 0,
+ "range": "2026.11.27 ~ 11.27",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "핀란드 Elisa·오스트리아 Drei, 유럽 첫 5G SA 로밍 상용화",
+   "score": 4,
+   "market": [
+    "핀란드 Elisa와 오스트리아 Drei가 11월 27일 '유럽 최초의 상용 5G 단독모드(SA) 국제 로밍'을 시작해, 두 나라를 오가는 소비자·기업 고객과 사물인터넷 기기가 상대국의 5G SA망을 쓸 수 있게 됐습니다. 로밍 연동은 Proximus Global 계열 BICS의 플랫폼이 맡았으며, 2025년 4월 시험 이후 상용화로 이어졌습니다.",
+    "앞서 9월에는 T-Mobile과 Reliance Jio가 Syniverse를 통해 세계 첫 상용 5G SA 로밍을 열었습니다. 요금, 대상 요금제, 지원 단말은 아직 공개되지 않았습니다."
+   ],
+   "implications": [
+    "5G SA 로밍은 지연 시간·슬라이싱 같은 품질을 국경 밖에서도 보장하는 첫 단계로, 로밍이 '데이터 용량 상품'에서 '품질 보장 상품'으로 바뀌는 출발점입니다.",
+    "양자 협정을 IPX 사업자(BICS·Syniverse)가 중개하는 구조가 굳어지고 있어, 로밍 허브·IPX 연동 역량을 가진 사업자의 협상력이 커질 수 있습니다.",
+    "국내 통신3사가 5G SA를 상용화한 만큼, 해외 사업자와의 SA 로밍 협정과 기업·IoT용 SA 로밍 상품이 다음 과제로 떠오를 가능성이 큽니다."
+   ],
+   "cases": [
+    {
+     "who": "T-Mobile·Reliance Jio",
+     "what": "9월 21일 Syniverse를 통해 미국 고객이 인도 방문 시 Jio의 5G SA망을 쓰는 세계 첫 상용 SA 로밍을 개통했습니다.",
+     "name": "IMP News",
+     "url": "https://imp.news/industry/telecom/after-jio-and-t-mobile-europe-gets-commercial-standalone-5g-roaming-89386/"
+    },
+    {
+     "who": "Bouygues Telecom·iBASIS",
+     "what": "Bouygues Telecom이 국제 음성·IPX를 iBASIS에 맡기고 로밍 협상·운영까지 위탁하는 'Roaming Office'를 공동 설립했습니다.",
+     "name": "The Fast Mode",
+     "url": "https://www.thefastmode.com/technology-solutions/51017-ibasis-and-bouygues-telecom-sign-strategic-voice-ipx-and-roaming-partnership"
+    },
+    {
+     "who": "BICS·Starlink",
+     "what": "BICS가 유럽에서 스타링크 직접 위성통신 서비스의 우선 IPX 사업자로 선정돼 로밍 연동을 맡고 있습니다.",
+     "name": "SatNews",
+     "url": "https://satnews.com/2025/11/27/proximus-global-starlink-to-expand-direct-to-cell-satellite-connectivity-in-europe/"
+    }
+   ],
+   "opportunity": "기업·IoT 대상 5G SA 로밍 상품 선점",
+   "opp_detail": {
+    "target": "국제통신(로밍)",
+    "partner": "해외 SA 상용 통신사, IPX·로밍 허브 사업자, 해외 진출 기업·IoT 서비스 기업",
+    "model": "SA 로밍 협정을 먼저 확보해 저지연·슬라이싱이 필요한 기업·IoT 고객에게 프리미엄 로밍 요금을 받는 B2B 상품 방식입니다.",
+    "next": "주요 로밍 상대국의 SA 상용화 현황과 IPX 파트너의 SA 로밍 지원 일정을 조사합니다."
+   },
+   "players": [
+    {
+     "name": "Elisa",
+     "role": "주체",
+     "country": "핀란드"
+    },
+    {
+     "name": "Drei",
+     "role": "주체",
+     "country": "오스트리아"
+    },
+    {
+     "name": "BICS",
+     "role": "제휴",
+     "country": "벨기에"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Reliance Jio",
+     "role": "사례",
+     "country": "인도"
+    },
+    {
+     "name": "Syniverse",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Bouygues Telecom",
+     "role": "사례",
+     "country": "프랑스"
+    },
+    {
+     "name": "iBASIS",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "IMP News",
+     "url": "https://imp.news/industry/telecom/after-jio-and-t-mobile-europe-gets-commercial-standalone-5g-roaming-89386/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "KT SAT, 워커린스페이스와 '우주 AS' 협약…퇴역위성으로 수명연장 실증",
+   "score": 3,
+   "market": [
+    "KT SAT이 궤도상서비싱 전문 스타트업 워커린스페이스와 기술·사업 협력 업무협약(MOU)과 구매확약서(LOC)를 11월 27일 체결했습니다. 워커린스페이스는 KT SAT의 퇴역위성으로 연료 재급유·수리 등 수명연장 기술의 우주 실증을 검토하고, 두 회사는 지상국 기술·인프라에서도 협력하며 2030년 이후 KT SAT 운용 위성에 대한 적용을 단계적으로 검토합니다.",
+    "정지궤도 통신위성은 연료가 떨어져도 탑재체가 멀쩡한 경우가 많아, 수명연장으로 수천억 원대 신규 위성 발사 비용을 줄일 수 있다는 것이 배경입니다. 계약 금액과 조건은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "위성 사업자가 '새 위성 발사' 대신 '기존 위성 수명 연장'으로 설비투자를 줄이는 선택지를 갖게 되면서, 정지궤도 위성의 경제성이 다시 계산되고 있습니다.",
+    "KT SAT은 스타링크 결합 해양 솔루션, 위성 IoT 판매권에 이어 우주 서비스까지 사업 영역을 넓히고 있어, 국내 위성 서비스 경쟁이 다중궤도·다중 서비스로 커지고 있습니다.",
+    "위성 회선 재판매 사업자에게는 정지궤도 용량이 더 오래 공급될 가능성이 생기므로, 장기 용량 계약 조건을 다시 볼 여지가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Northrop Grumman·Intelsat",
+     "what": "2020년 Northrop Grumman이 Intelsat 위성의 수명연장에 세계 최초로 성공했고, 이후 미국·일본·유럽 스타트업이 잇따라 진입했습니다.",
+     "name": "유니콘팩토리",
+     "url": "https://www.unicornfactory.co.kr/article/2026112714355881284"
+    },
+    {
+     "who": "KT SAT",
+     "what": "무궁화위성과 스타링크를 결합한 해양 위성 통합 솔루션을 내놓은 데 이어 Skylo와 위성 IoT 국내 판매 계약을 맺었습니다.",
+     "name": "뉴스토마토",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1320121"
+    }
+   ],
+   "opportunity": "다중궤도 해양 위성 결합 상품 재판매",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "KT SAT 등 국내 위성 사업자, 해운·수산 기업",
+    "model": "정지궤도·저궤도 결합 회선을 도매로 받아 해운·수산 고객에게 국제전화·데이터와 묶어 재판매하는 방식입니다.",
+    "next": "국내 위성 사업자의 해양 결합 상품 도매 조건과 해운 고객의 통신비 구성을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "KT SAT",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "워커린스페이스",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "Northrop Grumman",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Intelsat",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Skylo",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "유니콘팩토리",
+     "url": "https://www.unicornfactory.co.kr/article/2026112714355881284"
+    },
+    {
+     "name": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10951937"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "eSIMX, 여행 eSIM 재판매사용 셀프서비스 도매 플랫폼 출시",
+   "score": 2,
+   "market": [
+    "미국 eSIMX가 여행 eSIM 재판매 사업자가 영업 상담 없이 계정을 만들고, 공개된 등급별 가격표를 보고, 온라인이나 API로 eSIM을 바로 구매할 수 있는 셀프서비스 플랫폼을 11월 27일 발표했습니다(11월 23일 시행). 신규 계정은 Starter 등급에서 시작하며, 개별 요금은 가입 후 공개됩니다.",
+    "여행사·앱·소규모 브랜드가 자체 eSIM 상품을 손쉽게 내놓을 수 있도록 도매 진입 장벽을 낮춘 것으로, 같은 주 왓츠앱이 앱 내 여행 eSIM 판매를 발표하는 등 eSIM 유통 채널이 빠르게 늘고 있습니다."
+   ],
+   "implications": [
+    "여행 eSIM 도매가 '영업 협상'에서 '가격표·API 셀프서비스'로 바뀌면서, 판매 채널은 폭발적으로 늘고 도매 가격 경쟁은 더 투명하고 치열해지고 있습니다.",
+    "판매 채널이 많아질수록 차별화는 원가보다 품질·고객지원·현지망 품질에서 나오므로, 통신사 계열 eSIM은 신뢰도를 강점으로 내세울 수 있습니다.",
+    "국내 여행사·항공·카드사도 자체 브랜드 eSIM 수요가 있어, 국내 사업자가 화이트라벨 도매 공급자로 나설 여지가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "eSIM Access",
+     "what": "Redtea Mobile 기반 eSIM Access가 여행사가 자체 브랜드로 eSIM을 팔 수 있는 B2B2C API를 선보였습니다.",
+     "name": "Breaking Travel News",
+     "url": "https://www.breakingtravelnews.com/news/article/esim-access-disrupts-travel-industry/"
+    },
+    {
+     "who": "Airalo·Consumer Cellular",
+     "what": "Airalo가 미국 대형 MVNO Consumer Cellular와 제휴해 MVNO 가입자에게 여행 eSIM을 제공하기 시작했습니다.",
+     "name": "Airalo",
+     "url": "https://www.airalo.com/de/about-us/press-releases/airalo-consumer-cellular"
+    }
+   ],
+   "opportunity": "여행사·카드사 대상 화이트라벨 eSIM 도매",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "여행사·항공사·카드사·여행 앱",
+    "model": "자체 eSIM 상품을 화이트라벨·API로 공급하고 판매량 기반 도매 수익을 얻는 B2B2C 방식입니다.",
+    "next": "국내 여행·카드 업계의 자체 브랜드 eSIM 수요와 해외 도매 플랫폼 가격 수준을 비교합니다."
+   },
+   "players": [
+    {
+     "name": "eSIMX",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "eSIM Access",
+     "role": "사례",
+     "country": "중국"
+    },
+    {
+     "name": "Airalo",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Consumer Cellular",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Manila Times(Plentisoft)",
+     "url": "https://www.manilatimes.net/2026/11/27/tmt-newswire/plentisoft/esimx-launches-self-service-platform-for-travel-esim-resellers/2479204"
+    },
+    {
+     "name": "Wise Voter",
+     "url": "https://wisevoter.com/world/2026/11/27/esimx-launches-self-service-platform-travel-esim-resellers"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}

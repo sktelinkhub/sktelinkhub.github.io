@@ -1,0 +1,226 @@
+{
+ "date": "2026-11-26",
+ "issue": 0,
+ "range": "2026.11.26 ~ 11.26",
+ "themes": [
+  {
+   "key": "MVNO",
+   "headline": "티플러스, 알뜰폰 5G 요금제 31종으로 확대…내년 50종 목표",
+   "score": 3,
+   "market": [
+    "태광그룹 계열 한국케이블텔레콤(KCT)의 알뜰폰 브랜드 티플러스가 5G 요금제를 10종에서 31종으로 늘린다고 11월 26일 밝혔습니다. KT망 월 4,500원(10GB, 평생 할인)부터 LG유플러스망 95GB 월 1만1,900원(7개월 할인 후 5만600원), 150GB 월 2만6,000원까지 데이터량·할인 기간·망별로 세분화했습니다.",
+    "티플러스의 5G 가입자는 10월 기준 7만7,546명으로 전체의 22%이며 1년 새 19%포인트 늘었습니다. 회사는 내년 5G 요금제를 50종으로 늘리고 밀리의서재 같은 콘텐츠 제휴 혜택도 강화할 계획입니다."
+   ],
+   "implications": [
+    "알뜰폰 가입자의 5G 전환이 빨라지면서 요금제 수와 망 선택지가 곧 경쟁력이 되고 있어, 3사 망을 모두 쓰는 멀티망 전략이 중요해지고 있습니다.",
+    "'초저가 진입 요금+일정 기간 후 정상가' 구조와 콘텐츠 제휴 결합은 가입자 확보와 ARPU 회복을 동시에 노리는 방식으로, 할인 종료 시점의 이탈 관리가 관건입니다.",
+    "같은 주에 통신3사가 5G 단독모드(SA)를 상용화하면서 알뜰폰 5G 상품은 품질 차별화 이슈를 함께 안게 될 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "LG헬로비전",
+     "what": "헬로모바일이 외국인 전용 요금제와 셀프개통을 내놓아 요금 세분화를 고객층 세분화로 넓혔습니다.",
+     "name": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/article/2026111809251259947"
+    },
+    {
+     "who": "롯데하이마트",
+     "what": "KT망 자체 알뜰폰 요금제 4종을 오프라인 매장 개통 지원과 함께 출시해 유통 채널을 경쟁력으로 삼았습니다.",
+     "name": "네이트 뉴스",
+     "url": "https://m.news.nate.com/view/20260726n11983"
+    }
+   ],
+   "opportunity": "멀티망 5G 알뜰폰+콘텐츠 결합 요금제",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "도매 제공 통신사, 독서·OTT 등 콘텐츠 구독 서비스",
+    "model": "망별 5G 요금제를 세분화하고 콘텐츠 구독을 묶어 할인 종료 이후에도 유지할 이유를 만드는 결합 요금제 방식입니다.",
+    "next": "자사 알뜰폰 5G 비중과 요금제 수를 경쟁사와 비교하고, 콘텐츠 제휴 후보의 단가를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "티플러스",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "한국케이블텔레콤",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "KT",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "LG헬로비전",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "롯데하이마트",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "이데일리",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02053286645649656"
+    },
+    {
+     "name": "아이티데일리",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243221"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "headline": "필리핀 Smart, 국가 신분증 얼굴 인증을 SIM 등록에 첫 연동",
+   "score": 3,
+   "market": [
+    "필리핀 통신사 Smart Communications가 필리핀 통계청(PSA)의 국가 신분증 인증 서비스를 SIM 등록 포털에 연동한 첫 통신사가 됐다고 11월 26일 보도됐습니다. Smart 선불·TNT 가입자는 실시간 얼굴 촬영으로 본인을 확인하며, 등록 시간이 약 3분에서 1분 이내로 줄었습니다.",
+    "이번 연동은 SIM을 100개 넘게 보유한 가입자를 15일 안에 재검증하라는 통신위원회(NTC) 명령에 대응하는 성격이 큽니다. Smart 측은 5년 안에 통신 인증이 고객의 AI 에이전트까지 검증하는 단계로 확장돼야 한다고 내다봤습니다."
+   ],
+   "implications": [
+    "SIM 실명 확인 규제가 강화될수록 통신사는 공공 신원 인증과 SIM 개통을 묶는 '디지털 신원 관문' 역할을 맡게 되며, 이는 인증 API 사업으로 이어질 수 있습니다.",
+    "유럽도 2026년 말까지 디지털 신원 지갑을 제공하고 통신사가 이를 받아들여야 하는 일정이 잡혀 있어, SIM 개통·번호이동 시 신원 지갑 인증이 표준 절차가 될 가능성이 큽니다.",
+    "eSIM 셀프개통이 늘어날수록 비대면 본인확인 품질이 개통 전환율과 사기 방지를 함께 좌우하므로, 인증 기술 선택이 사업 경쟁력이 됩니다."
+   ],
+   "cases": [
+    {
+     "who": "EU",
+     "what": "회원국은 2026년 12월 24일까지 디지털 신원 지갑을 제공해야 하고, 1년 뒤에는 통신사를 포함한 규제 대상 기업이 이를 신원 확인 수단으로 받아들여야 합니다.",
+     "name": "GDPR Local",
+     "url": "https://gdprlocal.com/eu-digital-identity-wallet/"
+    },
+    {
+     "who": "walt.id",
+     "what": "eIDAS 2가 시행되면 통신 계약·SIM 등록을 신원 증명 한 번으로 끝낼 수 있고 SIM 스와프·번호이동 보호에도 쓸 수 있다고 분석했습니다.",
+     "name": "walt.id",
+     "url": "https://walt.id/eidas2/telecommunications"
+    }
+   ],
+   "opportunity": "eSIM 셀프개통용 모바일 신분증 인증 연동",
+   "opp_detail": {
+    "target": "Smart Card (eSIM 개통·인증)",
+    "partner": "모바일 신분증·간편인증 사업자, 정부 디지털 신원 플랫폼",
+    "model": "eSIM·알뜰폰 비대면 개통에 모바일 신분증 인증을 붙여 개통 시간을 줄이고, 인증 기능을 다른 사업자에게 API로 제공해 건당 수수료를 받는 방식입니다.",
+    "next": "국내 모바일 신분증의 민간 개통 활용 조건과 현재 셀프개통 이탈 구간을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Smart Communications",
+     "role": "주체",
+     "country": "필리핀"
+    },
+    {
+     "name": "EU",
+     "role": "사례",
+     "country": "유럽"
+    },
+    {
+     "name": "walt.id",
+     "role": "사례",
+     "country": "독일"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ID Tech Wire",
+     "url": "https://idtechwire.com/id-tech-digest-november-26-2026/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "남아공 Vodacom·Absa, MVNO 대신 '은행+통신' 결합 제휴",
+   "score": 3,
+   "market": [
+    "남아공 1위 통신사 Vodacom이 금융그룹 Absa와 은행·모바일 서비스를 결합하는 제휴를 11월 26일 발표했습니다. 두 회사는 디지털 서비스, 로열티(리워드), 단말 할부 금융에서 새 상품을 만들고 고객 유치도 함께 모색하기로 했으며, Vodacom이 통신 관계를, Absa가 금융 관계를 각각 맡고 상품·캠페인·혜택만 공동 설계합니다.",
+    "Capitec, FNB, Standard Bank, Nedbank 등 남아공 경쟁 은행들은 이미 자체 MVNO를 운영 중이며, Absa도 2025년 10월부터 MVNO를 검토해 왔습니다. Vodacom은 이번 제휴가 단독 MVNO 모델을 넘어서는 방식이라고 설명했고, 일정과 수치는 공개하지 않았습니다."
+   ],
+   "implications": [
+    "은행의 통신 진출 방식이 '직접 MVNO 운영'에서 '통신사와 고객 관계를 나눠 갖는 결합 제휴'로 다양해지고 있어, 통신사 입장에서는 금융사를 경쟁자가 아닌 채널로 끌어들이는 선택지가 생겼습니다.",
+    "단말 할부 금융과 리워드 결합은 통신 요금 할인보다 고객 체감 가치가 크고 해지를 막는 효과가 있어, 보조금 경쟁이 약해진 시장에서 유효한 락인 수단입니다.",
+    "국내 은행·핀테크의 알뜰폰 제휴 요금제도 많아진 만큼, 단순 요금제 판매를 넘어 금융 혜택·할부를 공동 설계하는 구조로 고도화할 여지가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "하나은행·프리텔레콤",
+     "what": "하나은행이 알뜰폰 사업자 프리텔레콤과 제휴 요금제를 내놓고 하나은행 계좌 자동이체 시 요금을 할인해 주는 금융·통신 결합 상품을 운영하고 있습니다.",
+     "name": "브릿지경제",
+     "url": "https://www.viva100.com/article/20250806501156"
+    },
+    {
+     "who": "ING·Gigs",
+     "what": "유럽 은행 ING가 Gigs와 손잡고 9개 시장에서 은행 앱 안에 여행 eSIM을 넣어 구독형 상품의 일부로 묶었습니다.",
+     "name": "Fortune(EZ Newswire)",
+     "url": "https://fortune.com/press-releases/ing-gigs-travel-esim-global-connectivity-2026-11-02/"
+    }
+   ],
+   "opportunity": "금융사 공동설계형 알뜰폰·할부 결합 상품",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "은행·카드사·핀테크(리워드·단말 할부 보유사)",
+    "model": "회선은 SK텔링크가, 금융 관계는 제휴사가 맡고 요금 할인·리워드·단말 할부를 공동 설계해 유치 수수료와 회선 매출을 나누는 방식입니다.",
+    "next": "기존 금융 제휴 요금제의 유지율을 점검하고 할부 금융을 가진 제휴 후보와 역할 분담안을 협의합니다."
+   },
+   "players": [
+    {
+     "name": "Vodacom",
+     "role": "주체",
+     "country": "남아공"
+    },
+    {
+     "name": "Absa",
+     "role": "주체",
+     "country": "남아공"
+    },
+    {
+     "name": "Capitec",
+     "role": "사례",
+     "country": "남아공"
+    },
+    {
+     "name": "하나은행",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "프리텔레콤",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "ING",
+     "role": "사례",
+     "country": "네덜란드"
+    },
+    {
+     "name": "Gigs",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Telecom Review Africa",
+     "url": "https://www.telecomreviewafrica.com/articles/telecom-operators/29516-vodacom-looks-beyond-the-mvno-model-with-new-banking-and-mobile-partnership/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
