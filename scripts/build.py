@@ -174,11 +174,11 @@ def share_bar(a, cls=""):
     mail = f"mailto:?subject={quote(subject)}&body={quote(body)}"
     tg = f"https://t.me/share/url?url={quote(url, safe='')}&text={quote(a['title'])}"
     return (f'<div class="share {cls}">'
-            f'<button type="button" class="sh-btn sh-native" hidden data-url="{E(url)}" data-title="{E(a["title"])}">{ICON_SHARE}<span>공유하기</span></button>'
-            f'<button type="button" class="sh-btn sh-copy" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
-            f'<a class="sh-btn" href="{E(mail)}">{ICON_MAIL}<span>메일</span></a>'
-            f'<button type="button" class="sh-btn sh-kakao" hidden data-url="{E(url)}" data-title="{E(a["title"])}" data-desc="{E(summ)}">{ICON_KAKAO}<span>카카오톡</span></button>'
-            f'<a class="sh-btn sh-tg" href="{E(tg)}" target="_blank" rel="noopener">{ICON_TG}<span>텔레그램</span></a>'
+            f'<button type="button" class="sh-btn sh-native" hidden aria-label="공유하기" title="공유하기" data-url="{E(url)}" data-title="{E(a["title"])}">{ICON_SHARE}<span>공유하기</span></button>'
+            f'<button type="button" class="sh-btn sh-copy" aria-label="링크 복사" title="링크 복사" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
+            f'<a class="sh-btn" aria-label="메일로 보내기" title="메일로 보내기" href="{E(mail)}">{ICON_MAIL}<span>메일</span></a>'
+            f'<button type="button" class="sh-btn sh-kakao" hidden aria-label="카카오톡으로 공유" title="카카오톡으로 공유" data-url="{E(url)}" data-title="{E(a["title"])}" data-desc="{E(summ)}">{ICON_KAKAO}<span>카카오톡</span></button>'
+            f'<a class="sh-btn sh-tg" aria-label="텔레그램으로 공유" title="텔레그램으로 공유" href="{E(tg)}" target="_blank" rel="noopener">{ICON_TG}<span>텔레그램</span></a>'
             f'<span class="sh-msg" role="status" aria-live="polite"></span></div>')
 
 
@@ -342,13 +342,14 @@ def build_articles(issues, arts):
 <header class="post-head">
 <span class="kick">{E(kick)}{E(tagline(a))}</span>
 <h1>{E(a['title'])}</h1>
-<div class="post-meta"><span class="meta">{E(kdate(a['date']))} · <a class="u" href="{R}{a['idate']}.html">제{a['issue']}호 Daily Letter에 수록</a></span>{share_bar(a)}</div>
+<div class="post-meta"><span class="meta">{E(kdate(a['date']))} · <a class="u" href="{R}{a['idate']}.html">제{a['issue']}호 Daily Letter에 수록</a></span>{share_bar(a, "icons")}</div>
 </header>
 <div class="post-grid">
 <div>
 <article class="post">
 {body}
 <div class="srcs"><h2>원 출처</h2><ul>{srcs}</ul></div>
+<div class="share-end"><span>이 소식을 팀과 나누기</span>{share_bar(a, "end")}</div>
 </article>
 {pn}
 <section class="related"><div class="label"><h3>{E(a['sec'])} 관련 소식</h3><a href="{R}sectors/{SLUG[a['sec']]}.html">전체 보기 ›</a></div><ul class="list">{''.join(item_li(x, R) for x in rel) or '<li><span></span><p>아직 다른 소식이 없습니다.</p></li>'}</ul></section>

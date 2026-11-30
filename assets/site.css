@@ -194,6 +194,11 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .sh-btn:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
 .sh-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .sh-btn[hidden]{display:none}
+.share.icons{gap:6px}
+.share.icons .sh-btn{width:36px;height:36px;padding:0;justify-content:center}
+.share.icons .sh-btn>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.share.icons .sh-btn svg{width:17px;height:17px}
+.share.icons .sh-msg{order:-1}
 .sh-btn svg.fill{fill:currentColor;stroke:none}
 .sh-kakao{background:#FEE500;border-color:#FEE500;color:#191919}
 .sh-kakao:hover{background:#F5DC00;border-color:#F5DC00}
