@@ -396,3 +396,5 @@ a.pl:hover{color:var(--slate)}
 .bz-back{margin:24px 0 40px;font-size:15px}
 .bz-back a{color:var(--slate);font-weight:700}
 @media(max-width:600px){.bz-tabs a.sep{margin-left:0}}
+.bz-cnt{color:var(--mute);font-size:13px}
+.bz-cnt b{display:block;font:700 28px/1 "Noto Serif KR",serif;color:var(--ink);margin-bottom:4px}

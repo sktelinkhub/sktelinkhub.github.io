@@ -278,10 +278,10 @@ def build_biz(B, issues_daily, arts):
             if h["theme"] not in secs:
                 secs.append(h["theme"])
         hay = " ".join([e["name"], e["country"]] + secs + [h["headline"] for h, _ in e["hits"]]).lower()
-        prow.append(f'<li data-q="{E(hay)}"><span class="d">{B.short(e["hits"][0][0]["idate"])}</span><div>'
+        prow.append(f'<li data-q="{E(hay)}"><span class="d bz-cnt"><b>{len(e["hits"])}</b>건 언급</span><div>'
                     f'<div class="bz-meta">{"".join("<span class=bz-theme>" + E(t) + "</span>" for t in secs)}</div>'
                     f'<h3><a class="t" href="players/{e["slug"]}.html">{E(e["name"])}</a> <small class="bz-pc">{E(e["country"])}</small></h3>'
-                    f'<p>언급 {len(e["hits"])}건 · 최근: {E(e["hits"][0][0]["headline"])}</p></div></li>')
+                    f'<p>최근 {B.short(e["hits"][0][0]["idate"])} · {E(e["hits"][0][0]["headline"])}</p></div></li>')
     out = B.head(f"사업자 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "players", counts, len(players))}
 {LIST_TPL.format(rows="".join(prow), ph="사업자", empty="" if players else "<p class=empty-msg>아직 등장한 사업자가 없습니다.</p>")}
