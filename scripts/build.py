@@ -158,9 +158,9 @@ def week_views():
 
 
 ICON_LINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>'
-ICON_TG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 2.8 11.6c-.9.4-.9 1.6.1 1.9l4.6 1.4 1.8 5.4c.3.8 1.3 1 1.9.4l2.6-2.5 4.7 3.5c.7.5 1.7.1 1.9-.8L23 5.9c.2-1-.7-1.8-1.5-1.4Z"/><path d="m7.6 14.8 10-6.3-7.6 7.4"/></svg>'
+ICON_TG = '<svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 4.2 3.2 10.9c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 1.7 5.3c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.2-2.1 4.6 3.4c.8.5 1.4.2 1.6-.8l2.9-13.8c.3-1.2-.4-1.7-1.5-1.3Zm-3.3 3.6-8 7.2-.3 3.3-1.4-4.6 9.3-5.9c.4-.3.8-.1.4 0Z"/></svg>'
 ICON_SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'
-ICON_KAKAO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9l-.9 3.3c-.1.3.3.6.6.4l3.9-2.6c.4 0 .8.1 1.2.1 5 0 9-3.1 9-7.1S17 4 12 4Z"/></svg>'
+ICON_KAKAO = '<svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9l-.9 3.3c-.1.3.3.6.6.4l3.9-2.6c.4 0 .8.1 1.2.1 5 0 9-3.1 9-7.1S17 4 12 4Z"/></svg>'
 ICON_MAIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>'
 
 
@@ -176,9 +176,9 @@ def share_bar(a, cls=""):
     return (f'<div class="share {cls}">'
             f'<button type="button" class="sh-btn sh-native" hidden data-url="{E(url)}" data-title="{E(a["title"])}">{ICON_SHARE}<span>공유하기</span></button>'
             f'<button type="button" class="sh-btn sh-copy" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
-            f'<button type="button" class="sh-btn sh-kakao" hidden data-url="{E(url)}" data-title="{E(a["title"])}" data-desc="{E(summ)}">{ICON_KAKAO}<span>카카오톡</span></button>'
             f'<a class="sh-btn" href="{E(mail)}">{ICON_MAIL}<span>메일</span></a>'
-            f'<a class="sh-btn" href="{E(tg)}" target="_blank" rel="noopener">{ICON_TG}<span>텔레그램</span></a>'
+            f'<button type="button" class="sh-btn sh-kakao" hidden data-url="{E(url)}" data-title="{E(a["title"])}" data-desc="{E(summ)}">{ICON_KAKAO}<span>카카오톡</span></button>'
+            f'<a class="sh-btn sh-tg" href="{E(tg)}" target="_blank" rel="noopener">{ICON_TG}<span>텔레그램</span></a>'
             f'<span class="sh-msg" role="status" aria-live="polite"></span></div>')
 
 
