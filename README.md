@@ -44,3 +44,23 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 ## 발행 상태
 
 - `mail/status.json` — 공휴일이라 발행하지 않는 날 매일 작업이 `{"date": "YYYY-MM-DD", "status": "holiday"}`로 덮어쓴다. 발송기는 9시까지 새 호가 없으면 경고 메일을 보내되, 이 파일이 오늘 날짜 holiday면 보내지 않는다.
+
+## 사업 인텔리전스 (biz)
+
+- 데이터: `data/biz/YYYY-MM-DD.json`
+  ```
+  {"date": "YYYY-MM-DD", "issue": N, "range": "YYYY.MM.DD ~ MM.DD",
+   "themes": [ {"key": "INTL_COMM|SATELLITE|MVNO|SMART_CARD|EMERGING_OPPORTUNITY",
+                "headline": "핵심 헤드라인", "score": 1~5,
+                "market": ["시장 분석 문단", ...],          # 2~3문단, 첫 문장은 목록·메일 요약으로 쓰임
+                "implications": ["시사점1", "시사점2"],       # 1~2개
+                "cases": "사례(확인된 기업·사건)",
+                "opportunity": "잠재 기회(30자 이내)",
+                "sources": [{"name": "매체", "url": "..."}],  # 주요 분석 근거 원문
+                "refs": [{"title": "함께 볼 뉴스 제목", "name": "매체", "url": "...", "note": "한 줄"}],  # 최대 2
+                "follows": ["이전 사업 인텔리전스 ID"] } ] }
+  ```
+  분석할 소식이 없는 부문은 themes에서 뺀다(페이지에 "없음"으로 표시).
+- ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/<ID>.html`.
+- 페이지: `biz/index.html`(최신 호+지난 호), `biz/YYYY-MM-DD.html`, `biz/<intl|satellite|mvno|smartcard|emerging>.html`. 홈에 최신 호 블록, 검색에 포함.
+- 메일: `templates/mail_biz.html` → `mail/biz-latest.json` (type "biz", id "biz-YYYY-MM-DD").

@@ -9,7 +9,7 @@ python3 scripts/build.py 한 번으로 data/*.json 전체에서 아래를 생성
   YYYY-MM-DD.html                  호별 Daily Letter (#pick-1..5 / #sectors 유지)
   monthly/index.html               월간 리뷰 목록 (monthly/YYYY-MM.html 은 월간 작업이 직접 작성)
 """
-import json, glob, os, re, html, datetime, hashlib
+import json, glob, os, re, html, datetime, hashlib, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_NAME = "AI Link"
@@ -93,6 +93,7 @@ def head(title, R):
 
 def header(R, latest, current=None):
     nav = "".join(f'<a href="{R}sectors/{s}.html"{" aria-current=page" if current == n else ""}>{E(n)}</a>' for n, s in SECTORS)
+    nav += f'<a class="nav-biz" href="{R}biz/index.html"{" aria-current=page" if current == "biz" else ""}>사업 인텔리전스</a>'
     nav += f'<a href="{R}monthly/"{" aria-current=page" if current == "monthly" else ""}>월간 리뷰</a>'
     return f"""
 <div class="top"><span><b id="today">{E(kdate(latest['date']))}</b> <span class="latest">· 최신 <a class="u" href="{R}{latest['date']}.html">제{latest['issue']}호</a> {md(latest['date'])} 발행</span></span></div>
@@ -255,7 +256,7 @@ def number_cards(d, R, title="숫자로 보는 오늘"):
     return f"""<div class="label"><h2>{title}</h2></div><div class="ngrid">{''.join(cards)}</div>"""
 
 
-def build_home(issues, arts, monthly):
+def build_home(issues, arts, monthly, bizblock=""):
     L = issues[-1]
     picks = [a for a in L["arts"] if a["pick"]]
     p1 = picks[0]
@@ -296,6 +297,7 @@ def build_home(issues, arts, monthly):
 <div class="label"><h2>Today's Pick</h2><span>제{L['issue']}호 · 수집 범위 {E(L['range'])} · <a href="{L['date']}.html">이번 호 전체 보기</a></span></div>
 <div class="hero">{hero}<ol class="side">{side}</ol></div>
 {nums}
+{bizblock}
 <div class="label"><h2>분야별 소식</h2></div>
 <div class="grid">{''.join(cards)}</div>
 <div class="lower">
@@ -445,10 +447,10 @@ def build_letters(issues, monthly):
         write(f"{d['date']}.html", out)
 
 
-def build_search(issues, arts):
+def build_search(issues, arts, extra=()):
     L = issues[-1]
     idx = [{"id": a["id"], "t": a["title"], "s": a["sec"], "y": a["type"], "d": short(a["date"]),
-            "x": " ".join([a["summary"], a["detail"], a["why"], a["region"], a["subtitle"]] + a["points"] + a["body"])} for a in arts]
+            "x": " ".join([a["summary"], a["detail"], a["why"], a["region"], a["subtitle"]] + a["points"] + a["body"])} for a in arts] + list(extra)
     write("search-index.json", json.dumps(idx, ensure_ascii=False))
     opts_s = "".join(f'<option>{E(n)}</option>' for n, _ in SECTORS)
     opts_t = "".join(f'<option>{E(t)}</option>' for t in TYPES)
@@ -506,13 +508,15 @@ def build_letter_index(issues):
 def main():
     issues, arts = load()
     monthly = build_monthly_index(issues)
-    build_home(issues, arts, monthly)
+    import biz as BZ
+    biz, biz_items = BZ.build_biz(sys.modules[__name__], issues, arts)
+    build_home(issues, arts, monthly, BZ.home_block(biz))
     build_sectors(issues, arts)
     build_articles(issues, arts)
     build_letters(issues, monthly)
-    build_search(issues, arts)
+    build_search(issues, arts, BZ.search_entries(biz_items, short))
     build_letter_index(issues)
-    print(f"built: {len(issues)} issue(s), {len(arts)} article(s), {len(monthly)} monthly")
+    print(f"built: {len(issues)} issue(s), {len(arts)} article(s), {len(monthly)} monthly, {len(biz)} biz")
 
 
 if __name__ == "__main__":
