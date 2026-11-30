@@ -349,7 +349,6 @@ def build_articles(issues, arts):
 <article class="post">
 {body}
 <div class="srcs"><h2>원 출처</h2><ul>{srcs}</ul></div>
-<div class="share-end"><span>이 소식을 팀과 나누기</span>{share_bar(a, "end")}</div>
 </article>
 {pn}
 <section class="related"><div class="label"><h3>{E(a['sec'])} 관련 소식</h3><a href="{R}sectors/{SLUG[a['sec']]}.html">전체 보기 ›</a></div><ul class="list">{''.join(item_li(x, R) for x in rel) or '<li><span></span><p>아직 다른 소식이 없습니다.</p></li>'}</ul></section>
