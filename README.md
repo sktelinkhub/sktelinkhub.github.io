@@ -31,3 +31,16 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 - `data/meta/site.json` — `{"hit_url": "<Apps Script 웹 앱 /exec 주소>"}`. 값이 있으면 기사 페이지가 열릴 때 조회 신호를 보낸다(브라우저당 기사별 하루 1회).
 - `data/meta/views.json` — 매일 작업이 Google 시트 "AI Link 조회수"(hits: date, id, count)에서 이번 주(ISO 주, 월~일) 날짜 행만 기사별로 합산해 쓴다: `{"updated": "YYYY-MM-DD", "week": "YYYY-Www", "counts": {"기사ID": 숫자}}`.
 - 홈 "이번 주 주요 소식" 5건 = 이번 주 기사 중 조회수 높은 순 → 부족하면 각 호 Pick 순위(1위들 최신 호부터, 다음 2위들…)로 채움.
+
+## 후속 보도 연결 (이 소식의 흐름)
+
+- picks/others 각 항목에 선택 필드 `follows`: 이 소식이 이어받는 **이전 기사 ID** 배열 (예: `["2026-11-27-p1"]`). 같은 사건·같은 주체의 후속 전개일 때만 넣는다(단순히 같은 분야인 것은 제외).
+- 빌드가 follows와 그 역방향을 따라 묶어, 묶음이 2건 이상이면 기사 페이지에 "이 소식의 흐름" 타임라인을 날짜순으로 보여 준다.
+
+## 유용해요 (👍)
+
+- 기사 끝 "유용해요" 버튼 → Apps Script `?a=like&id=…` → 같은 시트의 `likes` 탭(date, id, count). 브라우저당 기사별 1회.
+
+## 발행 상태
+
+- `mail/status.json` — 공휴일이라 발행하지 않는 날 매일 작업이 `{"date": "YYYY-MM-DD", "status": "holiday"}`로 덮어쓴다. 발송기는 9시까지 새 호가 없으면 경고 메일을 보내되, 이 파일이 오늘 날짜 holiday면 보내지 않는다.

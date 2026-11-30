@@ -208,3 +208,29 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .share-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 0;padding:16px 18px;background:var(--panel)}
 .share-end>span{font-weight:700;font-size:15px}
 @media (prefers-reduced-motion:reduce){.sh-btn{transition:none}}
+
+/* 이 소식의 흐름 (후속 보도) */
+.story{margin:30px 0 0;padding:20px 22px 8px;border:1px solid var(--rule);border-top:3px solid var(--ink)}
+.story h2{font:700 17px/1.4 "Noto Sans KR",sans-serif;margin:0 0 14px}
+.story h2 span{font-weight:500;color:var(--mute);font-size:14px;margin-left:4px}
+.story ol{list-style:none;margin:0;padding:0;position:relative}
+.story li{position:relative;padding:0 0 16px 22px}
+.story li::before{content:"";position:absolute;left:4px;top:7px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #9aa5ae}
+.story li:not(:last-child)::after{content:"";position:absolute;left:9px;top:19px;bottom:-1px;width:1px;background:#d5dbe0}
+.story li.cur::before{background:var(--red);border-color:var(--red)}
+.story time{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.story a{color:var(--ink)}
+.story a:hover .t{text-decoration:underline;text-underline-offset:3px}
+.story li.cur .t{font-weight:700}
+.story em{font-style:normal;font-size:12px;white-space:nowrap;color:var(--red);margin-left:8px;font-weight:700}
+
+/* 유용해요 */
+.like{display:flex;align-items:center;justify-content:center;gap:14px;margin:30px 0 0;padding:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.like>span{font-size:15px;color:#444}
+.like-btn{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 16px;border:1px solid var(--ink);background:#fff;color:var(--ink);font:700 14px/1 "Noto Sans KR",sans-serif;cursor:pointer;transition:background .15s,color .15s}
+.like-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.like-btn:hover{background:#f4f4f2}
+.like-btn[aria-pressed=true]{background:var(--ink);color:#fff;cursor:default}
+.like-btn[aria-pressed=true] svg{fill:currentColor}
+.like-btn:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.like-btn{transition:none}}

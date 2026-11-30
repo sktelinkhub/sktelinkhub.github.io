@@ -60,14 +60,14 @@ def load():
                                   points=p.get("points", []), why=p.get("why", ""), detail="",
                                   summary=(p.get("points") or [""])[0], sources=p.get("sources", []),
                                   subtitle=p.get("subtitle", ""), body=p.get("body", []), impl=p.get("implications", []),
-                                  date=to_iso(y, p["date"])))
+                                  follows=p.get("follows", []), date=to_iso(y, p["date"])))
         for j, o in enumerate(d["others"], 1):
             d["arts"].append(dict(id=f"{d['date']}-{j:02d}", issue=d["issue"], idate=d["date"], pick=0, sec=o["sec"],
                                   type=o.get("type", ""), region=o.get("region", ""), title=o["title"], points=[],
                                   why="", detail=o.get("detail", ""), summary=o["summary"],
                                   sources=[{"name": o["src_name"], "url": o["src_url"]}] + o.get("more_sources", []),
                                   subtitle=o.get("subtitle", ""), body=o.get("body", []), impl=o.get("implications", []),
-                                  date=to_iso(y, o["date"])))
+                                  follows=o.get("follows", []), date=to_iso(y, o["date"])))
         arts += d["arts"]
         issues.append(d)
     issues.sort(key=lambda x: x["date"])
@@ -196,6 +196,22 @@ def kakao_js():
             "Kakao.Share.sendDefault({objectType:'text',text:x,link:{webUrl:u,mobileWebUrl:u},buttonTitle:'기사 보기'})})})}catch(e){}\"></script>") % key
 
 
+ICON_THUMB = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3Zm0 0 4.2-7.3c.3-.5 1-.7 1.5-.4 1 .6 1.5 1.8 1.2 2.9L13.2 9H19a2 2 0 0 1 2 2.3l-1.3 8A2 2 0 0 1 17.7 21H7"/></svg>'
+
+
+def like_html(aid):
+    url = site_conf().get("hit_url", "")
+    if not url:
+        return ""
+    return (f'<div class="like"><span>이 소식이 도움이 됐나요?</span>'
+            f'<button type="button" class="like-btn" data-id="{aid}" aria-pressed="false">{ICON_THUMB}<span class="lb">유용해요</span></button></div>'
+            "<script>(()=>{const b=document.querySelector('.like-btn');if(!b)return;const id=b.dataset.id,k='like:'+id;"
+            "const on=()=>{b.setAttribute('aria-pressed','true');b.disabled=true;b.querySelector('.lb').textContent='고마워요!'};"
+            "try{if(localStorage.getItem(k)){on();b.querySelector('.lb').textContent='유용했어요'}}catch(e){}"
+            "b.addEventListener('click',()=>{try{localStorage.setItem(k,'1')}catch(e){}"
+            "new Image().src=%s+'?a=like&id='+id+'&t='+Date.now();on()})})()</script>") % json.dumps(url)
+
+
 def hit_js(aid):
     url = site_conf().get("hit_url", "")
     if not url:
@@ -309,9 +325,38 @@ b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-
         write(f"sectors/{s}.html", out)
 
 
+def story_chain(a, amap, back):
+    """follows(이전 보도)와 그 역방향(후속 보도)을 따라 이어진 기사 묶음을 날짜순으로."""
+    seen, todo = set(), [a["id"]]
+    while todo:
+        i = todo.pop()
+        if i in seen or i not in amap:
+            continue
+        seen.add(i)
+        todo += amap[i].get("follows", []) + back.get(i, [])
+    return sorted((amap[i] for i in seen), key=lambda x: (x["date"], x["idate"], x["id"]))
+
+
+def story_html(a, chain):
+    if len(chain) < 2:
+        return ""
+    items = []
+    for x in chain:
+        cur = x["id"] == a["id"]
+        t = f'<span class="t">{E(x["title"])}</span>'
+        link = t if cur else f'<a href="{x["id"]}.html">{t}</a>'
+        items.append(f'<li{" class=cur aria-current=page" if cur else ""}><time>{E(kdate(x["date"]))}{"<em>지금 보는 기사</em>" if cur else ""}</time>{link}</li>')
+    return f'<section class="story"><h2>이 소식의 흐름 <span>{len(chain)}건</span></h2><ol>{"".join(items)}</ol></section>'
+
+
 def build_articles(issues, arts):
     R = "../"
     L = issues[-1]
+    amap = {x["id"]: x for x in arts}
+    back = {}
+    for x in arts:
+        for f in x.get("follows", []):
+            back.setdefault(f, []).append(x["id"])
     for d in issues:
         A = d["arts"]
         for k, a in enumerate(A):
@@ -348,6 +393,8 @@ def build_articles(issues, arts):
 <div>
 <article class="post">
 {body}
+{like_html(a["id"])}
+{story_html(a, story_chain(a, amap, back))}
 <div class="srcs"><h2>원 출처</h2><ul>{srcs}</ul></div>
 <div class="share-end"><span>이 소식을 공유하기</span>{share_bar(a, "end")}</div>
 </article>
