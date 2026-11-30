@@ -114,7 +114,7 @@ LIST_JS = """<script>
 document.querySelectorAll('[data-bzlist]').forEach(function(w){
   var rows=[].slice.call(w.querySelectorAll('.bz-list>li')); if(!rows.length){w.querySelector('.bz-tool').hidden=true;return;}
   var inp=w.querySelector('input'), sel=w.querySelector('select'), pager=w.querySelector('.bz-pager'),
-      cnt=w.querySelector('.bz-count'), none=w.querySelector('.bz-none'), page=1, size=5;
+      none=w.querySelector('.bz-none'), page=1, size=5;
   try{var v=localStorage.getItem('bzSize'); if(v){size=+v; sel.value=v;}}catch(e){}
   function hits(){var q=inp.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);
     return rows.filter(function(r){var h=r.getAttribute('data-q');return q.every(function(t){return h.indexOf(t)>-1;});});}
@@ -123,13 +123,14 @@ document.querySelectorAll('[data-bzlist]').forEach(function(w){
     b.onclick=function(){page=p;draw();w.scrollIntoView({block:'start',behavior:'smooth'});}; pager.appendChild(b);}
   function draw(){var h=hits(), pages=Math.max(1,Math.ceil(h.length/size)); if(page>pages)page=pages;
     rows.forEach(function(r){r.hidden=true;}); h.slice((page-1)*size,page*size).forEach(function(r){r.hidden=false;});
-    none.hidden=h.length>0; cnt.textContent=(inp.value.trim()?'검색 결과 ':'전체 ')+h.length+'건';
+    none.hidden=h.length>0;
     pager.innerHTML=''; if(pages<2)return;
     btn('‹',page-1,page===1,false,'이전 페이지');
     var a=Math.max(1,page-2), b=Math.min(pages,a+4); a=Math.max(1,b-4);
     for(var i=a;i<=b;i++)btn(String(i),i,false,i===page);
     btn('›',page+1,page===pages,false,'다음 페이지');}
   inp.addEventListener('input',function(){page=1;draw();});
+  w.querySelector('form').addEventListener('submit',function(){page=1;draw();});
   sel.addEventListener('change',function(){size=+sel.value;page=1;try{localStorage.setItem('bzSize',sel.value);}catch(e){}draw();});
   draw();
 });
@@ -168,13 +169,10 @@ def build_biz(B, issues_daily, arts):
         out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 <div class="crumb"><a href="../index.html">홈</a> › <a href="index.html">사업 인텔리전스</a></div>
 <nav class="bz-tabs" aria-label="사업 부문">{tabs}</nav>
-<div class="page-head bz-head"><h1>{E('사업 인텔리전스' if key == 'ALL' else title)}</h1><p>{E(desc)}</p></div>
 {lead}
 <section class="bz-list-wrap" data-bzlist>
 <div class="bz-tool">
-<div class="bz-search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-<input type="search" placeholder="{E('전체' if key == 'ALL' else title)}에서 검색 (기업·키워드·기회)" aria-label="검색"></div>
-<span class="bz-count" aria-live="polite"></span>
+<form class="bz-search" role="search" onsubmit="return false"><input type="search" placeholder="{E('전체' if key == 'ALL' else title)}에서 검색 (기업·키워드·기회)" aria-label="검색"><button type="submit">검색</button></form>
 <label class="bz-size">보기 <select aria-label="한 페이지에 보기"><option value="5">5개씩</option><option value="10">10개씩</option><option value="15">15개씩</option><option value="20">20개씩</option></select></label>
 </div>
 <ul class="bz-list">{rows}</ul>
