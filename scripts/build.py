@@ -87,6 +87,11 @@ def head(title, R):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="{R}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{R}assets/favicon-32.png">
+<link rel="apple-touch-icon" href="{R}assets/apple-touch-icon.png">
+<link rel="manifest" href="{R}manifest.webmanifest">
+<meta name="theme-color" content="#121212">
 <title>{E(title)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{R}assets/site.css?v={CSS_VER}">
