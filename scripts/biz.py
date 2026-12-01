@@ -167,8 +167,7 @@ def tab_bar(tabs_def, R, active, counts=None, nplayers=None, nopen=None):
                 f'{"<span>" + str(counts[k2]) + "</span>" if counts else ""}</a>' for k2, t2, s2 in tabs_def)
     h += (f'<a class="sep{" on" if active == "opps" else ""}" href="{R}biz/opportunities.html"'
           f'{" aria-current=page" if active == "opps" else ""}>기회 보드{"<span>" + str(nopen) + "</span>" if nopen is not None else ""}</a>')
-    h += (f'<a class="sep2{" on" if active == "players" else ""}" href="{R}biz/players.html"'
-          f'{" aria-current=page" if active == "players" else ""}>사업자{"<span>" + str(nplayers) + "</span>" if nplayers is not None else ""}</a>')
+    # 사업자 탭은 상단에서 뺐다(사업자 목록·페이지는 기사·사이드바 링크로 계속 접근)
     return f'<nav class="bz-tabs" aria-label="사업 부문">{h}</nav>'
 
 
