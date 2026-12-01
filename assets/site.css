@@ -398,3 +398,5 @@ a.pl:hover{color:var(--slate)}
 @media(max-width:600px){.bz-tabs a.sep{margin-left:0}}
 .bz-cnt{color:var(--mute);font-size:13px}
 .bz-cnt b{display:block;font:700 28px/1 "Noto Serif KR",serif;color:var(--ink);margin-bottom:4px}
+/* 월간 리뷰: 본문 폭 전체 사용 */
+.mr-ins .prose,.mr-ins.prose,.mr-pol,.mr-next,.mr-core p{max-width:none}
