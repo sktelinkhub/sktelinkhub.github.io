@@ -67,6 +67,9 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
   분석할 소식이 없는 부문은 themes에서 뺀다(페이지에 "없음"으로 표시).
 - ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/<ID>.html`.
 - 사업자: `biz/players.html`(목록), `biz/players/<slug>.html`(사업자별 타임라인). 사례의 사업자명은 자동 링크.
+- 기회 보드: `biz/opportunities.html`. 각 분석의 잠재 기회(opportunity·opp_detail)를 검토 상태별(검토 필요·검토 중·추진·보류·종료)로 보여주는 보기 전용 화면.
+  - 상태·담당자·메모·우선순위(상/중/하)·다음 확인일은 Notion "사업 인텔리전스 아카이브"(collection://4281d849-0b57-818e-81ef-000bf91eef1b)에서 관리한다.
+  - 사업 인텔리전스 작업이 매일 Notion을 읽어 `data/meta/opps.json`을 쓴다: `{"updated": "YYYY-MM-DD", "items": {"기사ID": {"status", "owner", "memo", "priority", "next": "YYYY-MM-DD", "notion": "페이지 URL"}}}`. 기사ID는 Notion 행의 "기사 링크"(…/articles/ID.html)에서 얻는다. 파일에 없는 기회는 "검토 필요"로 표시.
 - 페이지: `biz/index.html`(최신 호+지난 호), `biz/YYYY-MM-DD.html`, `biz/<intl|satellite|mvno|smartcard|emerging>.html`. 홈에 최신 호 블록, 검색에 포함.
 - 현황판 흐름 분석: `data/meta/biz_trend.json` = {"updated": "YYYY-MM-DD", "basis": "분석 기준 설명", "periods": {"15": {"ALL": [...], "INTL_COMM": [...], ...}, "30": {...}, "90": {...}}} — 기간·탭별 2~3문장 bullet. 숫자 카드·그래프는 사이트가 data/biz 에서 자동 집계.
 - 메일: `templates/mail_biz.html` → `mail/biz-latest.json` (type "biz", id "biz-YYYY-MM-DD").

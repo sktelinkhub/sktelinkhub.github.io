@@ -162,10 +162,12 @@ def build_players(all_items):
     return sorted(P.values(), key=lambda e: (-len(e["hits"]), -int(e["hits"][0][0]["idate"].replace("-", "")), e["name"]))
 
 
-def tab_bar(tabs_def, R, active, counts=None, nplayers=None):
+def tab_bar(tabs_def, R, active, counts=None, nplayers=None, nopen=None):
     h = "".join(f'<a href="{R}biz/{s2}.html"{" class=on aria-current=page" if s2 == active else ""}>{E(t2)}'
                 f'{"<span>" + str(counts[k2]) + "</span>" if counts else ""}</a>' for k2, t2, s2 in tabs_def)
-    h += (f'<a class="sep{" on" if active == "players" else ""}" href="{R}biz/players.html"'
+    h += (f'<a class="sep{" on" if active == "opps" else ""}" href="{R}biz/opportunities.html"'
+          f'{" aria-current=page" if active == "opps" else ""}>기회 보드{"<span>" + str(nopen) + "</span>" if nopen is not None else ""}</a>')
+    h += (f'<a class="sep2{" on" if active == "players" else ""}" href="{R}biz/players.html"'
           f'{" aria-current=page" if active == "players" else ""}>사업자{"<span>" + str(nplayers) + "</span>" if nplayers is not None else ""}</a>')
     return f'<nav class="bz-tabs" aria-label="사업 부문">{h}</nav>'
 
@@ -246,6 +248,99 @@ document.querySelectorAll('[data-issues]').forEach(function(w){
 </script>"""
 
 
+# ── 잠재 기회 보드 ─────────────────────────────────────────────
+# 상태·담당자·메모·우선순위·다음 확인일은 Notion "사업 인텔리전스 아카이브"에서 관리하고,
+# 사업 인텔리전스 작업이 매일 data/meta/opps.json 으로 내려받는다(사이트는 보기 전용).
+OPP_STATUS = ["검토 필요", "검토 중", "추진", "보류", "종료"]
+OPP_PRIO = {"상": 0, "중": 1, "하": 2}
+NOTION_BIZ_DB = "https://app.notion.com/p/4281d8490b5781cda000ea0d257ef97c"
+
+
+def load_opps(root):
+    p = os.path.join(root, "data", "meta", "opps.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def opp_state(it, O):
+    st = dict((O.get("items") or {}).get(it["id"], {}))
+    if st.get("status") not in OPP_STATUS:
+        st["status"] = "검토 필요"
+    return st
+
+
+def opp_card(it, st, today, R):
+    od = it.get("opp_detail") or {}
+    pr = st.get("priority", "")
+    nx = st.get("next", "")
+    due = " due" if nx and nx <= today and st["status"] not in ("종료",) else ""
+    meta = [f'<span class="bz-theme">{E(it["theme"])}</span>']
+    if pr:
+        meta.append(f'<span class="op-pr p{OPP_PRIO.get(pr, 2)}">우선순위 {E(pr)}</span>')
+    if st.get("owner"):
+        meta.append(f'<span class="op-who">담당 {E(st["owner"])}</span>')
+    if nx:
+        meta.append(f'<span class="op-next{due}">다음 확인 {E(nx[5:].replace("-", "/"))}</span>')
+    det = "".join(f"<dt>{lab}</dt><dd>{E(od[k])}</dd>" for k, lab in OPP_LABELS if od.get(k))
+    hay = " ".join([it["theme"], it["headline"], it.get("opportunity", ""), st.get("owner", ""), st.get("memo", "")] + [str(v) for v in od.values()]).lower()
+    return (f'<li class="op-card" data-st="{E(st["status"])}" data-key="{E(it["key"])}" data-q="{E(hay)}">'
+            f'<div class="bz-meta">{"".join(meta)}</div>'
+            f'<h3>{E(it.get("opportunity") or it["headline"])}</h3>'
+            f'<p class="op-src"><a href="{R}articles/{it["id"]}.html">{E(it["headline"])}</a> · {E(it["idate"][5:].replace("-", "/"))}</p>'
+            + (f'<details><summary>기회 상세</summary><dl class="op-dl">{det}</dl></details>' if det else "")
+            + (f'<p class="op-memo"><b>메모</b> {E(st["memo"])}</p>' if st.get("memo") else "")
+            + (f'<a class="op-edit" href="{E(st["notion"])}" target="_blank" rel="noopener">Notion에서 수정 ›</a>' if st.get("notion") else "")
+            + "</li>")
+
+
+OPP_JS = """<script>
+(function(){var b=document.querySelector('[data-opboard]');if(!b)return;
+var cur='all',key='all',q='';
+function run(){var shown={};b.querySelectorAll('.op-card').forEach(function(c){
+ var ok=(cur==='all'||c.dataset.st===cur)&&(key==='all'||c.dataset.key===key)&&(!q||c.dataset.q.indexOf(q)>-1);
+ c.hidden=!ok;if(ok)shown[c.dataset.st]=(shown[c.dataset.st]||0)+1;});
+ b.querySelectorAll('.op-group').forEach(function(g){var n=shown[g.dataset.st]||0;g.hidden=!n;g.querySelector('.op-n').textContent=n;});
+ var none=b.querySelector('.op-none');if(none)none.hidden=Object.keys(shown).length>0;}
+b.querySelectorAll('.op-chips button').forEach(function(x){x.addEventListener('click',function(){
+ b.querySelectorAll('.op-chips button').forEach(function(y){y.classList.toggle('on',y===x);y.setAttribute('aria-pressed',y===x)});cur=x.dataset.st;run();});});
+var s=b.querySelector('.op-key');if(s)s.addEventListener('change',function(){key=s.value;run();});
+var f=b.querySelector('form');if(f)f.addEventListener('submit',function(e){e.preventDefault();q=f.q.value.trim().toLowerCase();run();});
+run();})();
+</script>"""
+
+
+def build_opps(B, all_items, tabs_def, counts, nplayers, L):
+    O = load_opps(B.ROOT)
+    today = __import__("datetime").date.today().isoformat()
+    rows = [(it, opp_state(it, O)) for it in all_items if it.get("opportunity") or it.get("opp_detail")]
+    nopen = sum(1 for _, st in rows if st["status"] not in ("종료",))
+    tally = {s_: sum(1 for _, st in rows if st["status"] == s_) for s_ in OPP_STATUS}
+    chips = '<button type="button" class="on" data-st="all" aria-pressed="true">전체 <b>' + str(len(rows)) + '</b></button>' + "".join(
+        f'<button type="button" data-st="{s_}" aria-pressed="false">{s_} <b>{tally[s_]}</b></button>' for s_ in OPP_STATUS)
+    opts = '<option value="all">전체 부문</option>' + "".join(f'<option value="{k}">{E(t)}</option>' for k, t, _ in BIZ_THEMES)
+    groups = []
+    for s_ in OPP_STATUS:
+        g = [(it, st) for it, st in rows if st["status"] == s_]
+        # 정렬: 우선순위(상→중→하→미지정) → 다음 확인일 빠른 순 → 최신 기회
+        g = sorted(g, key=lambda x: x[0]["idate"], reverse=True)
+        g = sorted(g, key=lambda x: (OPP_PRIO.get(x[1].get("priority", ""), 3), x[1].get("next") or "9999"))
+        cards = "".join(opp_card(it, st, today, "../") for it, st in g)
+        groups.append(f'<section class="op-group" data-st="{s_}"><h2><span class="op-dot s{OPP_STATUS.index(s_)}"></span>{s_} <span class="op-n">{len(g)}</span></h2><ul class="op-list">{cards}</ul></section>')
+    upd = O.get("updated", "")
+    out = B.head(f"기회 보드 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+{tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
+<div class="op-board" data-opboard>
+<div class="op-head"><p>상태·담당자·우선순위·다음 확인일·메모는 <a href="{NOTION_BIZ_DB}" target="_blank" rel="noopener">Notion</a>에서 수정하면 다음 날 아침 반영됩니다.{(" <span class=op-upd>마지막 반영 " + E(upd) + "</span>") if upd else ""}</p></div>
+<div class="op-tool"><div class="op-chips" role="group" aria-label="상태">{chips}</div>
+<select class="op-key" aria-label="부문">{opts}</select>
+<form class="bz-search op-search" role="search"><input name="q" type="search" placeholder="기회·사업자·담당자 검색" aria-label="기회 검색"><button type="submit">검색</button></form></div>
+{"".join(groups)}
+<p class="empty-msg op-none" hidden>조건에 맞는 기회가 없습니다.</p>
+</div>
+""" + OPP_JS + B.footer()
+    B.write("biz/opportunities.html", out)
+    return nopen
+
+
 def build_biz(B, issues_daily, arts):
     """B: build 모듈(head/header/footer/write/kdate/md/short 등 재사용)."""
     root = B.ROOT
@@ -258,9 +353,10 @@ def build_biz(B, issues_daily, arts):
     tabs_def = [("ALL", "전체", "index")] + [(k, t, s) for k, t, s in BIZ_THEMES]
     players = build_players(all_items)
     counts = {k2: (len(all_items) if k2 == "ALL" else sum(1 for x in all_items if x["key"] == k2)) for k2, _, _ in tabs_def}
+    nopen = build_opps(B, all_items, tabs_def, counts, len(players), L)
     for key, title, slug in tabs_def:
         its = all_items if key == "ALL" else [it for it in all_items if it["key"] == key]
-        tabs = tab_bar(tabs_def, "../", slug, counts, len(players))
+        tabs = tab_bar(tabs_def, "../", slug, counts, len(players), nopen)
         rows = "".join(list_row(it, B, key == "ALL") for it in its)
         lead = issue_carousel(biz, B) if key == "ALL" and biz else ""
         out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
@@ -283,7 +379,7 @@ def build_biz(B, issues_daily, arts):
                     f'<h3><a class="t" href="players/{e["slug"]}.html">{E(e["name"])}</a> <small class="bz-pc">{E(e["country"])}</small></h3>'
                     f'<p>최근 {B.short(e["hits"][0][0]["idate"])} · {E(e["hits"][0][0]["headline"])}</p></div></li>')
     out = B.head(f"사업자 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-{tab_bar(tabs_def, "../", "players", counts, len(players))}
+{tab_bar(tabs_def, "../", "players", counts, len(players), nopen)}
 {LIST_TPL.format(rows="".join(prow), ph="사업자", empty="" if players else "<p class=empty-msg>아직 등장한 사업자가 없습니다.</p>")}
 """ + LIST_JS + B.footer()
     B.write("biz/players.html", out)

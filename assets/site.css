@@ -407,7 +407,7 @@ a.pl:hover{color:var(--slate)}
 .mr-cal th:nth-child(7),.mr-cal td:nth-child(7) .d{color:var(--red)}
 .mr-cal td{vertical-align:top;height:104px;padding:6px 7px 8px;border:1px solid var(--rule)}
 .mr-cal td.out{background:var(--panel)}
-.mr-cal td.has{background:#fff8f7}
+.mr-cal td.has{background:light-dark(#fff8f7,#2a1d1f)}
 .mr-cal .d{display:block;font:700 14px/1.2 "Noto Sans KR",sans-serif;margin-bottom:5px}
 .mr-cal ul{list-style:none;margin:0;padding:0}
 .mr-cal li{font-size:13px;line-height:1.45;margin:0 0 5px;padding-left:7px;border-left:3px solid var(--red)}
@@ -426,3 +426,42 @@ a.pl:hover{color:var(--slate)}
  .mr-cal .wd{margin-bottom:4px}
  .mr-cal .wd{display:block;font:700 14px/1.4 "Noto Sans KR",sans-serif;color:var(--ink);margin-bottom:5px}
 }
+/* 사업 인텔리전스: 잠재 기회 보드 */
+.bz-tabs a.sep2{border-left:1px solid var(--rule)}
+.op-board{margin-top:22px}
+.op-head p{margin:0 0 14px;color:var(--mute);font-size:15px;line-height:1.7}
+.op-head a{color:var(--slate);text-decoration:underline}
+.op-upd{white-space:nowrap;font-size:13px}
+.op-tool{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:0 0 18px;border-bottom:2px solid var(--ink)}
+.op-chips{display:flex;flex-wrap:wrap;gap:6px}
+.op-chips button{font:inherit;font-size:14px;padding:7px 12px;border:1px solid #bbb;background:var(--bg);color:var(--ink);cursor:pointer}
+.op-chips button b{font-weight:700;margin-left:3px;color:var(--mute)}
+.op-chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.op-chips button.on b{color:inherit}
+.op-key{font:inherit;font-size:14px;padding:7px 10px;border:1px solid #bbb;background:var(--bg);color:var(--ink)}
+.op-search{flex:1;min-width:220px}
+.op-group{margin-top:26px}
+.op-group h2{font:700 18px/1.3 "Noto Sans KR",sans-serif;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.op-group h2 .op-n{font-size:14px;color:var(--mute);font-weight:500}
+.op-dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.op-dot.s0{background:#9aa5ad}.op-dot.s1{background:#2e6f8e}.op-dot.s2{background:#1f8a4c}.op-dot.s3{background:#d4a017}.op-dot.s4{background:#8a6d5a}
+.op-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.op-card{border:1px solid var(--rule);border-top:3px solid var(--ink);padding:14px 16px 12px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.op-card h3{font:700 17px/1.45 "Noto Sans KR",sans-serif;margin:2px 0 0}
+.op-card .bz-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.op-pr,.op-who,.op-next{padding:1px 7px;border:1px solid var(--rule);color:var(--mute)}
+.op-pr.p0{color:#fff;background:#c8102e;border-color:#c8102e}.op-pr.p1{color:#b35c00;border-color:#e0a060}
+.op-next.due{color:#c8102e;border-color:#c8102e;font-weight:700}
+.op-src{margin:0;font-size:13px;color:var(--mute)}
+.op-src a{color:var(--slate)}
+.op-card details{font-size:14px}
+.op-card summary{cursor:pointer;color:var(--slate);font-size:13px}
+.op-dl{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;margin:8px 0 2px}
+.op-dl dt{font-weight:700;color:var(--mute);font-size:13px}
+.op-dl dd{margin:0;line-height:1.55}
+.op-memo{margin:0;font-size:14px;background:var(--panel);padding:8px 10px}
+.op-memo b{color:var(--mute);margin-right:4px}
+.op-edit{align-self:flex-end;font-size:13px;color:var(--mute);margin-top:auto}
+.op-edit:hover{color:var(--red)}
+@media(max-width:600px){.bz-tabs a.sep2{margin-left:0}.op-list{grid-template-columns:1fr}}
+.op-card[hidden],.op-group[hidden],.op-none[hidden]{display:none}
