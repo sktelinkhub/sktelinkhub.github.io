@@ -400,3 +400,29 @@ a.pl:hover{color:var(--slate)}
 .bz-cnt b{display:block;font:700 28px/1 "Noto Serif KR",serif;color:var(--ink);margin-bottom:4px}
 /* 월간 리뷰: 본문 폭 전체 사용 */
 .mr-ins .prose,.mr-ins.prose,.mr-pol,.mr-next,.mr-core p{max-width:none}
+/* 월간 리뷰: 다음 달 일정 달력 */
+.mr-cal{width:100%;border-collapse:collapse;table-layout:fixed;margin:6px 0 0}
+.mr-cal th{font:600 13px/1 "Noto Sans KR",sans-serif;color:var(--mute);padding:10px 6px;border-bottom:2px solid var(--ink);text-align:left}
+.mr-cal th:nth-child(6),.mr-cal td:nth-child(6) .d{color:var(--slate)}
+.mr-cal th:nth-child(7),.mr-cal td:nth-child(7) .d{color:var(--red)}
+.mr-cal td{vertical-align:top;height:104px;padding:6px 7px 8px;border:1px solid var(--rule)}
+.mr-cal td.out{background:var(--panel)}
+.mr-cal td.has{background:#fff8f7}
+.mr-cal .d{display:block;font:700 14px/1.2 "Noto Sans KR",sans-serif;margin-bottom:5px}
+.mr-cal ul{list-style:none;margin:0;padding:0}
+.mr-cal li{font-size:13px;line-height:1.45;margin:0 0 5px;padding-left:7px;border-left:3px solid var(--red)}
+.mr-cal li a{color:var(--ink)}
+.mr-cal li a:hover{color:var(--red)}
+.mr-cal .wd{display:none}
+.mr-cal-more{margin-top:22px}
+.mr-cal-more h3{font:700 16px/1.4 "Noto Sans KR",sans-serif;margin:0 0 4px;color:var(--slate)}
+@media (max-width:700px){
+ .mr-cal thead{display:none}
+ .mr-cal,.mr-cal tbody,.mr-cal tr,.mr-cal td{display:block;width:100%}
+ .mr-cal td{height:auto;border:0;border-top:1px solid var(--rule);padding:10px 0}
+ .mr-cal td.out,.mr-cal td.e{display:none}
+ .mr-cal td.has{background:none}
+ .mr-cal .d{display:none}
+ .mr-cal .wd{margin-bottom:4px}
+ .mr-cal .wd{display:block;font:700 14px/1.4 "Noto Sans KR",sans-serif;color:var(--ink);margin-bottom:5px}
+}

@@ -19,6 +19,8 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
   - `YYYY-MM-DD.html` 호별 Daily Letter
   - `letters.html` 지난 호 목록
   - `monthly/index.html` 월간 리뷰 목록 (`monthly/YYYY-MM.html`은 월간 작업이 직접 작성, 스타일은 `assets/site.css` 사용)
+    - 월간 페이지 구성: 이달의 핵심 5가지(#core) → Insight Report ①②(#insight-1, #insight-2) → 다음 달 주목할 일정 달력(#next) → 참고 출처(#sources). 분야별 리뷰·규제 동향 섹션은 두지 않는다.
+    - 다음 달 일정 달력은 `scripts/monthly_cal.py`의 `cal_html(year, month, events, more)`로 만든다. events = {일: [(짧은 일정명, 출처 URL), ...]}, more = [("12월 초"·"연말"처럼 날짜 미정 표기, 일정명, 출처 URL, 출처 도메인), ...]. 스타일은 site.css의 `.mr-cal`(모바일에서는 일정 있는 날만 목록으로 표시).
 - `assets/site.css` 공통 스타일, `assets/sktelink-logo.png` CI
 
 ## 발행 절차
