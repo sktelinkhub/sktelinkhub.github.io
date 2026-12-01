@@ -280,12 +280,12 @@ def build_home(issues, arts, monthly, bizblock=""):
         its = [a for a in arts if a["sec"] == n]
         rows = "".join(f"""<li><a class="t" href="articles/{a['id']}.html">{'<em class="pick">Pick</em>' if a['pick'] and a['issue'] == L['issue'] else ''}{E(a['title'])}</a><span>{md(a['date'])}</span></li>""" for a in its[:3])
         cards.append(f"""<section class="sec-card"><header><a href="sectors/{s}.html">{E(n)}</a><span>전체 {len(its)}건</span></header><ul>{rows or '<li class="empty">아직 등록된 소식이 없습니다</li>'}</ul></section>""")
-    # 많이 본 소식: 최근 15일(최신 호 날짜 기준) 발행된 Today's Pick 중 점수순 5건
+    # 많이 본 소식: 최근 15일(최신 호 날짜 기준) 발행된 Daily Letter 기사(Pick + 분야별) 중 점수순 5건
     # 점수 = 조회수 + 유용해요 × 3 (data/meta/views.json, Daily 작업이 매일 갱신)
     # 점수가 있는 기사가 5건이 안 되면 최신 호부터 각 호 Pick 순위(1위→2위…)로 채움
     last = datetime.date.fromisoformat(L["date"])
     wk_issues = [x for x in reversed(issues) if 0 <= (last - datetime.date.fromisoformat(x["date"])).days < POP_DAYS]
-    wk_arts = [a for x in wk_issues for a in x["arts"] if a.get("pick")]
+    wk_arts = [a for x in wk_issues for a in x["arts"]]  # Today's Pick + 분야별 소식
     V = week_views()
     hits, likes = V.get("counts", {}), V.get("likes", {})
     score = lambda a: hits.get(a["id"], 0) + LIKE_W * likes.get(a["id"], 0)
