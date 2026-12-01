@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-02",
+ "issue": 3,
+ "range": "2026.12.01 ~ 12.02",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "Zetexa, 은행·핀테크용 여행 eSIM API 공급…공항 라운지까지 결합",
+   "score": 3,
+   "market": [
+    "미국 기반 여행 eSIM MVNE Zetexa Global이 은행·핀테크가 자사 브랜드로 여행 eSIM을 팔 수 있게 하는 단일 API를 내세워, 로밍 전문 조사기관 Kaleido Intelligence의 2026년 로밍 벤더 평가에서 여행 eSIM MVNE 부문 상위 등급을 받았다고 12월 1일 밝혔습니다. 200여 개국 1,000여 개 망의 eSIM 데이터와 미국·영국·캐나다 현지 월 요금제를 공급하며, 데이터가 떨어져도 제휴 금융 앱에는 접속되도록 설계했고 공항 라운지·패스트트랙·미트앤그리트 같은 여행 서비스를 같은 주문에 묶을 수 있게 했습니다.",
+    "수익 구조는 금융사가 고객 접점을 갖고 Zetexa가 망·프로비저닝·정산을 맡는 B2B2C 도매 모델입니다. 마이크로사이트는 약 하루, 전체 API 연동은 2~4주면 가능하다고 밝혀 도입 장벽을 낮췄습니다. 다만 Kaleido 평가 외에는 회사 자체 발표이며, 실제 제휴 금융사 이름과 가격 조건은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "여행 eSIM의 판매 주체가 통신사·전문 브랜드에서 카드·은행·핀테크 앱으로 넓어지고 있습니다. 해외 결제와 환전 데이터를 가진 금융사는 출국 시점을 정확히 알기 때문에, 로밍 상품의 핵심 유통 채널이 될 수 있습니다.",
+    "경쟁 포인트가 데이터 단가에서 '연동 속도·화이트라벨 완성도·부가 여행 서비스 결합'으로 옮겨가고 있어, 도매 공급자는 API·정산·고객지원까지 묶은 패키지를 갖춰야 금융 채널을 잡을 수 있습니다.",
+    "SK텔링크는 자사 로밍·eSIM 상품을 국내 카드사·인터넷은행·환전 앱에 화이트라벨로 공급하는 도매 모델과, 공항 라운지·여행자보험 등 여행 서비스 결합 가능성을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Zetexa",
+     "what": "12월 1일 은행·핀테크가 자사 브랜드로 여행 eSIM을 판매하도록 하는 단일 API와 공항 라운지·패스트트랙 결합 주문 기능을 소개하며 Kaleido 평가 결과를 발표했습니다.",
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/kaleidos-2026-roaming-vendor-hub-rates-zetexa-global-a-high-flyer-for-travel-esim-mvne-302953323.html"
+    },
+    {
+     "who": "N26",
+     "what": "2026년 5월 이탈리아 고객에게 앱 안에서 몇 번의 터치로 개통하는 100여 개국 여행 eSIM 데이터 요금제를 내놓고 모든 멤버십 등급에 제공했습니다.",
+     "name": "N26",
+     "url": "https://n26.com/en-eu/press/press-release/n26-strengthens-travel-offer-in-italy-with-travel-esim-mobile-plans"
+    }
+   ],
+   "opportunity": "카드·핀테크 앱에 로밍 eSIM 도매 공급",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "카드사, 인터넷은행, 환전·해외결제 핀테크, 공항 라운지·여행 서비스 사업자",
+    "model": "금융사 앱에 화이트라벨 여행 eSIM을 API로 공급하고 판매 건당 도매 마진을 받는 B2B2C 모델이며, 라운지·보험 등 여행 서비스를 묶은 패키지로 단가를 높이는 방식입니다.",
+    "next": "국내 카드사·환전 앱의 여행 서비스 현황을 조사하고, 자사 eSIM의 API 연동·정산 가능 범위를 정리합니다."
+   },
+   "players": [
+    {
+     "name": "Zetexa",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "N26",
+     "role": "사례",
+     "country": "독일"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/kaleidos-2026-roaming-vendor-hub-rates-zetexa-global-a-high-flyer-for-travel-esim-mvne-302953323.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "EU, 2GHz 위성 대역 3분할 합의…D2D 사업자 재편 예고",
+   "score": 3,
+   "market": [
+    "EU 통신장관들이 12월 1일 2GHz 대역 이동위성서비스(MSS) 재배정 규칙에 대한 이사회 입장을 확정했습니다. 기존 사업자 면허가 2027년 5월 만료되는 이 대역을 3등분해, 3분의 1은 유럽 통제하의 정부 보안통신, 3분의 1은 EU 신규 상업 사업자, 나머지 3분의 1은 EU 또는 역외 상업 사업자에게 배정하는 구조입니다. 사업자는 서비스 개시 5년 안에 회원국별 인구 95%·국토 90% 이상을 커버해야 하며, 보안 시스템은 3개 이상 회원국에서 관제하고 IRIS²와 연동해야 합니다.",
+    "이 대역은 위성이 일반 휴대폰에 직접 연결하는 D2D의 핵심 주파수로, 현재 Viasat(Inmarsat)과 EchoStar가 쓰고 있습니다. 역외 사업자도 마지막 3분의 1에는 응찰할 수 있어 SpaceX 같은 사업자가 완전히 배제되지는 않지만, 유럽 사업자 몫이 구조적으로 보장됐습니다. 사업자는 일회성 주파수 대가와 연간 이용료를 내야 하며, 향후 유럽의회와의 협상을 거쳐 최종 규칙이 정해집니다."
+   ],
+   "implications": [
+    "D2D 주파수 배분이 기술·가격 경쟁이 아니라 '주권·보안 요건'으로 갈리기 시작했습니다. 유럽 대형 통신사들이 직접 위성망을 만들지 않고 지상 관제·도매 판매를 맡는 컨소시엄을 꾸리는 것도 이 요건에 맞추려는 대응입니다.",
+    "통신사 컨소시엄이 D2D 접속을 모든 이동통신사에 개방형 도매로 팔겠다는 구상은, 위성 D2D가 MNO 전유물이 아니라 MVNO·로밍 사업자도 도매로 살 수 있는 상품이 될 수 있음을 보여 줍니다.",
+    "SK텔링크는 해외 D2D 도매 구조가 국내외 로밍·위성 상품에 어떻게 연결될 수 있는지, 그리고 국내 위성 주파수·보안 요건 논의에 어떤 대응이 필요한지 미리 정리해 둘 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Deutsche Telekom·Orange·Telefónica·Vodafone",
+     "what": "2026년 10월 19일 2GHz MSS 대역 공동 응찰을 검토하는 의향서를 맺고, 자체 위성 없이 유럽 내 지상망·관제를 맡아 모든 이동통신사에 D2D 접속을 개방형 도매로 파는 구상을 밝혔습니다.",
+     "name": "Dealroom",
+     "url": "https://dealroom.co/news/164187-europes-four-biggest-telcos-team-up-to-bid-for-the-satellite-airwaves-at"
+    },
+    {
+     "who": "Vodafone·AST SpaceMobile",
+     "what": "2025년 합작사 SatCo를 세워 유럽 이동통신사에 D2D를 도매로 공급하기로 하고, 독일에 위성 운영센터를 두며 2GHz 대역 확보를 목표로 삼았습니다(21개국 통신사가 관심 표명).",
+     "name": "Light Reading",
+     "url": "https://www.lightreading.com/satellite/vodafone-and-ast-spacemobile-advance-plan-to-take-on-starlink-in-europe"
+    }
+   ],
+   "opportunity": "위성 D2D 도매 접속의 로밍·MVNO 활용",
+   "opp_detail": {
+    "target": "위성, 로밍·eSIM",
+    "partner": "D2D 도매 공급을 추진하는 해외 통신사 컨소시엄, 위성 사업자(AST SpaceMobile 등), 국내 망 사업자",
+    "model": "해외 D2D 도매 접속을 확보해 로밍·여행 eSIM·해상 상품에 '위성 백업' 옵션으로 결합하고, 이용량 기반 부가 요금을 받는 방식입니다.",
+    "next": "유럽 MSS 규칙의 최종 일정과 통신사 컨소시엄의 도매 조건 공개 여부를 추적하고, 국내 로밍 고객 대상 위성 백업 수요를 가늠합니다."
+   },
+   "players": [
+    {
+     "name": "EU",
+     "role": "주체",
+     "country": "유럽"
+    },
+    {
+     "name": "Viasat",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "EchoStar",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Deutsche Telekom",
+     "role": "사례",
+     "country": "독일"
+    },
+    {
+     "name": "Orange",
+     "role": "사례",
+     "country": "프랑스"
+    },
+    {
+     "name": "Telefónica",
+     "role": "사례",
+     "country": "스페인"
+    },
+    {
+     "name": "Vodafone",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "AST SpaceMobile",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/eu-affairs/2431619/eu-sets-path-for-satellite-innovation-to-reshape-emergency-military-rural-services"
+    },
+    {
+     "name": "TelecomTV",
+     "url": "https://telecomtv.com/content/the-future-of-ran/what-s-up-with-nokia-fastweb-bt-56795"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Starlink, 12월 1일부터 기업 요금제 이름·조건 개편",
+     "name": "Speedify",
+     "url": "https://speedify.com/blog/satellite-internet/starlink-december-2026/",
+     "note": "Local Priority는 Business, Global Priority는 Global Business로 바뀌고 해외 연속 사용은 30일로 줄었습니다."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "headline": "KT, 온라인 전용 브랜드 '냅냅' 출시…5G 무제한 단일 요금·포인트 환급",
+   "score": 4,
+   "market": [
+    "KT가 12월 1일 온라인 전용 디지털 통신 브랜드 '냅냅'을 발표하고 12월 8일 출시한다고 밝혔습니다. 월 5만5천 원·무약정 단일 요금제에 5G 데이터를 속도·용량 제한 없이 주고, 데이터를 적게 쓸수록 포인트를 더 돌려주는 구조(8GB 미만 1만5천 포인트, 120GB 이상 1천 포인트)입니다. 가입 기간에 따라 늘어나는 멤버십 포인트, 티빙·유튜브 프리미엄 라이트·구글 AI 플러스 중 1개 12개월 무료, 전용 앱의 eSIM 셀프 개통과 AI 상담을 묶었습니다.",
+    "포인트는 요금 할인이 아니라 네이버페이·배달의민족 등 51개 브랜드 상품, KT 구독·부가서비스, 로밍 결제에 쓰는 적립 방식입니다. KT는 최저가 상품은 아니라고 인정하면서 요금제 비교 부담을 없애는 '단순함'을 내세웠고, 2030세대·1인 가구·자급제 이용자를 겨냥했습니다. 기존 고가 요금제 가입자 이동에 따른 ARPU 하락은 가입·상담 자동화로 비용을 줄여 상쇄하겠다는 계획입니다."
+   ],
+   "implications": [
+    "MNO가 eSIM 셀프 개통·앱 전용·무약정이라는 알뜰폰의 무기를 그대로 가져오면서, 요금 대신 포인트·구독 혜택으로 체감가를 낮추는 방식이 등장했습니다. 자급제·온라인 가입에 익숙한 2030 고객을 놓고 알뜰폰과 직접 겹치는 구도입니다.",
+    "'덜 쓰면 돌려주는' 포인트 구조는 데이터 사용량이 들쭉날쭉한 고객의 요금제 선택 고민을 없애는 설계로, 다요금제 경쟁 중인 알뜰폰에도 상품 단순화·사용량 연동 보상이라는 새 차별화 방향을 보여 줍니다.",
+    "SK텔링크는 포인트를 국제전화·로밍·eSIM에 쓸 수 있게 하는 자사 결합 혜택과, 셀프 개통·AI 상담 자동화로 운영비를 낮추는 방안을 함께 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "KT",
+     "what": "12월 1일 월 5만5천 원 5G 무제한 단일 요금제와 사용량 역연동 포인트, eSIM 셀프 개통을 갖춘 디지털 브랜드 '냅냅'을 발표하고 12월 8일 출시를 예고했습니다.",
+     "name": "서울파이낸스",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644479"
+    },
+    {
+     "who": "LG유플러스",
+     "what": "온라인 통신 플랫폼 '너겟'의 5G 요금제를 2024년 6월 1천 원 단위 18종·무약정 선납형으로 개편하고, 너겟 고객끼리 최대 4회선 결합 할인을 붙였습니다.",
+     "name": "LG",
+     "url": "https://www.lg.co.kr/media/release/27744"
+    },
+    {
+     "who": "CelcomDigi",
+     "what": "말레이시아 CelcomDigi가 2025년 10월 기존 디지털 브랜드 Yoodo를 eSIM 전용·앱 기반 브랜드 Spark로 바꾸고 월 15~65링깃 3종 요금제로 단순화했습니다.",
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2025/10/28/celcomdigi-launches-spark-a-new-esim-only-brand-with-plans-starting-from-rm15-a-month"
+    }
+   ],
+   "opportunity": "사용량 연동 포인트형 알뜰폰 요금 설계",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "포인트 사용처가 될 간편결제·커머스 플랫폼, OTT·AI 구독 서비스 사업자",
+    "model": "단순화한 요금제에 사용량이 적을수록 포인트를 더 주는 보상 구조를 붙이고, 포인트를 국제전화·로밍·eSIM·제휴 상품에 쓰게 해 자사 서비스 간 교차 이용을 늘리는 방식입니다.",
+    "next": "냅냅 출시 후 2030 가입자 이동 동향과 자사 고객의 데이터 사용량 분포를 비교해 포인트형 상품의 수익성을 시뮬레이션합니다."
+   },
+   "players": [
+    {
+     "name": "KT",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "CelcomDigi",
+     "role": "사례",
+     "country": "말레이시아"
+    }
+   ],
+   "sources": [
+    {
+     "name": "서울파이낸스",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644479"
+    },
+    {
+     "name": "서울신문",
+     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202030001"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "headline": "IDEMIA, 판지 SIM 'APOCa' 아프리카 확산…MTN 가나 전량 전환",
+   "score": 2,
+   "market": [
+    "IDEMIA Secure Transactions가 플라스틱 카드 몸체 대신 재활용 판지에 SIM 칩 모듈만 붙인 'APOCa' SIM을 아프리카 통신사에 공급해 플라스틱 45톤 이상을 줄였다고 12월 1일 밝혔습니다. 가나의 MTN Ghana와 Telecel Ghana, 남아공 FNB Connect 등이 채택했고, MTN Ghana는 가나에서 이 형태로 100% 전환했습니다.",
+    "카드 한 장당 약 2.2g의 플라스틱을 줄이고, 재활용 소재 SIM보다 CO₂ 배출을 약 7% 낮춘다고 회사는 설명합니다. 칩 모듈은 그대로라 연결성·보안은 기존과 같다는 입장이며, IDEMIA는 2030년까지 카드의 75%를 대체 소재로 만들겠다는 목표를 내걸었습니다. 비용·물류 효과는 공개되지 않았습니다."
+   ],
+   "implications": [
+    "eSIM 확산 속에서도 신흥시장과 선불 유통에서는 물리 SIM 수요가 크고, 통신사들이 ESG 공시 대상인 고객 접점 소재부터 바꾸면서 SIM 공급 경쟁의 기준에 '소재·탄소'가 추가되고 있습니다.",
+    "하프 사이즈·재생 플라스틱에서 판지 몸체로 친환경 SIM의 단계가 올라가고 있어, 알뜰폰·편의점 유심처럼 대량 유통되는 SIM 패키지도 소재 전환 압력을 받을 수 있습니다.",
+    "SK텔링크는 알뜰폰·여행 유심 패키지에 판지형 등 대체 소재 적용 가능성과 원가 영향을 검토하고, 이를 ESG 성과로 연결하는 방안을 살펴볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "IDEMIA·MTN Ghana·Telecel Ghana·FNB Connect",
+     "what": "12월 1일 판지 몸체 SIM 'APOCa'가 가나·남아공 등에 공급돼 플라스틱 45톤 이상을 줄였고, MTN Ghana는 가나에서 이 형태로 전량 전환했다고 밝혔습니다.",
+     "name": "PR Newswire",
+     "url": "https://prnewswire.com/news-releases/idemia-secure-transactions-and-african-mobile-operators-save-more-than-45-tonnes-of-plastic-through-apoca-sim-card-deployments-302953770.html"
+    },
+    {
+     "who": "LG유플러스",
+     "what": "2024년 3월 40여 개 알뜰폰 사업자가 쓰는 공용 유심 '원칩'의 플레이트를 절반 크기로 줄여 연간 약 1톤의 플라스틱을 줄이고, 안내문·배송봉투를 FSC 인증 소재로 바꿨습니다.",
+     "name": "LG",
+     "url": "https://www.lg.co.kr/media/release/27425"
+    },
+    {
+     "who": "Vodafone",
+     "what": "2021년 10월 유럽 12개국과 이집트·터키·남아공에서 재생 플라스틱 하프 사이즈 SIM으로 전환을 시작해 연간 약 320톤의 신규 플라스틱 사용을 줄이겠다고 밝혔습니다.",
+     "name": "Vodafone",
+     "url": "https://www.vodafone.com/news/newsroom/planet/vodafone-launches-eco-sim-cards-recycled-plastic"
+    }
+   ],
+   "opportunity": "알뜰폰·여행 유심에 대체 소재 SIM 적용",
+   "opp_detail": {
+    "target": "Smart Card, 알뜰폰",
+    "partner": "SIM 제조사(IDEMIA 등), 편의점·유통 채널, 망 제공 통신사",
+    "model": "유심 몸체·패키지를 판지 등 대체 소재로 바꿔 친환경 상품으로 차별화하고, 플라스틱 절감량을 ESG 성과로 공시하는 방식입니다.",
+    "next": "자사 유심 연간 출하량 기준 플라스틱 절감량과 대체 소재 적용 시 단가 차이를 SIM 공급사에 확인합니다."
+   },
+   "players": [
+    {
+     "name": "IDEMIA",
+     "role": "주체",
+     "country": "프랑스"
+    },
+    {
+     "name": "MTN Ghana",
+     "role": "제휴",
+     "country": "가나"
+    },
+    {
+     "name": "Telecel Ghana",
+     "role": "제휴",
+     "country": "가나"
+    },
+    {
+     "name": "FNB Connect",
+     "role": "제휴",
+     "country": "남아프리카공화국"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Vodafone",
+     "role": "사례",
+     "country": "영국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "url": "https://prnewswire.com/news-releases/idemia-secure-transactions-and-african-mobile-operators-save-more-than-45-tonnes-of-plastic-through-apoca-sim-card-deployments-302953770.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "우크라이나 Uklon, 앱 안에 eSIM 통신 상품…탑승하면 데이터 적립",
+   "score": 3,
+   "market": [
+    "우크라이나 차량 호출 플랫폼 Uklon이 12월 1일 자사 앱에서 관리하는 첫 통신 상품 'Uklon Connect'를 출시했습니다. 별도 번호가 붙은 추가 eSIM을 Kyivstar 망 제휴로 제공하며, 28일 단위 패키지 요금은 25흐리우냐(약 0.55달러), 국내 통화·문자는 분당·건당 3흐리우냐이고 Uklon Connect 이용자끼리 통화는 무제한입니다.",
+    "핵심은 데이터를 요금이 아닌 '탑승'으로 주는 구조입니다. 첫 탑승 완료 시 10GB, 이후 탑승마다 3GB를 적립하고 충전할 때마다 남은 데이터 유효기간이 28일 연장됩니다. Uklon은 MVNO에 가까운 서비스지만 현재는 통신사 제휴 모델이라고 설명했고, 이번 출시로 수요와 이용자 반응을 확인하겠다는 입장입니다."
+   ],
+   "implications": [
+    "이종 플랫폼이 통신을 독립 수익원보다 '본업 이용을 늘리는 보상 수단'으로 쓰는 모델이 나타났습니다. 데이터가 포인트처럼 지급되면서 통신 요금의 가격 기준 자체가 플랫폼 이용 실적으로 바뀝니다.",
+    "은행(Revolut)·편의점 결합(토스모바일)에 이어 모빌리티까지 앱 안 eSIM 판매가 확산되고 있어, 통신 상품을 공급하는 망·MVNE 사업자에게는 플랫폼별 맞춤 패키지와 빠른 eSIM 연동 역량이 새 도매 수요가 됩니다.",
+    "SK텔링크는 모빌리티·배달·여행 플랫폼에 '이용 실적 연동 데이터'를 얹은 eSIM 회선을 MVNE 방식으로 공급하는 제휴 모델을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Uklon·Kyivstar",
+     "what": "12월 1일 Uklon 앱에서 개통하는 추가 eSIM 'Uklon Connect'를 Kyivstar 망으로 출시하고, 탑승 1회당 3GB(첫 탑승 10GB) 데이터를 적립하는 구조를 내놓았습니다.",
+     "name": "Uklon",
+     "url": "https://uklon.com.ua/en/news/uklon-launches-first-in-app-telecom-product-uklon-connect"
+    },
+    {
+     "who": "Revolut",
+     "what": "2026년 10월 독일에서 Telefónica 망·1GLOBAL 운영으로 월 14.99유로 eSIM 전용 요금제를 앱에서 출시하고, 리워드 포인트로 요금을 낼 수 있게 했습니다.",
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/revolut-launches-its-mobile-plan-in-germany-for-e14-99-a-month"
+    },
+    {
+     "who": "토스모바일",
+     "what": "알뜰폰 요금제에 CU 결제 20% 할인(월 최대 5천 원)을 결합한 제휴 요금제가 출시 약 1년 만인 2026년 6월 누적 가입자 2만 명을 넘었습니다.",
+     "name": "토스",
+     "url": "https://toss.im/tossfeed/article/50353"
+    }
+   ],
+   "opportunity": "플랫폼 이용 실적 연동형 eSIM 공급",
+   "opp_detail": {
+    "target": "알뜰폰, 로밍·eSIM",
+    "partner": "모빌리티·배달·여행 등 이용 빈도가 높은 플랫폼 사업자",
+    "model": "플랫폼 앱 안에서 개통하는 eSIM 회선을 MVNE 방식으로 공급하고, 플랫폼이 이용 실적에 따라 데이터를 지급하는 비용을 회선·데이터 도매 매출로 받는 구조입니다.",
+    "next": "국내 모빌리티·배달 플랫폼의 리워드 프로그램 구조를 조사하고, 이용 실적 연동 데이터 지급에 필요한 API·정산 요건을 정리합니다."
+   },
+   "players": [
+    {
+     "name": "Uklon",
+     "role": "주체",
+     "country": "우크라이나"
+    },
+    {
+     "name": "Kyivstar",
+     "role": "제휴",
+     "country": "우크라이나"
+    },
+    {
+     "name": "Revolut",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "토스모바일",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Uklon",
+     "url": "https://uklon.com.ua/en/news/uklon-launches-first-in-app-telecom-product-uklon-connect"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
