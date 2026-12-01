@@ -1,6 +1,12 @@
 # 기회 테마 보드 (계획, 2026-12-01 확정)
 
-지금은 데이터만 쌓는 단계다. 매일 사업 인텔리전스(data/biz/*.json)가 그대로 쌓이고, 3~4주 뒤 주간 점검 작업을 만들어 아래 구조로 기회 보드를 연다. 그때까지 현재 기회 보드(biz/opportunities.html, 기사별 잠재 기회 + Notion 상태 관리)는 그대로 둔다.
+2026-12-01부터 기회 보드(biz/opportunities.html)는 이 구조의 테마 보드로 운영한다. 첫 판정은 11/25~12/1 시그널 20건 기준(확인된 흐름 0, 관찰 6).
+
+## 파일
+- data/meta/themes.json — 테마 정의와 판정 결과. {"updated", "criteria", "themes": [{"id", "name", "summary", "signals": [기사ID], "eval": {"적합도","영향","난이도","시급성"}(확인된 흐름만), "memo": {"시장 근거","해외 선행 사례","제휴 후보","수익모델 가설","리스크","확인할 질문","첫 액션"}(확인된 흐름만)}], "unassigned": [기사ID], "monthly": [{"month": "YYYY-MM", "note", "new_confirmed", "stronger", "weaker", "new_watch": [테마ID]}]}
+- 단계·강도·진행도(날짜 수, 주체 사업자 수, 기간, 국내/해외)는 scripts/biz.py 의 theme_metrics 가 signals 로부터 계산한다(직접 쓰지 않는다).
+- scripts/themes_check.py — 판정 지표 출력, --snapshot 으로 data/meta/themes_history/YYYY-MM-DD.json 저장(월간 변화 비교용).
+- 기사별 상태·담당자·메모(data/meta/opps.json, Notion)는 근거 시그널 옆에 참고로 표시한다.
 
 ## 역할 구분
 - 사업 인텔리전스(매일): 그날의 시그널. 부문별 분석 5건.

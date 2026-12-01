@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-01",
+ "themes": {
+  "travel-esim-channels": {
+   "name": "여행 eSIM 유통 다변화: 플랫폼·도매·멤버십",
+   "stage": "관찰",
+   "trend": "신규",
+   "signals": 3,
+   "dates": 3,
+   "players": 5,
+   "span": 4,
+   "last": "2026-12-01"
+  },
+  "inbound-benefit-bundle": {
+   "name": "방한 외국인 대상 교통카드·쇼핑·통신 혜택 결합",
+   "stage": "관찰",
+   "trend": "신규",
+   "signals": 2,
+   "dates": 1,
+   "players": 3,
+   "span": 0,
+   "last": "2026-11-30"
+  },
+  "satellite-resale-redundancy": {
+   "name": "위성 재판매·지상망 이중화 B2B",
+   "stage": "관찰",
+   "trend": "신규",
+   "signals": 3,
+   "dates": 3,
+   "players": 3,
+   "span": 6,
+   "last": "2026-12-01"
+  },
+  "5g-sa-quality-tier": {
+   "name": "5G SA·슬라이싱 기반 품질 차별화와 도매",
+   "stage": "관찰",
+   "trend": "신규",
+   "signals": 3,
+   "dates": 3,
+   "players": 4,
+   "span": 4,
+   "last": "2026-12-01"
+  },
+  "mvno-cross-industry": {
+   "name": "알뜰폰 이종 결합·부가서비스 차별화",
+   "stage": "관찰",
+   "trend": "신규",
+   "signals": 3,
+   "dates": 2,
+   "players": 5,
+   "span": 1,
+   "last": "2026-11-26"
+  },
+  "ip-character-transit-card": {
+   "name": "캐릭터·IP 결합 교통카드",
+   "stage": "관찰",
+   "trend": "신규",
+   "signals": 2,
+   "dates": 2,
+   "players": 1,
+   "span": 6,
+   "last": "2026-12-01"
+  }
+ },
+ "unassigned": [
+  {
+   "id": "2026-11-25-52",
+   "date": "2026-11-25",
+   "theme": "위성통신",
+   "headline": "보츠와나 BTC, 스타링크와 손잡고 휴대폰 직접 위성통신 내년 초 출시"
+  },
+  {
+   "id": "2026-11-26-54",
+   "date": "2026-11-26",
+   "theme": "Smart Card",
+   "headline": "필리핀 Smart, 국가 신분증 얼굴 인증을 SIM 등록에 첫 연동"
+  },
+  {
+   "id": "2026-11-27-52",
+   "date": "2026-11-27",
+   "theme": "위성통신",
+   "headline": "KT SAT, 워커린스페이스와 '우주 AS' 협약…퇴역위성으로 수명연장 실증"
+  },
+  {
+   "id": "2026-12-01-53",
+   "date": "2026-12-01",
+   "theme": "MVNO",
+   "headline": "과기정통부, 풀MVNO 제도안 행정예고…대역폭 도매·접속 180일"
+  }
+ ]
+}
