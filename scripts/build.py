@@ -24,6 +24,10 @@ CSS_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read(
 E = lambda s: html.escape(str(s), quote=True)
 
 
+def wbr(t):
+    # 헤드라인 줄바꿈: '…' 뒤에서 끊을 수 있게 함
+    return E(t).replace('…','…<wbr>')
+
 def kdate(iso, wd=True):
     y, m, d = map(int, iso.split("-"))
     s = f"{y}년 {m}월 {d}일"
@@ -262,7 +266,7 @@ def build_home(issues, arts, monthly, bizblock=""):
     p1 = picks[0]
     hero = f"""<a class="hero-main" href="articles/{p1['id']}.html">
 <span class="kick"><span class="num big1">1</span>{E(p1['sec'])} · {E(p1['type'])}</span>
-<h2 class="t">{E(p1['title'])}</h2>
+<h2 class="t">{wbr(p1['title'])}</h2>
 <ul class="pts">{''.join(f'<li>{E(t)}</li>' for t in p1['points'])}</ul>
 <p class="why"><b>왜 중요한가</b>{E(p1['why'])}</p>
 <span class="meta">{E(p1['region'])} · {md(p1['date'])} · 출처 {len(p1['sources'])}건</span></a>"""
@@ -420,7 +424,7 @@ def build_letters(issues, monthly):
         p1 = picks[0]
         lead = f"""<a class="hero-main" id="pick-1" href="articles/{p1['id']}.html" style="border-right:0;padding-right:0">
 <span class="kick"><span class="num big1">1</span>{E(tagline(p1))}</span>
-<h2 class="t">{E(p1['title'])}</h2>
+<h2 class="t">{wbr(p1['title'])}</h2>
 <ul class="pts">{''.join(f'<li>{E(t)}</li>' for t in p1['points'])}</ul>
 <p class="why"><b>왜 중요한가</b>{E(p1['why'])}</p>
 <span class="meta">{md(p1['date'])} · 출처 {len(p1['sources'])}건 · <span class="u" style="color:var(--slate)">기사 보기 →</span></span></a>"""
