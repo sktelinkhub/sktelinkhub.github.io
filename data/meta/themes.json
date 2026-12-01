@@ -5,7 +5,10 @@
   "players": 2,
   "span_days": 14,
   "window_days": 30,
-  "fade_days": 45
+  "fade_days": 45,
+  "watch_expire_days": 30,
+  "watch_show": 6,
+  "max_new_per_week": 2
  },
  "themes": [
   {

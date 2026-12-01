@@ -10,7 +10,7 @@ import biz  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = biz.load_themes(ROOT)
-C = dict(dates=3, players=2, span_days=14, window_days=30, fade_days=45)
+C = dict(dates=3, players=2, span_days=14, window_days=30, fade_days=45, watch_expire_days=30, watch_show=6)
 C.update(T.get("criteria") or {})
 today = T.get("updated")
 items = [it for d in biz.load_biz(ROOT) for it in d["items"]]

@@ -340,6 +340,8 @@ def theme_metrics(t, byid, C, today):
         stage = "약화"
     elif all(ok.values()):
         stage = "확인된 흐름"
+    elif (td - _dt.date.fromisoformat(last)).days >= C.get("watch_expire_days", 30):
+        stage = "보관"  # 관찰 단계에서 30일간 새 시그널 없음
     else:
         stage = "관찰"
     if not prev:
@@ -402,7 +404,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     """기회 보드 = 기회 테마 보드. data/meta/themes.json(주 1회 판정)을 바탕으로 그린다."""
     O = load_opps(B.ROOT)
     T = load_themes(B.ROOT)
-    C = dict(dates=3, players=2, span_days=14, window_days=30, fade_days=45)
+    C = dict(dates=3, players=2, span_days=14, window_days=30, fade_days=45, watch_expire_days=30, watch_show=6)
     C.update(T.get("criteria") or {})
     today = T.get("updated") or __import__("datetime").date.today().isoformat()
     byid = {it["id"]: it for it in all_items}
@@ -411,6 +413,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     conf = [r for r in rows if r[1]["stage"] == "확인된 흐름"]
     watch = [r for r in rows if r[1]["stage"] == "관찰"]
     fade = [r for r in rows if r[1]["stage"] == "약화"]
+    keep = [r for r in rows if r[1]["stage"] == "보관"]
     key = lambda r: (-sum(r[1]["ok"].values()), -len(r[1]["sig"]), r[1]["last"])
     conf.sort(key=lambda r: (-len(r[1]["sig"]), r[1]["last"]))
     watch.sort(key=key)
@@ -440,9 +443,18 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
             miss = ", ".join(lab for ok, lab in ((near[1]["ok"]["dates"], "날짜"), (near[1]["ok"]["players"], "사업자"), (near[1]["ok"]["span"], "기간")) if not ok)
             hint = f' 가장 가까운 테마는 <a href="#t-{E(near[0]["id"])}">{E(near[0]["name"])}</a>입니다(남은 조건: {miss}).'
         confh = f'<p class="empty-msg">아직 기준을 넘은 테마가 없습니다.{hint}</p>'
-    watchh = '<div class="th-grid">' + "".join(tcard(t, m, O, C, R) for t, m in watch) + "</div>" if watch else '<p class="empty-msg">관찰 중인 테마가 없습니다.</p>'
-    fadeh = ('<details class="th-sec th-fold"><summary>약화 <span>' + str(len(fade)) + '</span></summary><div class="th-grid">' +
+    nshow = int(C.get("watch_show", 6))
+    if watch:
+        watchh = '<div class="th-grid">' + "".join(tcard(t, m, O, C, R) for t, m in watch[:nshow]) + "</div>"
+        if len(watch) > nshow:
+            watchh += ('<details class="th-more"><summary>관찰 중 더 보기 <span>' + str(len(watch) - nshow) + '</span></summary><div class="th-grid">' +
+                       "".join(tcard(t, m, O, C, R) for t, m in watch[nshow:]) + "</div></details>")
+    else:
+        watchh = '<p class="empty-msg">관찰 중인 테마가 없습니다.</p>'
+    fadeh = ('<details class="th-sec th-fold"><summary>약화 <span>' + str(len(fade)) + '</span> <small>확인된 흐름 이후 45일간 새 시그널 없음</small></summary><div class="th-grid">' +
              "".join(tcard(t, m, O, C, R) for t, m in fade) + "</div></details>") if fade else ""
+    keeph = ('<details class="th-sec th-fold"><summary>보관 <span>' + str(len(keep)) + '</span> <small>관찰 중 30일간 새 시그널 없음</small></summary><div class="th-grid">' +
+             "".join(tcard(t, m, O, C, R) for t, m in keep) + "</div></details>") if keep else ""
     un = [byid[i] for i in T.get("unassigned", []) if i in byid]
     assigned = {i for t, _ in rows for i in t.get("signals", [])}
     un += [it for it in all_items if it["id"] not in assigned and it["id"] not in T.get("unassigned", []) and it["idate"] > (T.get("updated") or "")]
@@ -457,6 +469,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
 <section class="th-sec"><h2>확인된 흐름 <span>{len(conf)}</span></h2><p class="th-crit">기준: {crit}</p>{confh}</section>
 <section class="th-sec"><h2>관찰 중 <span>{len(watch)}</span></h2>{watchh}</section>
 {fadeh}
+{keeph}
 {unh}
 </div>
 """ + B.footer()

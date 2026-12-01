@@ -506,3 +506,7 @@ a.pl:hover{color:var(--slate)}
 .th-mon dd a{color:var(--slate)}
 .th-none{color:var(--mute)}
 @media(max-width:600px){.th-grid{grid-template-columns:1fr}.th-ev{grid-template-columns:repeat(2,auto 1fr)}}
+.th-more{margin-top:14px}
+.th-more>summary{cursor:pointer;color:var(--slate);font-weight:700;padding:8px 0}
+.th-more>summary span{color:var(--mute);font-weight:500}
+.th-fold>summary small{font-size:13px;font-weight:400;color:var(--mute);margin-left:6px}
