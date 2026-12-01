@@ -156,8 +156,12 @@ def site_conf():
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
 
 
+POP_DAYS = 15   # 많이 본 소식 집계 기간(일)
+LIKE_W = 3      # 유용해요 1 = 조회 3
+
+
 def week_views():
-    """data/meta/views.json: {"updated": "YYYY-MM-DD", "week": "YYYY-Www", "counts": {기사ID: 이번 주 조회수}}"""
+    """data/meta/views.json: {"updated": "YYYY-MM-DD", "days": 15, "counts": {기사ID: 최근 15일 조회수}, "likes": {기사ID: 최근 15일 유용해요}}"""
     p = os.path.join(ROOT, "data", "meta", "views.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
 
@@ -276,15 +280,17 @@ def build_home(issues, arts, monthly, bizblock=""):
         its = [a for a in arts if a["sec"] == n]
         rows = "".join(f"""<li><a class="t" href="articles/{a['id']}.html">{'<em class="pick">Pick</em>' if a['pick'] and a['issue'] == L['issue'] else ''}{E(a['title'])}</a><span>{md(a['date'])}</span></li>""" for a in its[:3])
         cards.append(f"""<section class="sec-card"><header><a href="sectors/{s}.html">{E(n)}</a><span>전체 {len(its)}건</span></header><ul>{rows or '<li class="empty">아직 등록된 소식이 없습니다</li>'}</ul></section>""")
-    y, w, _ = datetime.date.fromisoformat(L["date"]).isocalendar()
-    # 이번 주 주요 소식: 이번 주 각 호의 Pick을 순위별로 번갈아 뽑아 5건
-    # (각 호 1위를 최신 호부터 먼저 → 그다음 각 호 2위 …). 월요일엔 그날 1~5위, 금요일엔 요일별 1위 5건.
-    wk_issues = [x for x in reversed(issues) if datetime.date.fromisoformat(x["date"]).isocalendar()[:2] == (y, w)]
-    wk_arts = [a for x in wk_issues for a in x["arts"]]
+    # 많이 본 소식: 최근 15일(최신 호 날짜 기준) 발행된 Today's Pick 중 점수순 5건
+    # 점수 = 조회수 + 유용해요 × 3 (data/meta/views.json, Daily 작업이 매일 갱신)
+    # 점수가 있는 기사가 5건이 안 되면 최신 호부터 각 호 Pick 순위(1위→2위…)로 채움
+    last = datetime.date.fromisoformat(L["date"])
+    wk_issues = [x for x in reversed(issues) if 0 <= (last - datetime.date.fromisoformat(x["date"])).days < POP_DAYS]
+    wk_arts = [a for x in wk_issues for a in x["arts"] if a.get("pick")]
     V = week_views()
-    cnt = V.get("counts", {}) if V.get("week") == f"{y}-W{w:02d}" else {}
-    wk = sorted((a for a in wk_arts if cnt.get(a["id"], 0) > 0), key=lambda a: -cnt[a["id"]])[:5]
-    for r in range(1, 6):  # 조회가 부족하면 각 호 Pick 순위로 채움
+    hits, likes = V.get("counts", {}), V.get("likes", {})
+    score = lambda a: hits.get(a["id"], 0) + LIKE_W * likes.get(a["id"], 0)
+    wk = sorted((a for a in wk_arts if score(a) > 0), key=lambda a: -score(a))[:5]
+    for r in range(1, 6):
         for x in wk_issues:
             a = next((a for a in x["arts"] if a["pick"] == r), None)
             if a and a not in wk and len(wk) < 5:
@@ -305,7 +311,7 @@ def build_home(issues, arts, monthly, bizblock=""):
 <div class="label"><h2>분야별 소식</h2></div>
 <div class="grid">{''.join(cards)}</div>
 <div class="lower">
-<section><div class="label"><h3>이번 주 주요 소식</h3></div><ol class="week">{week}</ol></section>
+<section><div class="label"><h3>많이 본 소식</h3></div><ol class="week">{week}</ol></section>
 <section><div class="label"><h3>월간 리뷰</h3><a href="monthly/">전체 보기 ›</a></div>{mblock}
 <div class="label"><h3>Daily Letter 지난 호</h3><a href="letters.html">전체 보기 ›</a></div><ul class="issues dl">{past}</ul></section>
 </div>""" + footer()
