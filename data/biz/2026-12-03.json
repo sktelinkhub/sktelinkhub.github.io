@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-03",
+ "issue": 4,
+ "range": "2026.12.02 ~ 12.03",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "ANA·Vision, 마일리지 적립 여행 eSIM을 방일 외국인까지 확대",
+   "score": 3,
+   "market": [
+    "일본 ANA그룹의 플랫폼 자회사 ANA X와 글로벌 와이파이 사업자 Vision이 마일리지를 적립해 주는 'ANA Global eSIM'을 12월 2일부터 미국·대만·홍콩·싱가포르·호주 거주자의 일본 방문용으로 확대 출시했습니다. 11월 10일 일본인 출국자용(180여 개국)으로 먼저 내놓은 서비스를 입국 관광객 쪽으로 넓힌 것으로, 1GB부터 무제한까지 8개 데이터 용량을 체류 기간에 맞춰 고르고 요금과 통화·SMS 옵션, 데이터 추가 충전 금액에 ANA 마일이 쌓입니다.",
+    "역할 분담은 ANA X가 상품 기획·홍보·마일 적립을, Vision이 자사 'World eSIM' 망 조달·개통·고객지원을 맡는 구조이며, 한 번 설정한 eSIM을 다음 여행에 다시 쓰게 해 재구매를 노립니다. Vision은 여행·숙박·항공 업계에 eSIM 기능을 앱·멤버십에 넣어 줄 B2B 제휴사를 추가로 찾고 있다고 밝혔습니다. 마일 적립률과 요금은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "여행 eSIM이 항공사 로열티 프로그램의 적립·사용처로 편입되면서, 판매 채널이 eSIM 전문 브랜드에서 항공·여행 멤버십으로 넓어지고 있습니다. 항공권 예약 직후가 데이터 구매 시점이라는 점에서 항공사가 강력한 유통 채널이 됩니다.",
+    "출국용에서 입국 관광객용으로 같은 브랜드를 확장한 점이 눈에 띕니다. 한국도 방한객이 늘어나는 만큼, 국적 항공사·여행 플랫폼 멤버십과 묶은 방한용 데이터 상품 수요가 커질 수 있습니다.",
+    "SK텔링크는 출국자용 로밍·eSIM뿐 아니라 방한 외국인용 eSIM을 항공사·여행사 마일리지·포인트와 결합해 화이트라벨로 공급하는 도매 모델을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Vision·ANA",
+     "what": "12월 2일 미국 등 5개 지역 거주자의 일본 방문용 'ANA Global eSIM'을 출시하고 이용 요금에 ANA 마일 적립을 붙였습니다(11월 10일 출국자용 선출시).",
+     "name": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3414264/0/en/ana-global-esim-the-travel-connectivity-service-that-lets-you-earn-ana-miles-launches-for-visitors-to-japan-now-available-to-u-s-residents.html"
+    },
+    {
+     "who": "Cathay Pacific·Airalo",
+     "what": "2026년 2월 Cathay Pacific 이용객에게 할인된 Airalo eSIM을 제공하고 eSIM 1건 구매당 100 Asia Miles를 적립해 주는 제휴를 시작했습니다.",
+     "name": "TTG Asia",
+     "url": "https://www.ttgasia.com/2026/02/27/airalo-cathay-to-offer-esims-with-asia-miles/"
+    },
+    {
+     "who": "United Airlines·Airalo",
+     "what": "2025년 Airalo eSIM 구매 금액 1달러당 United MileagePlus 5마일을 적립해 주는 제휴를 운영하며, 사이트에 상품별 적립 마일을 표시했습니다.",
+     "name": "Upgraded Points",
+     "url": "https://upgradedpoints.com/news/earn-united-miles-airalo-sim-card/"
+    }
+   ],
+   "opportunity": "항공·여행 멤버십 결합 방한 eSIM",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "국적 항공사 마일리지 프로그램, 여행 플랫폼·호텔 멤버십, 방한객 대상 관광 서비스 사업자",
+    "model": "제휴사 브랜드로 출국·방한용 eSIM을 화이트라벨 공급하고 판매 건당 도매 마진을 받으며, 제휴사는 포인트·마일 적립 비용을 부담하는 B2B2C 구조입니다.",
+    "next": "국내 항공사·여행 플랫폼의 eSIM 제휴 현황을 조사하고, 방한용 eSIM의 화이트라벨·포인트 연동 가능 범위를 정리합니다."
+   },
+   "players": [
+    {
+     "name": "Vision",
+     "role": "주체",
+     "country": "일본"
+    },
+    {
+     "name": "ANA",
+     "role": "제휴",
+     "country": "일본"
+    },
+    {
+     "name": "Cathay Pacific",
+     "role": "사례",
+     "country": "홍콩"
+    },
+    {
+     "name": "Airalo",
+     "role": "사례",
+     "country": "싱가포르"
+    },
+    {
+     "name": "United Airlines",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3414264/0/en/ana-global-esim-the-travel-connectivity-service-that-lets-you-earn-ana-miles-launches-for-visitors-to-japan-now-available-to-u-s-residents.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "진에어, 국내 LCC 첫 스타링크 무료 기내 와이파이 도입",
+   "score": 3,
+   "market": [
+    "진에어가 12월 2일부터 보잉 737-8 7대에 스타링크 저궤도 위성 기반 기내 와이파이를 모든 승객에게 무료로 제공하기 시작해, 국내 저비용항공사 가운데 처음으로 스타링크를 도입했습니다. 2027년 말까지 전 기재로 넓히고, 내년 3월 합병되는 에어서울·에어부산 기재에도 순차 적용할 계획이며, 보이스·영상 통화는 제한하고 메신저·스트리밍·웹 이용을 허용합니다.",
+    "같은 날 파라타항공은 파나소닉 아비오닉스 솔루션으로 A330-200 장거리 노선부터 무료 와이파이를 도입한다고 밝혔고, 대한항공·아시아나항공은 9월부터 일부 기재(각 4대·10대)에 스타링크 무료 와이파이를 운영하며 2027년까지 대부분 기재로 확대할 예정입니다. 저궤도 위성으로 속도가 높아지자 기내 인터넷이 유료 부가서비스에서 무료 기본 서비스로 바뀌고, 항공사 간 경쟁 요소가 되고 있습니다."
+   ],
+   "implications": [
+    "기내 인터넷이 무료화되면서 항공기는 승객이 여행 중 가장 오래 머무는 '연결 접점'이 되고 있습니다. 기내 포털·항공사 앱이 도착지 데이터·여행 서비스를 파는 새로운 유통 채널이 될 수 있습니다.",
+    "국내 항공사들이 스타링크(대형·LCC)와 파나소닉(파라타항공) 등으로 공급사를 나눠 선택하고 있어, 위성 서비스의 국내 유통·설치·운영 지원 수요가 함께 늘 전망입니다.",
+    "SK텔링크는 기내 와이파이 포털에서 도착지 eSIM·로밍 상품을 판매하는 제휴와, 항공·공항 등 운송 분야 위성 연결 수요를 위성 사업 영업 대상으로 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "진에어·Starlink",
+     "what": "12월 2일 737-8 7대에서 스타링크 무료 기내 와이파이를 시작했고 2027년 말까지 전 기재로 확대할 계획입니다.",
+     "name": "트래블데일리",
+     "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72898"
+    },
+    {
+     "who": "대한항공·아시아나항공",
+     "what": "9월 15일부터 A350 등 14대에 스타링크 무료 와이파이를 제공하고 있으며 통합 후 2027년까지 대부분 기재로 넓힐 예정입니다.",
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612021525459506"
+    },
+    {
+     "who": "파라타항공·Panasonic Avionics",
+     "what": "12월 2일 A330-200 장거리 노선부터 파나소닉 기반 무료 와이파이를 도입한다고 밝혔고, 비즈니스석에서 이코노미석으로 확대할 계획입니다.",
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612021525459506"
+    }
+   ],
+   "opportunity": "기내 와이파이 포털 연계 eSIM 판매",
+   "opp_detail": {
+    "target": "위성, 로밍·eSIM",
+    "partner": "국내 항공사(대형·LCC), 기내 연결 서비스 공급사, 공항·여행 플랫폼",
+    "model": "기내 무료 와이파이 접속 화면·항공사 앱에 도착지 eSIM을 노출해 판매 수수료를 나누는 제휴와, 운송 분야 위성 연결 회선 공급을 함께 묶는 방식입니다.",
+    "next": "국내 항공사의 기내 와이파이 포털 운영 방식과 제휴 판매 가능 여부를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "진에어",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "Starlink",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "대한항공",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "아시아나항공",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "파라타항공",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Panasonic Avionics",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "트래블데일리",
+     "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72898"
+    },
+    {
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612021525459506"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "headline": "美 IndyGo, 은행카드 탭결제 도입…전용 교통카드와 같은 상한제",
+   "score": 2,
+   "market": [
+    "미국 인디애나폴리스 대중교통 IndyGo가 Masabi의 Justride 플랫폼으로 모든 고정노선 버스에 신용·체크카드와 애플페이·구글페이·삼성페이 탭결제(오픈루프)를 도입했다고 12월 1일 보도됐습니다. 6개 주 21개 운송기관이 묶인 지역 요금망 EZfare에서 오픈루프를 처음 도입한 사례입니다.",
+    "기존 전용 교통카드 MyKey+의 계정 기반 요금 상한(2시간 2.75달러, 하루 6달러, 주 24.75달러)을 은행카드 탭에도 그대로 적용해 별도 카드 없이도 같은 혜택을 받게 했습니다. 다만 할인 대상자는 여전히 MyKey+ 카드나 QR을 써야 하고, 기존 종이·마그네틱 정기권은 2027년 7월부터 쓸 수 없게 됩니다."
+   ],
+   "implications": [
+    "해외에서는 전용 교통카드의 역할이 '결제 수단'에서 할인·신분 확인 등 '자격 매체'로 좁혀지고, 일반 결제는 은행카드·모바일 월렛으로 넘어가는 흐름이 이어지고 있습니다.",
+    "국내도 서울시가 2025~2030년 단계적으로 EMV 오픈루프 전환을 추진하고 있어, 선불 교통카드 사업자는 관광패스·캐릭터 카드·할인 자격 결합처럼 결제 외 가치를 키워야 할 필요가 커지고 있습니다.",
+    "SK텔링크는 Smart Card 사업에서 오픈루프 확산 이후에도 남는 수요(외국인 관광패스, 할인 자격형 카드, 기념·한정판)를 중심으로 상품 구성을 점검할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "IndyGo·Masabi",
+     "what": "12월 1일 보도 기준 전 고정노선 버스에 은행카드·모바일 월렛 탭결제를 도입하고 MyKey+와 같은 일·주 단위 요금 상한을 적용했습니다.",
+     "name": "Mass Transit",
+     "url": "https://www.masstransitmag.com/technology/fare-collection/fare-collection-equipment/news/55422143/indianapolis-public-transportation-corporation-indygo-indygo-launches-tap-to-pay-in-partnership-with-masabi"
+    },
+    {
+     "who": "티머니",
+     "what": "서울시는 2025년 10월 외국인 교통 결제 편의 대책에서 티머니 애플페이·코리아투어카드 앱의 해외카드 충전을 추진하고, 2025~2030년 버스·지하철 단말기를 EMV 오픈루프로 단계 전환하는 계획을 밝혔습니다.",
+     "name": "서울시 교통분야 누리집",
+     "url": "https://news.seoul.go.kr/traffic/archives/515573"
+    }
+   ],
+   "opportunity": "오픈루프 시대 관광·자격형 카드 강화",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "지자체·운송기관, 관광 패스·면세·문화 콘텐츠 사업자, 해외 결제 브랜드",
+    "model": "결제 기능은 오픈루프와 공존시키고, 관광 혜택·할인 자격·한정판 디자인을 묶은 교통카드 상품으로 카드 판매·제휴 수수료 수익을 유지하는 방식입니다.",
+    "next": "서울시 오픈루프 전환 일정에 맞춰 당사 교통카드 상품의 결제 외 가치 요소와 제휴 후보를 정리합니다."
+   },
+   "players": [
+    {
+     "name": "IndyGo",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Masabi",
+     "role": "제휴",
+     "country": "영국"
+    },
+    {
+     "name": "티머니",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mass Transit",
+     "url": "https://www.masstransitmag.com/technology/fare-collection/fare-collection-equipment/news/55422143/indianapolis-public-transportation-corporation-indygo-indygo-launches-tap-to-pay-in-partnership-with-masabi"
+    },
+    {
+     "name": "Deep Arrival",
+     "url": "https://deeparrival.com/news/indygo-tap-to-pay-contactless-bus-fares-december-2026/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "Meta, 5G 내장 AI 기기 '뮤즈 참' 판매…Verizon 1년 회선 결합",
+   "score": 4,
+   "market": [
+    "Meta가 자사 AI 에이전트 'Muse' 전용 휴대 기기 'Muse Charm'을 12월 1일(미국 시간) 299달러에 미국에서 판매하기 시작했으며, 기기 가격에 Verizon 5G 회선 1년 이용을 포함했습니다. 약 2인치 화면·카메라 2개를 갖춘 키링 크기 기기로, 와이파이나 스마트폰 없이도 자체 5G로 Meta 서버의 AI에 연결되며 통화 기능은 없습니다.",
+    "Meta는 기기 판매와 별도로 월 20·100달러의 Muse 유료 플랜을 두고, 자체 회선을 통해 애플·구글 앱스토어를 거치지 않는 AI 접점을 확보하려는 것으로 풀이됩니다. 첫해 이후 회선 요금과 Verizon과의 도매 조건은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "AI 사업자가 스마트폰이 아닌 전용 기기에 데이터 회선을 '기기값에 포함'하는 방식으로 묶으면서, 통신사 입장에서는 개인 가입자가 아닌 기기·서비스 사업자에게 회선을 대량 도매하는 B2B2C 수요가 커지고 있습니다.",
+    "과거 Humane이 T-Mobile망 MVNO로 월 구독형 회선을 붙였다면, 이번에는 1년 선포함 후 전환하는 구조여서 이후 갱신 요금·해외 사용(로밍)을 누가 어떻게 제공할지가 새로운 수익 지점이 됩니다.",
+    "SK텔링크는 AI 기기·웨어러블 제조사에 데이터 전용 회선을 기간 선포함 형태로 공급하는 MVNE·도매 모델과, 해외 이용을 위한 로밍·글로벌 eSIM 결합 가능성을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Meta·Verizon",
+     "what": "12월 1일 Muse Charm 주문을 받으면서 299달러 기기 가격에 Verizon 5G 1년 이용을 포함했습니다.",
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/meta-opens-muse-charm-orders-with-bundled-verizon-5g-service/"
+    },
+    {
+     "who": "Humane·T-Mobile",
+     "what": "2023년 11월 699달러 AI Pin을 내놓으며 T-Mobile망 자체 MVNO로 전화번호·무제한 데이터·AI 서비스를 묶은 월 24달러 구독을 붙였습니다.",
+     "name": "Telecoms.com",
+     "url": "https://telecoms.com/digital-ecosystem/humane-launches-ai-pin-a-wearable-and-chatty-ai-gizmo"
+    },
+    {
+     "who": "KT·SK텔레콤·LG유플러스",
+     "what": "국내 통신3사는 2025~2026년 구글 AI 구독을 요금제에 결합한 'AI 요금제'를 잇달아 내놓았고, KT는 2026년 8월 구글 AI 플러스를 포함한 초이스 요금제를 출시했습니다.",
+     "name": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/news-detail/2026081216454494844"
+    }
+   ],
+   "opportunity": "AI 기기용 데이터 회선 도매 공급",
+   "opp_detail": {
+    "target": "알뜰폰, 로밍·eSIM",
+    "partner": "AI 기기·웨어러블 제조사, AI 서비스 플랫폼, 커넥티드 기기 유통사",
+    "model": "기기 가격에 일정 기간 데이터 이용을 선포함하는 회선을 MVNE·도매로 공급하고, 기간 만료 후 갱신·해외 로밍을 추가 수익원으로 삼는 방식입니다.",
+    "next": "국내외 AI 기기·웨어러블 출시 계획을 조사하고, 데이터 전용 회선의 선포함 요금 구조와 글로벌 eSIM 연동 가능성을 검토합니다."
+   },
+   "players": [
+    {
+     "name": "Meta",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Humane",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "KT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "SK텔레콤",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/meta-opens-muse-charm-orders-with-bundled-verizon-5g-service/"
+    },
+    {
+     "name": "i-SCOOP",
+     "url": "https://i-scoop.eu/muse-charm-meta"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}

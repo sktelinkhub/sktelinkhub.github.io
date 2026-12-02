@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": {
   "2026-11-30-55": {
    "status": "검토 필요",
@@ -160,6 +160,46 @@
    "priority": "",
    "next": "",
    "notion": "https://app.notion.com/4281d8490b5781f6b537c7b61944e78c"
+  },
+  "2026-12-02-55": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/4291d8490b57810d90a3c37970a71908"
+  },
+  "2026-12-02-53": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/4291d8490b578133b5e3c48b04eb0eca"
+  },
+  "2026-12-02-52": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/4291d8490b5781548d77f6ba922dcb76"
+  },
+  "2026-12-02-54": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/4291d8490b57817da50ed4100aaf6eed"
+  },
+  "2026-12-02-51": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/4291d8490b5781af89c4ffade9e69f1b"
   }
  }
 }
