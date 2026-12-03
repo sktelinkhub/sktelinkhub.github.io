@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": {
   "2026-11-30-55": {
    "status": "검토 필요",
@@ -200,6 +200,38 @@
    "priority": "",
    "next": "",
    "notion": "https://app.notion.com/4291d8490b5781af89c4ffade9e69f1b"
+  },
+  "2026-12-03-55": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/42a1d8490b578129bd28c70095a83f20"
+  },
+  "2026-12-03-52": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/42a1d8490b57819b81c7c9c42a083f32"
+  },
+  "2026-12-03-54": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/42a1d8490b57819bbb74e1a4764b1e1e"
+  },
+  "2026-12-03-51": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/42a1d8490b5781fc8e42d910c0dc0841"
   }
  }
 }

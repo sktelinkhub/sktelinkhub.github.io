@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-04",
+ "issue": 5,
+ "range": "2026.12.03 ~ 12.04",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "Infobip, 블프 주간 메시징 88억 건…RCS 571% 급증",
+   "score": 3,
+   "market": [
+    "글로벌 CPaaS 사업자 Infobip이 12월 3일 블랙프라이데이부터 사이버먼데이까지 자사 플랫폼에서 처리한 메시징 상호작용이 88억 3천만 건으로 전년(74억 3천만 건) 대비 18.9% 늘었고, 이 가운데 RCS가 571% 늘어 가장 빠르게 성장했다고 발표했습니다. 블랙프라이데이 당일 RCS 증가율은 북미 859%, 유럽 264%였고, RCS와 왓츠앱을 합친 대화형 채널 물량은 9억 9,850만 건(89.7% 증가)이었습니다.",
+    "SMS는 여전히 물량 1위 채널이지만 증가율은 7.4%에 그쳤고, 전년 대비 늘어난 물량의 약 80%를 이메일과 RCS가 차지했습니다. 같은 기간 180개 이상 고객 계정이 AI 에이전트·챗봇을 메시징에 붙여 390만 건의 AI 요청을 처리했습니다. 수치는 Infobip 자체 집계이며, 쇼핑 성수기 기업 메시지가 단문 알림에서 이미지·버튼을 갖춘 대화형 채널로 옮겨 가는 흐름을 보여 줍니다."
+   ],
+   "implications": [
+    "기업 메시징 증가분이 SMS가 아니라 RCS·OTT 메신저로 쏠리면서, SMS 착신 단가에 의존하던 A2P 도매 수익 구조가 대화형 채널 중개·부가 기능(브랜드 인증, AI 응대) 수익으로 옮겨 가고 있습니다.",
+    "CPaaS 사업자가 메시지 발송에 AI 에이전트를 결합해 판매하면서, 통신사·도매 사업자의 경쟁 상대가 단순 망 사업자가 아니라 플랫폼형 사업자로 바뀌고 있습니다.",
+    "SK텔링크는 국제 A2P SMS 착신 물량의 채널 전환 속도를 점검하고, 해외 기업의 국내 고객 대상 RCS·대화형 메시지 착신·중계를 사업 범위에 넣을지 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Infobip",
+     "what": "2026년 사이버 위크엔드(블랙프라이데이~사이버먼데이) 동안 88억 3천만 건을 처리했고 RCS 물량이 571% 늘었으며, 180여 고객 계정이 AI 에이전트를 메시징에 결합했다고 12월 3일 밝혔습니다.",
+     "name": "01net (Business Wire)",
+     "url": "https://01net.it/infobip-processes-8-83-billion-cyber-weekend-messaging-interactions-as-rcs-surges-571"
+    },
+    {
+     "who": "United Airlines·IHG·Nespresso",
+     "what": "GSMA가 10월 28일 RCS for Business 도입 사례로 소개한 브랜드들로, 여행 알림·재예약·고객 응대·상품 탐색·재구매에 RCS를 쓰고 있습니다. GSMA Intelligence는 RCS 도입이 2026년 25%, 2027년 38% 늘 것으로 봤습니다.",
+     "name": "GSMA",
+     "url": "https://www.gsma.com/newsroom/all-documents/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
+    }
+   ],
+   "opportunity": "국제 A2P의 RCS·대화형 착신 중계",
+   "opp_detail": {
+    "target": "국제전화(국제 메시징·A2P)",
+    "partner": "글로벌 CPaaS 사업자, 해외 항공·호텔·이커머스 등 국내 고객에게 알림을 보내는 기업, 국내 이동통신사 RCS 플랫폼",
+    "model": "해외 발신 기업 메시지를 SMS와 RCS 중 적합한 채널로 착신·중계하고 건당 착신료와 리치 메시지 부가 요금을 받는 도매 모델입니다.",
+    "next": "당사 국제 A2P 착신 물량 중 RCS로 옮겨 갈 수 있는 업종 비중을 파악하고, 국내 RCS 비즈니스 메시지 착신 연동 조건을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Infobip",
+     "role": "주체",
+     "country": "크로아티아"
+    },
+    {
+     "name": "United Airlines",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "IHG",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Nespresso",
+     "role": "사례",
+     "country": "스위스"
+    }
+   ],
+   "sources": [
+    {
+     "name": "01net (Business Wire)",
+     "url": "https://01net.it/infobip-processes-8-83-billion-cyber-weekend-messaging-interactions-as-rcs-surges-571"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Business RCS messaging to reach 485 billion by 2030",
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/smart-phone/business-rcs-messaging-to-reach-485-billion-by-2030-as-operator-revenue-tops-7-billion-127410",
+     "note": "Juniper Research는 기업 RCS 메시지가 2026년 약 1,250억 건에서 2030년 4,850억 건 이상으로 늘 것으로 전망했습니다."
+    },
+    {
+     "title": "Syniverse, Kaleido 로밍 벤더 평가 6년 연속 1위",
+     "name": "Business Wire",
+     "url": "https://www.businesswire.com/news/home/20261203089346/en/Syniverse-Achieves-No.-1-Ranking-in-Kaleido-Intelligences-Roaming-Vendor-Assessment-for-Sixth-Consecutive-Year",
+     "note": "BCE 정산·IPX·위성 로밍·여행 eSIM 지원 역량이 로밍 벤더 평가 항목으로 다뤄졌습니다."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "Iridium, 내셔널지오그래픽과 3년 제휴…오지 탐사대에 위성 무전 공급",
+   "score": 2,
+   "market": [
+    "저궤도 위성통신 사업자 Iridium이 12월 3일 내셔널지오그래픽협회와 3년 제휴를 새로 맺고, 협회가 지원하는 탐험가들에게 Iridium 단말과 위성 서비스를 전용 프로그램으로 공급하기로 했습니다. 첫 투입지는 앙골라·나미비아·보츠와나에 걸친 오카방고강 유역으로, 휴대폰이 닿지 않는 지역에서 Icom의 Iridium 기반 위성 무전기(IC-SAT100·SAT100M)로 현지 공동체와 보호 활동을 연결합니다.",
+    "이번 제휴는 2023년 협회의 탐사기술연구소를 Iridium 연동 단말 개발사로 인정한 협력을 서비스 공급으로 넓힌 것으로, 연구소가 단말·교육·기술 자문을 묶어 탐험가에게 제공하는 구조입니다. 금액 조건은 공개되지 않았습니다. 위성 사업자가 소비자·기업 시장 외에 연구·보전·공익 현장이라는 틈새 수요를 기관 단위 계약으로 묶어 확보하는 사례입니다."
+   ],
+   "implications": [
+    "위성 사업자들이 단말 제조사·현장 기관과 묶은 '단말+회선+교육' 패키지로 오지 현장 수요를 기관 단위로 확보하고 있어, 위성 서비스 판매 방식이 회선 단품에서 용도별 솔루션으로 옮겨 가고 있습니다.",
+    "푸시투토크 위성 무전처럼 음성 중심의 단순한 단말이 공공·현장 시장에서 꾸준한 수요를 갖고 있어, 광대역 저궤도 서비스와 별개로 협대역 위성 서비스의 틈새 시장이 유지되고 있습니다.",
+    "SK텔링크는 해외 탐사·건설·자원 현장이나 원양·오지 활동 기관을 대상으로 위성 단말과 회선, 운용 지원을 묶은 기관 계약형 상품을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Iridium",
+     "what": "12월 3일 내셔널지오그래픽협회와 3년 제휴를 맺고 탐험가 전용 프로그램으로 단말·서비스를 공급하며, 첫 현장으로 오카방고강 유역에 Icom 위성 무전기를 투입합니다.",
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/national-geographic-society-and-iridium-expand-partnership-to-connect-and-protect-explorers-in-the-worlds-most-remote-places-302956353.html"
+    },
+    {
+     "who": "Starlink",
+     "what": "11월 30일 파푸아뉴기니에서 UNFPA·보건부와 'MeriLink PNG' 시범사업을 시작해 12월 1일 기준 22개 주 농촌 보건시설 88곳 중 71곳을 연결했습니다.",
+     "name": "TeslaNorth",
+     "url": "https://teslanorth.com/2026/12/03/starlink-connects-71-rural-health-facilities-in-papua-new-guinea/"
+    },
+    {
+     "who": "KT SAT·Skylo",
+     "what": "2026년 11월 KT SAT가 Skylo의 위성 IoT(NTN) 서비스를 국내에서 판매할 수 있는 계약을 맺었으며, 상용화는 국경 간 공급 협정 승인 이후로 예정돼 있습니다.",
+     "name": "데일리안",
+     "url": "https://www.dailian.co.kr/news/view/1713551/KT-SAT-%EC%8A%A4%EC%B9%B4%EC%9D%BC%EB%A1%9C-%EC%9C%84%EC%84%B1-IoT-%EC%82%AC-2026"
+    }
+   ],
+   "opportunity": "오지 현장 기관용 위성 단말 패키지",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "해외 건설·자원 개발 기업, 원양 조업·연구 기관, 국제 구호·보전 단체, 위성 무전 단말 제조사",
+    "model": "위성 단말과 회선, 사용 교육·운용 지원을 묶어 기관 단위 연간 계약으로 공급하고 회선 요금과 단말 임대료를 받는 구조입니다.",
+    "next": "당사 위성 고객 중 오지 현장 기관 수요를 분류하고, 위성 무전(PTT) 단말을 묶은 패키지 구성 가능성을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Iridium",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "National Geographic Society",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Icom",
+     "role": "제휴",
+     "country": "일본"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "KT SAT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Skylo",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/national-geographic-society-and-iridium-expand-partnership-to-connect-and-protect-explorers-in-the-worlds-most-remote-places-302956353.html"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Allegiant, 첫 기내 와이파이 사업자로 Amazon Leo 선정",
+     "name": "Via Satellite",
+     "url": "https://www.satellitetoday.com/mobility/2026/12/02/allegiant-selects-amazon-leo-as-airlines-first-ifc-provider/",
+     "note": "Allegiant·Sun Country 약 200대에 2028년부터 Amazon Leo 와이파이를 달고 멤버십 회원에게 무료로 제공합니다(JetBlue·Delta에 이은 세 번째 항공사)."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "headline": "은행 알뜰폰, 만족도 상위권 굳혀…우리WON모바일 2반기 연속 1위",
+   "score": 3,
+   "market": [
+    "컨슈머인사이트의 2026년 하반기 이동통신 조사에서 우리은행의 알뜰폰 브랜드 우리WON모바일이 739점으로 알뜰폰 브랜드 중 2반기 연속 1위를 차지했다고 12월 3일 보도됐습니다. 토스모바일은 711점(28점 상승)으로 5위, KB국민은행의 리브모바일은 707점(16점 상승)으로 6위에 올랐습니다.",
+    "부가 혜택 만족도는 우리WON모바일 48%, 리브모바일 37%, 토스모바일 31%로 알뜰폰 평균(29%)을 웃돌았습니다. 급여 이체·카드 사용 같은 금융 거래와 통신 요금 할인을 묶은 구조가 혜택 만족도를 끌어올린 요인으로 분석됐고, 토스모바일은 통화·데이터 품질과 고객 응대 개선으로 1년 전 13위에서 크게 올라섰습니다. 통신사 장려금이 줄어드는 환경에서 금융사 알뜰폰이 '요금 외 혜택'으로 가입자를 붙잡는 모델이 자리 잡는 모습입니다."
+   ],
+   "implications": [
+    "알뜰폰 경쟁의 축이 최저 요금에서 금융 거래·포인트와 묶은 혜택으로 옮겨 가고 있으며, 금융사는 통신을 주거래 고객 유지 수단으로 활용하고 있습니다.",
+    "해외에서도 핀테크·은행이 MVNE 플랫폼을 이용해 포인트로 요금을 내는 통신 상품을 내놓고 있어, 비통신 사업자의 브랜드형 MVNO가 확산되는 흐름입니다.",
+    "SK텔링크는 자체 알뜰폰의 혜택 경쟁력을 점검하고, 금융·포인트 사업자와의 결합 요금제나 금융사 브랜드 알뜰폰을 위한 망·운영 대행(MVNE형) 공급을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "우리은행·토스모바일·KB국민은행",
+     "what": "2026년 하반기 컨슈머인사이트 조사에서 우리WON모바일 1위(739점), 토스모바일 5위(711점), 리브모바일 6위(707점)를 기록했고 세 곳 모두 혜택 만족도가 알뜰폰 평균을 넘었습니다.",
+     "name": "지디넷코리아",
+     "url": "https://zdnet.co.kr/view/?no=20261203111130"
+    },
+    {
+     "who": "Revolut·Gigs",
+     "what": "2026년 11월 Gigs 플랫폼 기반 Revolut Mobile을 아일랜드에 출시해 무제한 요금제를 월 9.99유로(이후 12.99유로)에 내놓고 카드 사용으로 쌓은 RevPoints로 요금을 낼 수 있게 했습니다.",
+     "name": "Gigs",
+     "url": "https://gigs.com/press/revolut-mobile-to-shake-up-the-irish-telco-market-with-unlimited-5g-ready-plans-from-just-euro9-99-a-month"
+    },
+    {
+     "who": "하나은행·프리텔레콤",
+     "what": "2025년 8월 하나은행 계좌로 통신 요금을 자동이체하면 12개월간 월 3,000원을 깎아 주는 제휴 알뜰폰 요금제를 내놓았습니다.",
+     "name": "대한금융신문",
+     "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=221092"
+    }
+   ],
+   "opportunity": "금융·포인트 결합 알뜰폰 요금제",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "은행·카드사·핀테크, 포인트·멤버십 운영 기업",
+    "model": "제휴사 금융 거래 실적에 따라 요금을 할인하거나 포인트로 요금을 내게 하는 결합 요금제를 운영하고, 제휴사가 할인 재원 일부를 부담하는 구조입니다. 제휴사 브랜드 알뜰폰의 개통·운영을 대행하는 MVNE형 공급도 함께 검토할 수 있습니다.",
+    "next": "당사 알뜰폰 가입자의 혜택 만족도와 이탈 사유를 점검하고, 금융·포인트 제휴 후보사와 결합 조건을 비교합니다."
+   },
+   "players": [
+    {
+     "name": "우리은행",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "토스모바일",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "KB국민은행",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "Revolut",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Gigs",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "하나은행",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "프리텔레콤",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "지디넷코리아",
+     "url": "https://zdnet.co.kr/view/?no=20261203111130"
+    }
+   ],
+   "refs": [
+    {
+     "title": "통신3사 최적요금제 고지 시작…알뜰폰은 제외",
+     "name": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/ICT/2026/12/2026120313583923473d7a510102_1",
+     "note": "12월 3일부터 통신3사 후불 가입자에게 최적 요금제를 알리는 제도가 시작됐으나 알뜰폰 약 1천만 회선은 대상에서 빠졌습니다."
+    },
+    {
+     "title": "FreeCast, 美 알뜰폰 Unity Wireless에 자체 브랜드 스트리밍 플랫폼 공급",
+     "name": "Business Wire",
+     "url": "https://www.businesswire.com/news/home/20261203673185/en/FreeCast-Expands-Wireless-Market-Reach-with-Unity-Wireless-Platform-as-a-Service-Agreement",
+     "note": "T-Mobile망 MVNO가 광고·구독 수익을 나누는 화이트라벨 스트리밍 서비스를 부가서비스로 붙입니다."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "headline": "유통가, 외국인 교통카드에 쇼핑 혜택 결합 확산…동선 선점 경쟁",
+   "score": 3,
+   "market": [
+    "면세점·백화점 등 유통업체들이 외국인 관광객용 교통카드에 쇼핑·멤버십 혜택을 얹어 입국 직후부터 관광객의 이동 동선을 잡으려는 움직임이 확산되고 있다고 12월 3일 보도됐습니다. 올해 1~10월 방한 외국인은 1,927만 명으로, 교통카드가 관광객이 가장 먼저 사고 가장 자주 쓰는 결제 수단이라는 점을 마케팅 접점으로 활용하는 흐름입니다.",
+    "신세계면세점은 11월 티머니·공항철도와 공항철도 할인과 면세점 쿠폰을 담은 외국인 전용 카드를 내놓았고, 롯데백화점은 10월 교통카드 기능이 있는 외국인 관광객용 선불카드에 백화점 할인·L.POINT 적립과 약 70개 제휴처 혜택을 묶었습니다. 같은 날 티머니는 IPX와 함께 명동·홍대 라인프렌즈 매장 전용 캐릭터 교통카드 6종을 내놓아 판매 채널도 관광객 방문 매장으로 넓히고 있습니다. 실제 구매 전환 효과는 아직 공개되지 않았습니다."
+   ],
+   "implications": [
+    "교통카드가 단순 결제 매체에서 유통사가 관광객 첫 접점을 확보하는 마케팅 매체로 바뀌고 있으며, 카드 발급사는 혜택 설계·제휴사 모집까지 맡는 플랫폼 역할로 넓어지고 있습니다.",
+    "판매 채널도 편의점·역사에서 공항철도 자판기, 캐릭터 매장, 백화점 키오스크 등 관광객 동선 위의 거점으로 다변화되고 있습니다.",
+    "SK텔링크는 Smart Card 사업에서 방한객용 교통카드에 여행 eSIM·로밍 데이터 쿠폰과 유통 혜택을 함께 담는 결합 상품을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "롯데백화점",
+     "what": "2026년 10월 12일 외국인 관광객용 선불 결제카드 '롯데백화점 투어리스트 멤버십 X 체크인서울'을 내놓고 교통카드 기능과 백화점 5% 할인·10% 적립, 약 70개 제휴처 혜택, 전국 약 200대 충전·환급 키오스크를 결합했습니다.",
+     "name": "아주경제",
+     "url": "https://www.ajunews.com/view/20261012082708312"
+    },
+    {
+     "who": "티머니·공항철도·신세계면세점",
+     "what": "2026년 11월 23일 공항철도 직통열차 할인과 신세계면세점 쿠폰, 관광지 할인을 담은 외국인 전용 티머니카드를 인천공항 공항철도역 자판기에서 판매하기 시작했습니다.",
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261123000330"
+    },
+    {
+     "who": "티머니·IPX",
+     "what": "12월 3일 라인프렌즈 스퀘어 명동·K-POP 스퀘어 홍대·온라인몰에서만 파는 캐릭터 교통카드 6종(9,500~11,900원)을 내놓고 방한 관광객 기념품 수요를 겨냥했습니다.",
+     "name": "테크수다",
+     "url": "https://www.techsuda.com/tmoney-linefriends-square-cards-2026/"
+    }
+   ],
+   "opportunity": "방한객 교통카드+eSIM 결합 상품",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "면세점·백화점·편의점 등 유통사, 공항철도·관광 패스 운영사, 캐릭터 IP 보유사",
+    "model": "방한객용 교통카드에 여행 eSIM 데이터 쿠폰과 유통사 할인을 묶어 공항·관광 거점에서 판매하고, 카드 판매 수익과 eSIM 개통 수익, 제휴사 마케팅비를 받는 결합 구조입니다.",
+    "next": "현재 외국인 대상 교통카드 결합 상품의 판매처와 혜택 구성을 비교표로 정리하고, eSIM 쿠폰 동봉 가능성을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "신세계면세점",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "롯데백화점",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "티머니",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "공항철도",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "IPX",
+     "role": "제휴",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/industry/distribution/6373644"
+    },
+    {
+     "name": "테크수다",
+     "url": "https://www.techsuda.com/tmoney-linefriends-square-cards-2026/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "방콕 BTS·골드라인, 내년 1월부터 비접촉 은행카드 승차",
+     "name": "The Thaiger",
+     "url": "https://thethaiger.com/news/bangkok/bts-gold-line-emv-card-fares-january-2027",
+     "note": "2027년 1월 1일부터 방콕 도시철도에서 은행 비접촉 카드 승차를 지원해 관광객 교통 결제 수단이 넓어집니다."
+    }
+   ],
+   "follows": [
+    "2026-11-30-54",
+    "2026-12-01-54"
+   ]
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "EU, 여권 정보 담은 '디지털 여행증명' 합의…모바일 지갑 보관",
+   "score": 3,
+   "market": [
+    "유럽의회와 EU 이사회가 여행자가 휴대폰에 여권 정보를 담은 '디지털 여행 증명(digital travel credential)'을 만들어 국경 통과 최대 36시간 전에 사전 심사를 받을 수 있게 하는 EU 디지털 여행 시스템 규정에 정치적으로 합의했다고 유럽연합 집행위원회가 12월 3일 발표했습니다. 증명에는 여권 데이터와 얼굴 사진이 담기며(지문 제외), EU 시민과 비EU 여행자 모두 무료·자율로 이용할 수 있고 최소 연령은 16세입니다.",
+    "여행자는 이 증명을 휴대폰이나 EU 디지털 신원 지갑에 보관하고, 하나의 앱에서 출입국시스템(EES) 사전 등록, 잔여 체류 기간 확인, 디지털 비자·ETIAS 신청까지 할 수 있게 됩니다. 시스템은 eu-LISA가 구축하며 규정 발효 4년 뒤 가동되고, 회원국은 이후 2년 안에 요청 시 증명을 발급해야 합니다. 실물 여권은 계속 지참해야 합니다. 여행자의 신원 확인이 출발 전 모바일 단계로 옮겨 오면서, 여행 준비 앱과 지갑 안에서 신원·결제·통신을 묶는 서비스 영역이 제도적으로 열리는 셈입니다."
+   ],
+   "implications": [
+    "여권 수준의 신원이 모바일 지갑에 들어가면, 출국 전 사전 심사 시점이 여행 데이터·보험·결제 상품을 함께 제안하는 새 접점이 되고 지갑·여행 앱 사업자의 영향력이 커집니다.",
+    "국내에서도 통신3사가 모바일 신분증을 탑승 수속과 결합한 전례가 있어, 통신사의 본인확인 역량이 여행 신원 서비스와 연결될 여지가 있습니다.",
+    "SK텔링크는 장기적으로 여행 앱·지갑 사업자와 제휴해 출국 전 신원·여정 확인 단계에서 여행 eSIM·로밍을 함께 개통하는 결합 흐름을 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "EU",
+     "what": "12월 3일 디지털 여행 증명 규정에 정치적 합의를 이뤘으며, 규정 발효 4년 뒤 eu-LISA가 구축한 시스템을 가동해 모바일·EU 디지털 신원 지갑 보관과 36시간 전 사전 심사를 지원합니다.",
+     "name": "European Commission",
+     "url": "https://home-affairs.ec.europa.eu/news/commission-welcomes-agreement-eu-digital-travel-system-easier-and-safer-travel-2026-12-03_en"
+    },
+    {
+     "who": "Apple",
+     "what": "2025년 11월 미국 여권 정보를 Apple 지갑에 담는 Digital ID를 베타로 내놓고 미국 내 250여 개 공항 TSA 보안검색에서 쓸 수 있게 했습니다(국제선 사용 불가).",
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/11/12/apple-launches-digital-id-a-way-to-carry-your-passport-on-your-phone-for-use-at-tsa-checkpoints"
+    },
+    {
+     "who": "SK텔레콤·KT·LG유플러스",
+     "what": "2023년 8월 한국공항공사와 PASS 모바일 신분증에 국내선 탑승권을 결합한 'PASS 스마트 항공권'을 14개 국내 공항에서 선보였습니다.",
+     "name": "SK텔레콤 뉴스룸",
+     "url": "https://news.sktelecom.com/197240"
+    }
+   ],
+   "opportunity": "여행 신원확인 연계 eSIM 개통 제휴",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "여행 앱·모바일 지갑 사업자, 항공사·여행사, 본인확인 서비스 사업자",
+    "model": "여행자가 출국 전 신원·여정 확인을 마치는 단계에서 여행 eSIM·로밍 상품을 함께 제안·개통하고, 제휴사와 판매 수수료를 나누는 B2B2C 구조입니다.",
+    "next": "EU 디지털 여행 시스템과 국내 모바일 신분증의 여행 활용 현황을 정리하고, 여행 앱 내 eSIM 개통 연동 사례를 조사합니다."
+   },
+   "players": [
+    {
+     "name": "EU",
+     "role": "주체",
+     "country": "유럽"
+    },
+    {
+     "name": "Apple",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "SK텔레콤",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "KT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "European Commission",
+     "url": "https://home-affairs.ec.europa.eu/news/commission-welcomes-agreement-eu-digital-travel-system-easier-and-safer-travel-2026-12-03_en"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Jio Platforms·Accenture, 4억 8천만 달러 기업 AI 운영 합작사 설립",
+     "name": "VARINDIA",
+     "url": "https://www.varindia.com/news/accenture-and-jio-to-invest-480-million-in-joint-venture-for-autonomous-enterprise-operations",
+     "note": "통신사가 자체 운영 노하우를 성과 기반 요금의 기업용 AI 운영 서비스로 상품화해 미국·유럽에 판매합니다."
+    }
+   ],
+   "follows": []
+  }
+ ]
+}
