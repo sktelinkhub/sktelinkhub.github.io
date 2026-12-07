@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-08",
+ "issue": 7,
+ "range": "2026.12.07 ~ 12.08",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "Holafly, 2031년 eSIM 17억 회선 전망…'출국 전 구매' 습관 확산",
+   "score": 3,
+   "market": [
+    "여행 eSIM 사업자 Holafly가 12월 7일 171개 통신사 데이터를 바탕으로 한 'Global eSIM Index 2026' 통신사편 전망을 내고, 50개국 스마트폰 eSIM 회선이 2025년 약 3억 2천만 개에서 2031년 약 17억 개로 늘어날 것으로 내다봤습니다.",
+    "전망은 스페인 통신 전문매체 TeleSemana가 Holafly 의뢰로 작성했으며, 스마트폰 회선 중 eSIM 비중이 7%에서 29%로 높아지고 2025~2028년에 성장이 가장 가파를 것으로 봤습니다. 지역별로는 중국·인도를 앞세운 아시아태평양이 2031년 전체의 40%(약 7억 회선)로 커지고, 중동·아프리카가 연평균 54%로 가장 빠르게 성장할 것으로 예상했습니다. 특히 도착 전에 eSIM을 설치해야 하는 구조 때문에 여행자들이 데이터를 미리 사 두는 습관이 생기고 있으며, 이것이 여행 eSIM 사업자에 유리하게 작용한다고 분석했습니다. 2,500만 개 이상 eSIM을 판매한 사업자가 시장 전망을 직접 내놓은 것은 통신사 대상 영업(도매·제휴)을 겨냥한 행보로도 볼 수 있습니다."
+   ],
+   "implications": [
+    "eSIM 보급이 아시아태평양에서 가장 크게 늘어날 것으로 전망되는 만큼, 국내 출국자뿐 아니라 아시아 방한객 대상 여행 eSIM 수요도 함께 커질 가능성이 큽니다.",
+    "여행 데이터 구매 시점이 '현지 도착 후'에서 '출국 전'으로 옮겨 가면서 항공·여행 예약·메신저·금융 앱 등 출국 전 접점을 가진 채널의 가치가 높아지고 있습니다. 로밍·eSIM 판매도 이런 접점과의 제휴가 핵심 경쟁 요소가 됩니다.",
+    "SK텔링크는 여행 eSIM 상품을 예약 단계 채널에 묶어 파는 제휴와, 다인원·다국가 상품처럼 출국 전 구매에 맞는 상품 구성을 검토해 볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Beyond ONE",
+     "what": "중동·중남미 통신 그룹 Beyond ONE은 2026년 12월 2일 여행 eSIM 브랜드 'Virgin Connect Roam'을 'Beyond Travel'로 바꾸고, 190여 개국 데이터와 2~5인이 데이터를 나눠 쓰는 'Roam Together' 상품을 앞세워 더 많은 시장·제휴처로 넓히겠다고 밝혔습니다.",
+     "name": "MENAFN",
+     "url": "https://menafn.com/1112055501/Virgin-Connect-Roam-Becomes-Beyond-Travel"
+    },
+    {
+     "who": "Smart Communications·WhatsApp",
+     "what": "필리핀 Smart는 2026년 12월 1일 Meta와 손잡고 필리핀 방문 관광객이 WhatsApp 안에서 바로 데이터 eSIM을 사서 설치할 수 있는 서비스에 참여한다고 밝혔습니다. Reliance Jio·Smart Axiata·Verizon도 초기 파트너입니다.",
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-business/operator-news/21213-smart-partners-with-meta-for-whatsapp-esim-initiative.html"
+    }
+   ],
+   "opportunity": "출국 전 예약 채널 결합 eSIM",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "항공사·여행 예약 플랫폼·메신저·금융 앱 등 출국 전 고객 접점을 가진 사업자",
+    "model": "예약·결제 단계에 여행 eSIM을 끼워 파는 제휴 판매 또는 API 공급으로, 판매 수수료나 도매 데이터 요금을 받는 구조입니다.",
+    "next": "현재 여행 eSIM 판매 중 출국 전 구매 비중과 채널별 구매 시점을 점검합니다."
+   },
+   "players": [
+    {
+     "name": "Holafly",
+     "role": "주체",
+     "country": "스페인"
+    },
+    {
+     "name": "Beyond ONE",
+     "role": "사례",
+     "country": "아랍에미리트"
+    },
+    {
+     "name": "Smart Communications",
+     "role": "사례",
+     "country": "필리핀"
+    },
+    {
+     "name": "WhatsApp",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Newsfile(FinancialContent)",
+     "url": "https://www.financialcontent.com/article/newsfile-2026-12-7-esim-connections-to-reach-17-billion-by-2031-according-to-the-holafly-global-esim-index-2026"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "UAE Space42, Amazon Leo 자체 브랜드 판매…GEO+LEO 멀티오빗 구성",
+   "score": 4,
+   "market": [
+    "UAE 위성 사업자 Space42가 12월 7일 Amazon Leo와 계약을 맺고 2027년 4분기부터 'Space42 Connect, powered by Amazon Leo'라는 자체 브랜드로 UAE에서 저궤도(LEO) 위성 광대역 서비스를 판매하기로 했습니다.",
+    "Space42는 자체 면허로 고객 관계·서비스 제공·네트워크 운영을 맡고, 공공·기업·가정 고객과 함께 산업 파트너에게 안테나와 요금제를 공급하는 방식으로 유통합니다. 광케이블이 닿지 않는 에너지·산업 현장과 통신 취약 주거 지역이 주요 대상이며, 기존 정지궤도(GEO) 위성(Al Yah·Thuraya)은 광역 커버리지를, LEO는 상업용 광대역을 맡는 멀티오빗 구성입니다. 출시 전 UAE 규제기관(TDRA)과 인허가 요건을 협의할 예정입니다. Amazon Leo가 각국 통신·위성 사업자를 현지 판매 창구로 삼는 흐름이 이어지는 가운데, GEO 사업자가 경쟁 LEO를 자사 포트폴리오에 넣어 고객을 지키는 사례라는 점이 눈에 띕니다."
+   ],
+   "implications": [
+    "Amazon Leo는 직접 판매보다 각국 통신사·위성 사업자를 통한 B2B 유통을 넓히고 있어, 현지 면허·고객 기반을 가진 사업자가 판매 파트너로 들어갈 여지가 큽니다.",
+    "GEO 사업자가 LEO를 함께 파는 멀티오빗 구성은 해상·에너지·재난망처럼 끊김 없는 연결이 필요한 고객에게 이중화 상품으로 제시하기 좋습니다.",
+    "Starlink 위주의 국내 위성 유통 구도에서 SK텔링크는 Amazon Leo 등 다른 LEO 사업자의 한국 진출 일정과 유통 파트너 선정 방식을 미리 파악해 둘 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Telkom",
+     "what": "남아공 Telkom은 2026년 11월 Openserve를 통해 Amazon Leo 공인 유통사가 되었고, 원격지 회선·백업망·기지국 백홀에 쓰고 BCX의 관리형 네트워크·클라우드 서비스와 묶어 2027년부터 판매할 계획입니다.",
+     "name": "ITWeb",
+     "url": "https://www.itweb.co.za/article/telkom-signs-amazon-leo-satellite-distribution-deal/JBwErvn3jbl76Db2"
+    },
+    {
+     "who": "AT&T",
+     "what": "AT&T Business는 2026년 9월 Amazon Leo 위성 광대역을 자사 광케이블·5G와 묶어 장비·단일 청구·통합 설치·24시간 지원까지 직접 관리하는 기업·공공 상품으로 내놓겠다고 밝혔습니다.",
+     "name": "AT&T",
+     "url": "https://about.att.com/story/2026/amazon-leo-satellite.html"
+    },
+    {
+     "who": "Allegiant Air",
+     "what": "미국 저비용 항공사 Allegiant는 2026년 12월 2일 Sun Country를 포함한 약 200대 항공기에 Amazon Leo 기내 인터넷을 2028년 초부터 도입하고 회원에게 무료로 제공한다고 밝혔습니다. JetBlue·Delta에 이은 세 번째 미국 항공사입니다.",
+     "name": "Yahoo Travel(TravelHost)",
+     "url": "https://travel.yahoo.com/flights/articles/allegiant-air-bets-unproven-amazon-040300572.html"
+    }
+   ],
+   "opportunity": "멀티 LEO 유통·이중화 상품",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "Amazon Leo 등 Starlink 외 LEO 사업자, 해운·에너지·공공 기관 고객",
+    "model": "복수 LEO(또는 LEO+GEO)를 묶은 이중화 회선을 관리형 서비스로 재판매하고 단말·설치·운영 수수료를 받는 구조입니다.",
+    "next": "Amazon Leo의 한국 서비스 일정과 아시아 지역 유통 파트너 선정 방식을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Space42",
+     "role": "주체",
+     "country": "아랍에미리트"
+    },
+    {
+     "name": "Amazon Leo",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Telkom",
+     "role": "사례",
+     "country": "남아공"
+    },
+    {
+     "name": "AT&T",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Allegiant Air",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "GlobeNewswire",
+     "url": "https://globenewswire.com/news-release/2026/12/07/3416031/0/en/space42-and-amazon-leo-establish-low-earth-orbit-broadband-services-in-the-uae.html"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Eutelsat, OneWeb 위성 32기 발사…669기 교체 프로그램 첫 발사",
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/news/telecom-news-ntt-1finity-nec-nokia-ericsson-orange-spain-eutelsat-129009",
+     "note": "Eutelsat이 2034년까지 이어지는 OneWeb 위성 교체 프로그램의 첫 발사를 12월 7일로 잡았습니다."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "headline": "다날, 스테이지파이브 플랫폼으로 '다날모바일' 알뜰폰 진입",
+   "score": 3,
+   "market": [
+    "결제 기업 다날이 스테이지파이브와 손잡고 '다날모바일' 브랜드로 알뜰폰 판매를 시작했다고 디지털데일리가 12월 7일 보도했습니다.",
+    "다날은 자사 앱·웹으로 가입자를 모으는 판매 창구 역할을 하고, 계약·개통·청구·수납·고객지원은 스테이지파이브가 자체 통신 플랫폼 'StageOn'으로 맡아 다날은 별도 전산을 갖출 필요가 없습니다. 다날은 기존 알뜰폰 사업자 인수를 여러 차례 시도했다가 무산된 뒤 이 방식을 택한 것으로 전해졌습니다. 현재 상품에는 결제·가맹점 연계 혜택이 들어가 있지 않으며, 스테이지파이브는 팬덤·음악 플랫폼 상품, 선불 결제 연계 서비스, 금융사 전용 혜택, 해외여행 eSIM·USIM 판매 제휴 확대를 계획하고 있다고 밝혔습니다. 망 도매 위에 플랫폼(MVNE)을 얹어 비통신 기업에 브랜드형 알뜰폰을 공급하는 모델이 국내에서도 넓어지고 있습니다."
+   ],
+   "implications": [
+    "비통신 기업이 직접 사업자 등록·전산 구축 없이 MVNE 플랫폼을 빌려 브랜드 알뜰폰을 여는 방식이 국내에서도 자리 잡고 있어, 알뜰폰 경쟁이 요금보다 '누가 어떤 고객 기반을 갖고 들어오느냐'로 옮겨 가고 있습니다.",
+    "해외에서는 Revolut·Klarna처럼 핀테크가 앱 안에서 통신을 팔고 포인트·멤버십과 묶는 사례가 늘고 있어, 국내 결제·금융 기업의 진입도 이어질 가능성이 큽니다.",
+    "SK텔링크는 자사 망 도매·운영 역량을 바탕으로 결제·플랫폼 기업에 브랜드형 알뜰폰과 여행 eSIM을 함께 공급하는 MVNE형 제휴를 검토할 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Revolut·1GLOBAL",
+     "what": "Revolut은 2026년 10월 독일에서 Telefónica 망을 쓰는 eSIM 전용 요금제(월 14.99유로, 120GB)를 앱 안에서 출시했습니다. 운영은 1GLOBAL이 맡고, 리워드 포인트로 요금을 낼 수 있게 했습니다.",
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/revolut-launches-its-mobile-plan-in-germany-for-e14-99-a-month"
+    },
+    {
+     "who": "Klarna",
+     "what": "Klarna는 2025년 6월 AT&T 망을 쓰는 월 40달러 무제한 5G 요금제를 발표하고, 앱 안에서 매장 방문 없이 번호 이동까지 끝내는 방식으로 미국부터 출시했습니다.",
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Klarna-launches-its-own-MVNO-in-the-US-Germany-and-UK-to-come-later.1040191.0.html"
+    }
+   ],
+   "opportunity": "결제·플랫폼사 대상 MVNE 공급",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "결제·핀테크·멤버십 플랫폼 등 대규모 앱 고객 기반을 가진 비통신 기업",
+    "model": "개통·청구·고객지원을 포함한 MVNE 플랫폼과 망 도매를 묶어 공급하고, 회선당 플랫폼 이용료와 도매 마진을 받는 구조입니다.",
+    "next": "브랜드 알뜰폰 수요가 있는 결제·플랫폼 기업 후보와 당사 운영 시스템의 외부 공급 가능 범위를 점검합니다."
+   },
+   "players": [
+    {
+     "name": "다날",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "스테이지파이브",
+     "role": "제휴",
+     "country": "한국"
+    },
+    {
+     "name": "Revolut",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "1GLOBAL",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Klarna",
+     "role": "사례",
+     "country": "스웨덴"
+    }
+   ],
+   "sources": [
+    {
+     "name": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026120716250862998"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
