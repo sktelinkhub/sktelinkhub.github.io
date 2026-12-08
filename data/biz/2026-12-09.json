@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-09",
+ "issue": 8,
+ "range": "2026.12.08 ~ 12.09",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "headline": "Maya Mobile, 한 나라만 골라 사는 여행 eSIM 'Country Plans' 출시",
+   "score": 3,
+   "market": [
+    "미국 여행 eSIM 사업자 Maya Mobile이 12월 8일 여행자가 국가(또는 지역)·여행 기간·데이터 용량을 직접 골라 요금제를 짜는 'Country Plans'를 출시했습니다.",
+    "여행 기간은 1~90일, 데이터는 1GB~50GB 여섯 단계 중에서 고르며, 지정한 날짜의 현지 시각 자정에 개통되고 이미 설치한 Maya eSIM에 얹혀 별도 설치가 필요 없습니다. 기존 165개국 이상 무제한 'Global' 상품(3·7·14·30일)은 그대로 두고, 한 나라만 가는 여행자를 위한 맞춤형 상품을 더한 구조입니다. 회사는 누적 이용 여행자가 350만 명을 넘었다고 밝혔으며, 가격과 대상 국가 목록은 공개하지 않았습니다. 여행 eSIM 시장이 '전 세계 무제한' 한 가지 상품 경쟁에서 목적지·기간·용량을 쪼갠 맞춤형 상품 경쟁으로 옮겨 가고 있음을 보여 줍니다."
+   ],
+   "implications": [
+    "여행 eSIM 상품이 국가·기간·용량을 고객이 조합하는 방식으로 세분화되면서, 정해진 상품 몇 가지를 파는 방식보다 원하는 만큼만 사는 구성이 가격 비교에서 유리해지고 있습니다.",
+    "한 번 설치한 eSIM에 다음 여행 상품을 얹어 파는 구조는 재구매를 쉽게 만들어 고객을 묶어 두는 장치가 됩니다. 통신사(Deutsche Telekom)와 은행(BBVA)까지 여행 eSIM을 직접 팔기 시작해, 판매 채널 경쟁도 넓어지고 있습니다.",
+    "SK텔링크는 여행 eSIM에서 목적지·기간·용량을 고르는 맞춤형 상품과, 한 번 설치한 eSIM에 다음 여행 데이터를 다시 충전하는 재구매 구조를 검토해 볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Deutsche Telekom",
+     "what": "독일 Deutsche Telekom은 9월 21일 어느 통신사 가입자든 eSIM 단말로 쓸 수 있는 여행 데이터 상품 'T-Travel'을 내놓았습니다. 200개 이상 목적지에서 1~30일, Lite·Standard·Max·Unlimited 네 단계로 판매합니다.",
+     "name": "Telecompaper",
+     "url": "https://www.telecompaper.com/news/deutsche-telekom-launches-t-travel-mobile-data-subscriptions-for-esim-roaming--1583320"
+    },
+    {
+     "who": "ING·Gigs",
+     "what": "네덜란드 은행 ING는 2026년 11월 2일 Gigs와 손잡고 은행 앱 안에서 여행 eSIM을 파는 서비스를 네덜란드에서 시작했고, 폴란드·독일·스페인·호주 등 8개 시장으로 넓힐 계획입니다. 새 구독형 은행 상품의 혜택 중 하나로 묶었습니다.",
+     "name": "EZ Newswire",
+     "url": "https://www.eznewswire.com/newsroom/ing-gigs-travel-esim-global-connectivity"
+    },
+    {
+     "who": "BBVA·Gigs",
+     "what": "스페인 은행 BBVA는 11월 4일 Gigs와 함께 이탈리아에서 은행 앱으로 여행 eSIM 데이터 상품을 사고 개통하는 서비스를 시작했습니다.",
+     "name": "Telecompaper",
+     "url": "https://www.telecompaper.com/news/bbva-launches-travel-esim-in-italy--1587837"
+    }
+   ],
+   "opportunity": "목적지·기간 맞춤형 여행 eSIM",
+   "opp_detail": {
+    "target": "로밍·eSIM",
+    "partner": "여행 예약 플랫폼·항공사·카드사 등 목적지와 일정 정보를 가진 채널",
+    "model": "고객이 국가·기간·용량을 골라 사는 맞춤형 상품을 자체 판매하거나 제휴 채널에 API로 공급하고, 설치된 eSIM에 재충전 판매로 반복 매출을 얻는 구조입니다.",
+    "next": "현재 여행 eSIM 판매 데이터에서 단일 국가 여행 비중과 평균 이용 기간·용량 분포를 점검합니다."
+   },
+   "players": [
+    {
+     "name": "Maya Mobile",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Deutsche Telekom",
+     "role": "사례",
+     "country": "독일"
+    },
+    {
+     "name": "ING",
+     "role": "사례",
+     "country": "네덜란드"
+    },
+    {
+     "name": "Gigs",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "BBVA",
+     "role": "사례",
+     "country": "스페인"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "url": "https://prnewswire.com/news-releases/maya-mobile-launches-country-plans-letting-travelers-build-an-esim-plan-around-a-single-destination-302960912.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "headline": "Elveo Mobile·SES, 저궤도 D2D와 중궤도·정지궤도 잇는 중계 시연",
+   "score": 3,
+   "market": [
+    "Lynk Global과 Omnispace가 합쳐 출범한 위성-휴대폰 직접통신(D2D) 사업자 Elveo Mobile이 12월 8일 주요 주주인 SES와 저궤도(LEO) D2D 위성을 SES의 중궤도(MEO)·정지궤도(GEO) 망에 잇는 다중궤도 중계 시연에 성공했다고 밝혔습니다.",
+    "이번 시연으로 Elveo의 정부·기업 D2D 고객은 원하면 트래픽을 SES의 보안 Ka 대역 MEO 망으로 보낼 수 있고, Elveo는 SES의 C 대역 GEO 용량을 저궤도 위성 관제(TT&C)의 상시 백업으로 쓸 수 있게 됩니다. 두 회사는 이 계층형 구조가 정부용 망 구축의 초기 투자비를 낮추고, 유럽 2GHz 위성이동통신(MSS) 대역 확보 경쟁에서 Elveo의 입지를 강화한다고 설명했습니다. 다만 아직 시연 단계로, 상용 출시 시점·가격·계약 규모는 공개되지 않았습니다. Starlink·AST SpaceMobile에 맞서 D2D 후발 사업자가 기존 위성사업자의 다른 궤도 자산과 결합해 차별화를 꾀하는 흐름입니다."
+   ],
+   "implications": [
+    "D2D 경쟁이 위성 수만으로 겨루기보다 LEO·MEO·GEO를 묶은 다중궤도 결합으로 옮겨 가고 있으며, 기존 GEO·MEO 사업자는 D2D 사업자의 지분 투자자이자 망 공급자로 자리를 잡고 있습니다.",
+    "보안 경로 선택·관제 백업 같은 기능은 정부·공공·기업 고객을 겨냥한 것이어서, 일반 소비자보다 B2G·B2B 시장에서 다중궤도 상품의 수익화가 먼저 나타날 가능성이 큽니다.",
+    "SK텔링크는 해상·재난·공공 고객을 대상으로 여러 궤도를 묶은 위성 상품과, D2D 사업자와의 국내 유통·도매 제휴 가능성을 함께 살펴볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Elveo Mobile·SES",
+     "what": "Lynk Global과 Omnispace는 2026년 8월 14일 합병을 마치고 Elveo Mobile로 출범했으며, 60개국 이상 50여 개 통신사·유통사와 상용 계약을 맺고 있습니다. SES는 투자를 늘리고 위성·지상 인프라와 영업·운영을 지원하기로 했습니다.",
+     "name": "TelecomTV",
+     "url": "https://www.telecomtv.com/content/access-evolution/lynk-and-omnispace-complete-merger-to-launch-d2d-satellite-challenger-56092/"
+    },
+    {
+     "who": "Viasat",
+     "what": "Viasat 산하 Inmarsat Maritime은 2025년 12월 GEO Ka 대역·LEO·LTE·L 대역을 하나로 묶은 해상 관리형 서비스 NexusWave를 확대하고, 2026년 가동되는 ViaSat-3 위성 용량을 더한다고 밝혔습니다.",
+     "name": "Ship Technology",
+     "url": "https://www.ship-technology.com/news/inmarsat-maritime-expands-nexuswave/"
+    },
+    {
+     "who": "Intelsat",
+     "what": "Intelsat은 2024년 3월 Eutelsat OneWeb 저궤도 용량을 7년간 최대 5억 달러어치 사들이는 계약을 맺어, 자사 GEO 서비스에 LEO를 결합한 다중궤도 상품을 강화했습니다.",
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/16450-intelsat-expands-oneweb-partnership-in-deal-worth-us-500m.html"
+    }
+   ],
+   "opportunity": "다중궤도 결합 B2G 위성 상품",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "D2D 사업자(Elveo Mobile 등)와 GEO·MEO 위성사업자, 해양·재난·공공기관 고객",
+    "model": "여러 궤도 위성망을 묶은 이중화·보안 연결 상품을 공공·기업 고객에 재판매하거나 관리형 서비스로 제공해 월정액·관리 수수료를 받는 구조입니다.",
+    "next": "해상·재난망 고객의 이중화 요구 사항과 D2D 사업자의 국내 유통 파트너 정책을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Elveo Mobile",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "SES",
+     "role": "제휴",
+     "country": "룩셈부르크"
+    },
+    {
+     "name": "Viasat",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Intelsat",
+     "role": "사례",
+     "country": "룩셈부르크"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/elveo-mobile-and-ses-demonstrate-multi-orbit-relay-services-302959675.html"
+    },
+    {
+     "name": "Telecompaper",
+     "url": "https://www.telecompaper.com/news/ses-elveo-mobile-wrap-up-early-pilot-of-leomeo-multi-orbit-relay--1591251"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Kymeta Terminal Approved for SES' Flex GEO Network",
+     "name": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/08/3417249/0/en/kymeta-terminal-approved-for-ses-flex-geo-network-expanding-connectivity-options-for-mission-critical-applications.html",
+     "note": "Kymeta 평판 단말이 SES GEO 망 승인을 받아 한 단말로 GEO·LEO를 오가는 다중궤도 이용이 가능해졌습니다(12월 8일)."
+    },
+    {
+     "title": "SpaceX Is Buying Its Way Into Wireless. Carriers Say Few Will Pay for Satellite Service.",
+     "name": "Independent Space News",
+     "url": "https://independentspacenews.com/article/spacex-is-buying-its-way-into-wireless-carriers-say-few-will-pay-for-satellite-service-2026-12-08-igbjbi",
+     "note": "위성-휴대폰 서비스만으로는 돈을 낼 고객이 적어, 전체 이동통신 요금제가 진짜 목표라는 분석입니다(12월 8일)."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "headline": "美 이통 만족도, Consumer Cellular 3회 연속 1위…대형 3사 하위권",
+   "score": 2,
+   "market": [
+    "미국 조사기관 Market Force가 12월 8일 공개한 '2026 무선통신 벤치마크' 조사에서 시니어 특화 사업자 Consumer Cellular가 세 번 연속 종합 1위와 고객 충성도 지수 1위를 차지했고, Cricket도 상위권에 오른 반면 Verizon(3.96)·AT&T(3.90)는 기준치(4.08)를 밑돌았습니다.",
+    "1,600명 이상을 조사한 결과 응답자의 19%가 통신사 변경을 적극 검토하고 있으며, 변경 이유는 요금(12.0%)·프로모션(10.3%)·데이터 속도(8.5%) 순으로 요금이 3년 연속 1위였습니다. 조사기관은 저가·알뜰형(MVNO) 사업자가 고객을 늘리고 있고, Verizon은 2023년 이후 점유율이 약 4%p 줄었다고 설명했습니다. 특정 고객층에 맞춘 단순한 상품과 응대로 충성도를 쌓은 작은 사업자가 대형 통신사보다 높은 평가를 받는 흐름이 이어지고 있다는 점이 핵심입니다."
+   ],
+   "implications": [
+    "요금이 변경 이유 1위인 가운데서도 충성도는 특정 고객층(시니어 등)에 맞춘 사업자가 가장 높아, MVNO의 경쟁력이 단순 최저가보다 니치 고객 맞춤 경험에서 나온다는 점을 보여 줍니다.",
+    "해외 MVNO는 스트리밍(MyBundle)·전기·가스(Stern Mobile) 같은 생활 서비스 결합으로 보조금 없이 고객을 묶어 두려는 시도를 늘리고 있습니다.",
+    "SK텔링크 알뜰폰은 시니어·외국인 등 특정 고객층의 만족도를 핵심 지표로 관리하고, 생활 서비스 결합 상품으로 이탈을 줄이는 방안을 검토해 볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "MyBundle·Gigs",
+     "what": "미국 스트리밍 묶음 서비스 MyBundle은 2026년 10월 Gigs 플랫폼으로 이동통신을 출시해 2GB 20달러·5GB 30달러·무제한 50달러 요금제에 12개월 무료 광고형 스트리밍을 묶었고, 인터넷 사업자를 통해 판매합니다.",
+     "name": "Light Reading",
+     "url": "https://www.lightreading.com/5g/mybundle-reveals-mobile-pricing-and-packaging-streaming-perks-for-new-subs"
+    },
+    {
+     "who": "Stern Mobile",
+     "what": "네덜란드 MVNO Stern Mobile은 2026년 12월 2일 새 요금제로 서비스를 다시 시작했고, 2027년 2월부터 가스·전기 판매를 더해 차별화하겠다고 밝혔습니다.",
+     "name": "Telecompaper",
+     "url": "https://www.telecompaper.com/news/stern-mobile-relaunches-mvno-on-dutch-market--1590695"
+    }
+   ],
+   "opportunity": "니치 고객 맞춤 알뜰폰 충성도 관리",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "시니어·외국인 대상 생활 서비스 사업자(스트리밍·에너지·금융 등)",
+    "model": "특정 고객층 전용 요금제와 상담 체계에 생활 서비스 혜택을 묶어 해지율을 낮추고, 결합 서비스 판매 수수료로 가입자당 매출을 높이는 구조입니다.",
+    "next": "고객층별 해지율과 만족도 조사 결과를 비교해 우선 집중할 고객층을 정합니다."
+   },
+   "players": [
+    {
+     "name": "Consumer Cellular",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Cricket",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "AT&T",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "MyBundle",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Gigs",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Stern Mobile",
+     "role": "사례",
+     "country": "네덜란드"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MacTech",
+     "url": "https://www.mactech.com/2026/12/08/study-reveals-widening-cx-gap-between-legacy-wireless-carriers-and-challenger-brands/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "우리은행 우리WON모바일 연말 프로모션",
+     "name": "더빅데이터",
+     "url": "https://www.thebigdata.co.kr/view.php?ud=202612080753384914d0a8833aad_23",
+     "note": "은행 알뜰폰이 12월 한 달간 그룹 통합 포인트·네이버페이 포인트 혜택으로 신규 가입을 유도합니다(12월 8일)."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "headline": "Apple Pay 파키스탄 상륙…통신사 계열 지갑 JazzCash도 참여",
+   "score": 3,
+   "market": [
+    "Apple Pay가 12월 8일 파키스탄에서 서비스를 시작했으며, Faysal Bank·Meezan Bank·UBL 등 은행과 함께 통신사 계열 모바일 지갑 JazzCash가 첫 단계 참여사로 이름을 올렸습니다.",
+    "파키스탄 IT·통신부 장관이 출시를 알렸고, 첫 단계에 최소 6개 은행이 지원하는 것으로 알려졌습니다. UBL은 Visa·Mastercard 직불카드, Faysal Bank는 직불·이슬람 금융(Noor)·선불카드를 Apple Wallet에 등록할 수 있게 했으며, JazzCash 직불카드도 Apple 기기에서 쓸 수 있습니다. Dawn 등은 Telenor 계열 easypaisa도 도입을 확정했다고 전했습니다. 2025년 3월 Google Wallet에 이어 Apple Pay까지 들어오면서, 통신사 계열 모바일 지갑이 자체 앱을 넘어 글로벌 NFC 지갑에 카드를 실어 오프라인 비접촉 결제로 넓히는 흐름이 뚜렷해졌습니다."
+   ],
+   "implications": [
+    "통신사 계열 모바일 지갑이 글로벌 NFC 지갑에 실물·가상 카드를 올려 비접촉 결제로 쓰임새를 넓히는 방식은, 지갑 사업을 폐쇄형 앱에서 개방형 결제망 연결로 바꾸고 있습니다.",
+    "Apple Pay·Google Wallet이 신흥 시장까지 확대되면서 해외 여행객이 자국 카드를 휴대폰에 담아 현지 교통·결제에 바로 쓰는 환경이 넓어지고 있습니다.",
+    "SK텔링크는 교통카드·선불카드를 Apple·Google·Samsung 지갑에 올려 쓰는 결합 상품과, 방한객이 휴대폰 지갑으로 바로 쓰는 교통·관광 결제 상품을 검토해 볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Google",
+     "what": "Google Wallet은 2025년 3월 12일 파키스탄에서 출시하며 Bank AlFalah·HBL·Meezan Bank·JazzCash 등 카드를 지원했고, 항공 탑승권과 예매 티켓까지 담았습니다.",
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/1897434/google-wallet-launches-in-pakistan"
+    },
+    {
+     "who": "Apple",
+     "what": "Apple Pay는 2026년 8월 필리핀에서 Chinabank·Metrobank·UnionBank 등 은행 카드로 출시했으며, 현지에서 자리 잡은 모바일 지갑 GCash·Maya와 경쟁하게 됐습니다.",
+     "name": "Payment Expert",
+     "url": "https://paymentexpert.com/2026/08/04/apple-pay-vs-gcash-philippines-launch/"
+    }
+   ],
+   "opportunity": "휴대폰 지갑 탑재 교통·선불카드",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "Apple·Google·Samsung 등 모바일 지갑 사업자와 카드사·교통카드 사업자",
+    "model": "교통·선불카드를 모바일 지갑에 등록해 쓰게 하고, 방한객 대상 관광 혜택을 결합해 카드 발급·충전 수수료와 제휴 수수료를 받는 구조입니다.",
+    "next": "현재 카드 상품의 모바일 지갑 등록 가능 여부와 지갑 사업자별 제휴 요건을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Apple",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "JazzCash",
+     "role": "제휴",
+     "country": "파키스탄"
+    },
+    {
+     "name": "Faysal Bank",
+     "role": "제휴",
+     "country": "파키스탄"
+    },
+    {
+     "name": "Meezan Bank",
+     "role": "제휴",
+     "country": "파키스탄"
+    },
+    {
+     "name": "UBL",
+     "role": "제휴",
+     "country": "파키스탄"
+    },
+    {
+     "name": "Google",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Taoyuan Airport MRT expands contactless and QR payments",
+     "name": "Deep Arrival",
+     "url": "https://deeparrival.com/news/taoyuan-airport-mrt-contactless-credit-cards-december-8-2026",
+     "note": "대만 타오위안 공항철도가 12월 8일부터 신용카드 브랜드 6종과 QR 결제 17종으로 개찰구 결제를 넓혔습니다."
+    },
+    {
+     "title": "삼성월렛 올해 결제액 100조 돌파",
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261208000144",
+     "note": "교통카드·모바일 신분증 등을 담은 삼성월렛의 2026년 결제액이 12월 7일 기준 100조 원을 넘었습니다."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "headline": "WhatsApp, 기기 안 AI로 사기 대화 잡는 'Scam Alert' 시범 도입",
+   "score": 3,
+   "market": [
+    "Meta가 12월 8일 WhatsApp에 기기 안에서 작동하는 머신러닝 사기 탐지 기능 'Scam Alert'를 선택형 제한 베타로 내놓았습니다.",
+    "사용자가 설정에서 켜면 흔한 사기 패턴이 보이는 대화를 멈추고 경고를 띄우며, 발신자의 출신 국가·공통 그룹 등 정보와 위험하다고 판단한 이유를 보여 준 뒤 차단·신고할지 대화를 이어 갈지 묻습니다. Meta는 대화 내용이 기기 밖으로 나가지 않는다고 강조했으며, 영어를 널리 쓰는 국가부터 시작해 다른 시장으로 넓힐 계획입니다. 통신사가 망 단계에서 막는 문자·전화 사기와 달리, 메신저 안에서 벌어지는 사기를 앱 사업자가 직접 막기 시작했다는 점에서 사기 방지 시장의 역할 분담이 바뀌고 있습니다."
+   ],
+   "implications": [
+    "사기 방지가 통신망(음성·문자) 단계와 앱(메신저) 단계로 나뉘어 각자 AI를 도입하고 있어, 통신사는 망에서만 볼 수 있는 발신 번호·경로 정보로 차별화해야 합니다.",
+    "통신사들은 공동 출자 회사(Syntelligence AI)나 사기 탐지 플랫폼(365callguard)으로 망 단계 사기 방지를 상품화하고 있어, 도매 음성·문자 사업자에게도 사기 차단이 판매 가능한 서비스가 되고 있습니다.",
+    "SK텔링크는 국제전화·국제 문자 착신 경로에서 사기 탐지·경고 기능을 기업 고객용 부가 서비스로 묶는 방안을 검토해 볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Deutsche Telekom·SK텔레콤·Singtel",
+     "what": "Deutsche Telekom·e&·Singtel·SK텔레콤·SoftBank는 2026년 2월 동일 지분으로 런던에 Syntelligence AI를 세우고, 망 단계에서 스팸·사기 전화를 막는 AI 상품을 첫 사업으로 개발하고 있습니다.",
+     "name": "TelcoNews",
+     "url": "https://telconews.com.au/story/global-telcos-form-london-ai-venture-to-fight-spam-calls"
+    },
+    {
+     "who": "365squared",
+     "what": "Proximus Global 계열 365squared는 2026년 11월 4일 통신사·음성 사업자용 AI 음성 사기 차단 플랫폼 365callguard를 출시해 보이스피싱·발신번호 조작·Wangiri·SIM box·플래시콜 등 7가지 사기를 실시간으로 막습니다.",
+     "name": "The Fast Mode",
+     "url": "https://www.thefastmode.com/technology-solutions/51326-proximus-globals-365squared-launches-ai-powered-voice-fraud-protection-platform"
+    }
+   ],
+   "opportunity": "국제 착신 경로 사기 탐지 부가 서비스",
+   "opp_detail": {
+    "target": "국제전화",
+    "partner": "사기 탐지 AI 플랫폼 사업자, 금융·커머스 등 사기 피해가 큰 기업 고객",
+    "model": "국제 음성·문자 착신 단계에서 사기 패턴을 탐지·차단하는 기능을 기업 고객과 국내 통신사에 부가 서비스로 판매하거나 도매 요금에 포함해 수익을 얻는 구조입니다.",
+    "next": "국제 착신 트래픽 중 사기 의심 비중과 현재 차단 체계의 탐지 범위를 점검합니다."
+   },
+   "players": [
+    {
+     "name": "Meta",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "WhatsApp",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Deutsche Telekom",
+     "role": "사례",
+     "country": "독일"
+    },
+    {
+     "name": "SK텔레콤",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Singtel",
+     "role": "사례",
+     "country": "싱가포르"
+    },
+    {
+     "name": "365squared",
+     "role": "사례",
+     "country": "몰타"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Dataconomy",
+     "url": "https://dataconomy.com/2026/12/08/meta-launches-on-device-whatsapp-scam-alerts-in-beta"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Japan panel plans age checks via ID card or phone contract",
+     "name": "Mobile ID World",
+     "url": "https://mobileidworld.com/social-media-users-in-japan-would-have-their-age-checked-against-an-id-card-or-phone-contract-under-a-panels-plan/",
+     "note": "일본 정부 전문가 회의가 SNS 연령 확인에 마이넘버카드나 통신사 가입 정보를 쓰는 방안을 제안했습니다(12월 8일)."
+    }
+   ],
+   "follows": []
+  }
+ ]
+}
