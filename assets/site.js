@@ -18,6 +18,8 @@
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   function kdate(iso) { var p = iso.split('-').map(Number), dt = new Date(Date.UTC(p[0], p[1] - 1, p[2])); return p[0] + '년 ' + p[1] + '월 ' + p[2] + '일 (' + WD[dt.getUTCDay()] + ')'; }
   function md(s) { var m = String(s).match(/(\d+)[\/.-](\d+)$/); return m ? (+m[1]) + '/' + (+m[2]) : s; }
+  /* 기사 주소: articles/YYYY/MM/<id>.html (id 는 YYYY-MM-DD-로 시작) */
+  function ap(id) { id = String(id); return 'articles/' + id.slice(0, 4) + '/' + id.slice(5, 7) + '/' + id + '.html'; }
   function param(n) { try { return new URLSearchParams(location.search).get(n); } catch (e) { return null; } }
 
   var confP = null, idxP = null;
@@ -32,7 +34,7 @@
     var R = readSet();
     $$('a[href*="articles/"]', root).forEach(function (a) {
       if (a.protocol.indexOf('http') !== 0 || a.host !== location.host || a.closest('.drop,.share')) return;
-      var m = a.pathname.match(/\/articles\/([\w-]+)\.html$/);
+      var m = a.pathname.match(/\/articles\/(?:\d{4}\/\d{2}\/)?([\w-]+)\.html$/);  // 새 경로·옛 경로 모두
       if (m && R[m[1]]) a.classList.add('is-read');
     });
   }
@@ -58,7 +60,7 @@
       var v = q.value.trim().toLowerCase(); if (!v) { dr.classList.remove('on'); return; }
       index().then(function (d) {
         var h = d.filter(function (x) { return hay(x).indexOf(v) > -1; }).slice(0, 8);
-        dr.innerHTML = h.length ? h.map(function (x) { return '<a href="' + ROOT + 'articles/' + esc(x.id) + '.html">' + esc(x.t) + '<small>' + esc(x.s) + (x.y ? ' · ' + esc(x.y) : '') + ' · ' + esc(x.d) + '</small></a>'; }).join('') + '<a href="' + ROOT + 'search.html?q=' + encodeURIComponent(q.value.trim()) + '"><small>전체 결과 보기 →</small></a>' : '<p>검색 결과가 없습니다</p>';
+        dr.innerHTML = h.length ? h.map(function (x) { return '<a href="' + ROOT + esc(ap(x.id)) + '">' + esc(x.t) + '<small>' + esc(x.s) + (x.y ? ' · ' + esc(x.y) : '') + ' · ' + esc(x.d) + '</small></a>'; }).join('') + '<a href="' + ROOT + 'search.html?q=' + encodeURIComponent(q.value.trim()) + '"><small>전체 결과 보기 →</small></a>' : '<p>검색 결과가 없습니다</p>';
         dr.classList.add('on');
       });
     }
@@ -76,7 +78,7 @@
       var v = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       var h = D.filter(function (x) { var t = hay(x); return v.every(function (w) { return t.indexOf(w) > -1; }) && (!ss.value || x.s === ss.value) && (!st.value || x.y === st.value); });
       cnt.textContent = h.length + '건';
-      out.innerHTML = h.map(function (x) { return '<li><span class="d">' + esc(x.d) + '</span><div><span class="kick s">' + esc(x.s) + (x.y ? ' · ' + esc(x.y) : '') + (x.r ? ' · ' + esc(x.r) : '') + '</span><h3><a class="t" href="' + ROOT + 'articles/' + esc(x.id) + '.html">' + esc(x.t) + '</a></h3>' + (x.m ? '<p>' + esc(x.m) + '</p>' : '') + '</div></li>'; }).join('') || '<li><span></span><p class="empty-msg">검색 결과가 없습니다</p></li>';
+      out.innerHTML = h.map(function (x) { return '<li><span class="d">' + esc(x.d) + '</span><div><span class="kick s">' + esc(x.s) + (x.y ? ' · ' + esc(x.y) : '') + (x.r ? ' · ' + esc(x.r) : '') + '</span><h3><a class="t" href="' + ROOT + esc(ap(x.id)) + '">' + esc(x.t) + '</a></h3>' + (x.m ? '<p>' + esc(x.m) + '</p>' : '') + '</div></li>'; }).join('') || '<li><span></span><p class="empty-msg">검색 결과가 없습니다</p></li>';
       markRead(out);
     }
     index().then(function (j) { D = j; run(); }).catch(function () { cnt.textContent = '검색 데이터를 불러오지 못했습니다'; });
@@ -102,15 +104,15 @@
     var picks = '';
     if (P.length) {
       var a = P[0].p;
-      picks = '<div class="hero"><a class="hero-main" id="pick-1" href="' + R + 'articles/' + P[0].id + '.html"><span class="kick"><span class="num big1">1</span>' + esc(a.sec) + ' · ' + esc(a.type) + '</span><h2 class="t">' + esc(a.title).replace(/…/g, '…<wbr>') + '</h2><ul class="pts">' + (a.points || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul><p class="why"><b>왜 중요한가</b>' + esc(a.why) + '</p><span class="meta">' + esc(a.region) + ' · ' + md(a.date) + ' · 출처 ' + (a.sources || []).length + '건</span></a>';
-      picks += '<ol class="side">' + P.slice(1).map(function (x) { var a = x.p; return '<li><a id="pick-' + x.n + '" href="' + R + 'articles/' + x.id + '.html"><span class="num">' + x.n + '</span><span><span class="kick">' + esc(a.sec) + ' · ' + esc(a.type) + '</span><strong class="t">' + esc(a.title) + '</strong><span class="meta">' + esc(a.region) + ' · ' + md(a.date) + '</span></span></a></li>'; }).join('') + '</ol></div>';
+      picks = '<div class="hero"><a class="hero-main" id="pick-1" href="' + R + esc(ap(P[0].id)) + '"><span class="kick"><span class="num big1">1</span>' + esc(a.sec) + ' · ' + esc(a.type) + '</span><h2 class="t">' + esc(a.title).replace(/…/g, '…<wbr>') + '</h2><ul class="pts">' + (a.points || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul><p class="why"><b>왜 중요한가</b>' + esc(a.why) + '</p><span class="meta">' + esc(a.region) + ' · ' + md(a.date) + ' · 출처 ' + (a.sources || []).length + '건</span></a>';
+      picks += '<ol class="side">' + P.slice(1).map(function (x) { var a = x.p; return '<li><a id="pick-' + x.n + '" href="' + R + esc(ap(x.id)) + '"><span class="num">' + x.n + '</span><span><span class="kick">' + esc(a.sec) + ' · ' + esc(a.type) + '</span><strong class="t">' + esc(a.title) + '</strong><span class="meta">' + esc(a.region) + ' · ' + md(a.date) + '</span></span></a></li>'; }).join('') + '</ol></div>';
     }
     var ids = {}; P.forEach(function (x) { ids['p' + x.n] = x.id; }); O.forEach(function (x) { ids[x.id.slice(-2)] = x.id; });
-    var nums = (d.numbers || []).filter(function (nb) { return ids[nb.ref]; }).map(function (nb) { return '<a class="ncard" href="' + R + 'articles/' + ids[nb.ref] + '.html"><strong class="nv' + nvSize(nb.value) + '">' + nvHtml(nb.value) + '</strong><span class="nl">' + esc(nb.label) + '</span><span class="ns">' + esc(nb.source || '') + ' · <span class="u">관련 기사 →</span></span></a>'; }).join('');
+    var nums = (d.numbers || []).filter(function (nb) { return ids[nb.ref]; }).map(function (nb) { return '<a class="ncard" href="' + R + esc(ap(ids[nb.ref])) + '"><strong class="nv' + nvSize(nb.value) + '">' + nvHtml(nb.value) + '</strong><span class="nl">' + esc(nb.label) + '</span><span class="ns">' + esc(nb.source || '') + ' · <span class="u">관련 기사 →</span></span></a>'; }).join('');
     if (nums) picks += '<div class="label"><h2>숫자로 보는 오늘</h2></div><div class="ngrid">' + nums + '</div>';
     var secs = '<div class="grid lgrid">' + SECTORS.map(function (s) {
       var its = O.filter(function (x) { return x.o.sec === s[0]; });
-      return '<section class="sec-card" id="sec-' + s[1] + '"><header><a href="' + R + 'sectors/' + s[1] + '.html">' + esc(s[0]) + '</a><span>' + its.length + '건</span></header><ul>' + (its.map(function (x) { return '<li class="lc"><a href="' + R + 'articles/' + x.id + '.html"><span class="t">' + esc(x.o.title) + '</span><small>' + esc(x.o.summary) + '</small></a></li>'; }).join('') || '<li class="empty">해당 기간 주요 소식 없음</li>') + '</ul></section>';
+      return '<section class="sec-card" id="sec-' + s[1] + '"><header><a href="' + R + 'sectors/' + s[1] + '.html">' + esc(s[0]) + '</a><span>' + its.length + '건</span></header><ul>' + (its.map(function (x) { return '<li class="lc"><a href="' + R + esc(ap(x.id)) + '"><span class="t">' + esc(x.o.title) + '</span><small>' + esc(x.o.summary) + '</small></a></li>'; }).join('') || '<li class="empty">해당 기간 주요 소식 없음</li>') + '</ul></section>';
     }).join('') + '</div>';
     return { picks: picks, secs: secs };
   }
@@ -252,11 +254,11 @@
       var daily = D.filter(function (x) { return x.y !== '사업 인텔리전스' && x.id !== id; });
       if (rel) {
         var sec = rel.getAttribute('data-related'), r = daily.filter(function (x) { return x.s === sec; }).slice(0, 4);
-        rel.innerHTML = r.map(function (x) { return '<li data-type="' + esc(x.y) + '"><span class="d">' + esc(x.d) + '</span><div><span class="kick s">' + (/-p\d$/.test(x.id) ? '<em class="pick">Pick</em>' : '') + esc([x.s, x.y, x.r].filter(Boolean).join(' · ')) + '</span><h3><a class="t" href="' + ROOT + 'articles/' + esc(x.id) + '.html">' + esc(x.t) + '</a></h3><p>' + esc(x.m) + '</p></div></li>'; }).join('') || '<li><span></span><p>아직 다른 소식이 없습니다.</p></li>';
+        rel.innerHTML = r.map(function (x) { return '<li data-type="' + esc(x.y) + '"><span class="d">' + esc(x.d) + '</span><div><span class="kick s">' + (/-p\d$/.test(x.id) ? '<em class="pick">Pick</em>' : '') + esc([x.s, x.y, x.r].filter(Boolean).join(' · ')) + '</span><h3><a class="t" href="' + ROOT + esc(ap(x.id)) + '">' + esc(x.t) + '</a></h3><p>' + esc(x.m) + '</p></div></li>'; }).join('') || '<li><span></span><p>아직 다른 소식이 없습니다.</p></li>';
       }
       if (lat) {
         var l = daily.filter(function (x) { return !(x.id.indexOf(idate + '-p') === 0); }).slice(0, 6);
-        lat.innerHTML = l.map(function (x) { return '<li><a href="' + ROOT + 'articles/' + esc(x.id) + '.html"><span><span class="t">' + esc(x.t) + '</span><small>' + esc(x.s) + ' · ' + md(x.d) + '</small></span></a></li>'; }).join('');
+        lat.innerHTML = l.map(function (x) { return '<li><a href="' + ROOT + esc(ap(x.id)) + '"><span><span class="t">' + esc(x.t) + '</span><small>' + esc(x.s) + ' · ' + md(x.d) + '</small></span></a></li>'; }).join('');
       }
       markRead(document);
     });
@@ -281,7 +283,7 @@
     function draw() {
       var a = lsGet(BM_K, []);
       $('#bm-empty').hidden = a.length > 0;
-      list.innerHTML = a.map(function (x) { return '<li><span class="d">' + esc((x.d || '').replace(/-/g, '.')) + '</span><div><span class="kick s">' + esc(x.s) + '</span><h3><a class="t" href="' + ROOT + 'articles/' + esc(x.id) + '.html">' + esc(x.t) + '</a></h3><button type="button" class="bm-del" data-id="' + esc(x.id) + '">북마크 해제</button></div></li>'; }).join('');
+      list.innerHTML = a.map(function (x) { return '<li><span class="d">' + esc((x.d || '').replace(/-/g, '.')) + '</span><div><span class="kick s">' + esc(x.s) + '</span><h3><a class="t" href="' + ROOT + esc(ap(x.id)) + '">' + esc(x.t) + '</a></h3><button type="button" class="bm-del" data-id="' + esc(x.id) + '">북마크 해제</button></div></li>'; }).join('');
       $$('.bm-del', list).forEach(function (b) { b.onclick = function () { lsSet(BM_K, lsGet(BM_K, []).filter(function (x) { return x.id !== b.dataset.id; })); draw(); bmCount(); }; });
       markRead(list);
       var n = lsGet(READ_K, []).length; $('#read-n').textContent = '읽은 기사 ' + n + '건';

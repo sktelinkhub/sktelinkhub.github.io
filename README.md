@@ -15,7 +15,7 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 - `scripts/build.py` — 아래 전부를 생성
   - `index.html` 홈, `search.html` + `search-index.json` 검색
   - `sectors/<slug>.html` 분야 페이지 10개
-  - `articles/<YYYY-MM-DD>-p1..p5.html` Today's Pick 기사, `articles/<YYYY-MM-DD>-01..NN.html` 분야별 소식 기사
+  - 기사 페이지는 연·월 폴더에 둔다: `articles/YYYY/MM/<YYYY-MM-DD>-p1..p5.html` Today's Pick 기사, `articles/YYYY/MM/<YYYY-MM-DD>-01..NN.html` 분야별 소식 기사(사업 인텔리전스 `-5N` 도 같은 규칙). 경로는 build.py·biz.py 의 `apath(id)`, site.js 의 `ap(id)` 한 곳에서 만든다. 옛 주소 `/articles/<id>.html` 은 404.html 이 새 주소로 이동시킨다. 메일 템플릿의 기사 링크는 `articles/{{YYYY}}/{{MM}}/…`({{MM}} = 두 자리 월).
   - 호별 페이지(`YYYY-MM-DD.html`)는 만들지 않는다. 최신 호 = `index.html`(Today's Pick·숫자·분야별 소식 전체), 지난 호 = `index.html?date=YYYY-MM-DD`(`assets/site.js`가 `data/YYYY-MM-DD.json`을 읽어 그림). 메일의 "이번 호 전체 보기"도 이 주소를 쓴다.
   - `404.html`: 옛 주소 `/YYYY-MM-DD.html` → `/index.html?date=…`, `/biz/YYYY-MM-DD.html` → `/biz/index.html?date=…` 로 자동 이동(이미 보낸 메일 링크 보호)
   - `letters.html` 지난 호 목록, `bookmarks.html` 북마크(브라우저 localStorage)
@@ -69,7 +69,7 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
                 "follows": ["이전 사업 인텔리전스 ID"] } ] }
   ```
   분석할 소식이 없는 부문은 themes에서 뺀다(페이지에 "없음"으로 표시).
-- ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/<ID>.html`.
+- ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/YYYY/MM/<ID>.html`.
 - 사업자: `biz/players.html`(목록), `biz/players/<slug>.html`(사업자별 타임라인). 사례의 사업자명은 자동 링크.
 - 기회 보드: `biz/opportunities.html` = 기회 테마 보드(월간 변화 → 확인된 흐름 → 관찰 중 → 약화 → 묶이지 않은 시그널). 설계·판정 기준·파일 형식은 `docs/opportunity-themes.md`. 데이터는 `data/meta/themes.json`(주 1회 판정 작업이 갱신).
   - 기사별 상태·담당자·메모·우선순위·다음 확인일은 Notion "사업 인텔리전스 아카이브"에서 관리하고, 사업 인텔리전스 작업이 매일 `data/meta/opps.json`으로 내려받아 근거 시그널 옆에 표시한다: `{"updated", "items": {"기사ID": {"status", "owner", "memo", "priority", "next", "notion"}}}`.

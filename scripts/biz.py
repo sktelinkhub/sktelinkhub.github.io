@@ -3,7 +3,7 @@
 data/biz/YYYY-MM-DD.json 을 읽어
   - biz/index.html            최신 호 + 지난 호 (biz/index.html?date=YYYY-MM-DD 로 특정 호를 연다; 호별 페이지는 만들지 않음)
   - biz/<부문>.html           부문별 모아보기
-  - articles/YYYY-MM-DD-5N.html  분석 상세 (N = 부문 순서 1~5)
+  - articles/YYYY/MM/YYYY-MM-DD-5N.html  분석 상세 (N = 부문 순서 1~5)
 를 만든다. 스키마는 README.md "사업 인텔리전스" 절 참고.
 """
 import glob
@@ -12,6 +12,11 @@ import re
 import json
 import os
 from html import escape as E
+
+
+def apath(i):
+    """기사 페이지 경로: articles/YYYY/MM/<id>.html (id 는 YYYY-MM-DD-로 시작)."""
+    return f"articles/{i[:4]}/{i[5:7]}/{i}.html"
 
 BIZ_THEMES = [
     ("INTL_COMM", "국제통신", "intl"),
@@ -98,7 +103,7 @@ def theme_card(it, R):
     opp = f'<p class="bz-opp"><b>잠재 기회</b>{E(it["opportunity"])}</p>' if it["opportunity"] else ""
     return (f'<article class="bz-card"><div class="bz-top"><span class="bz-theme">{E(it["theme"])}</span>'
             f'<span class="bz-star" aria-label="중요도 {it["score"]}점">{stars(it["score"])}</span></div>'
-            f'<h3><a href="{R}articles/{it["id"]}.html">{E(it["headline"])}</a></h3>'
+            f'<h3><a href="{R}{apath(it["id"])}">{E(it["headline"])}</a></h3>'
             f'<p class="bz-sum">{E(summary_of(it))}</p>{opp}</article>')
 
 
@@ -106,7 +111,7 @@ def signal_box(items, R):
     hot = [it for it in items if it["score"] >= 4]
     if not hot:
         return ""
-    rows = "".join(f'<li><a href="{R}articles/{it["id"]}.html"><span class="bz-theme">{E(it["theme"])}</span>{E(it["headline"])}'
+    rows = "".join(f'<li><a href="{R}{apath(it["id"])}"><span class="bz-theme">{E(it["theme"])}</span>{E(it["headline"])}'
                    f'<span class="bz-star">{stars(it["score"])}</span></a></li>' for it in hot)
     return f'<section class="bz-signal"><h2>오늘의 주목 시그널 <span>중요도 4점 이상</span></h2><ul>{rows}</ul></section>'
 
@@ -130,7 +135,7 @@ def list_row(it, B, show_theme):
     return (f'<li data-q="{E(hay)}"><span class="d">{B.short(it["idate"])}</span><div>'
             f'<div class="bz-meta">{"<span class=bz-theme>" + E(it["theme"]) + "</span>" if show_theme else ""}'
             f'<span class="bz-star" aria-label="중요도 {it["score"]}점">{stars(it["score"])}</span></div>'
-            f'<h3><a class="t" href="../articles/{it["id"]}.html">{E(it["headline"])}</a></h3>'
+            f'<h3><a class="t" href="../{apath(it["id"])}">{E(it["headline"])}</a></h3>'
             f'<p>{E(summary_of(it))}</p>{opp}</div></li>')
 
 
@@ -300,7 +305,7 @@ def opp_card(it, st, today, R):
     return (f'<li class="op-card" data-st="{E(st["status"])}" data-key="{E(it["key"])}" data-q="{E(hay)}">'
             f'<div class="bz-meta">{"".join(meta)}</div>'
             f'<h3>{E(it.get("opportunity") or it["headline"])}</h3>'
-            f'<p class="op-src"><a href="{R}articles/{it["id"]}.html">{E(it["headline"])}</a> · {E(it["idate"][5:].replace("-", "/"))}</p>'
+            f'<p class="op-src"><a href="{R}{apath(it["id"])}">{E(it["headline"])}</a> · {E(it["idate"][5:].replace("-", "/"))}</p>'
             + (f'<details><summary>기회 상세</summary><dl class="op-dl">{det}</dl></details>' if det else "")
             + (f'<p class="op-memo"><b>메모</b> {E(st["memo"])}</p>' if st.get("memo") else "")
             + (f'<a class="op-edit" href="{E(st["notion"])}" target="_blank" rel="noopener">Notion에서 수정 ›</a>' if st.get("notion") else "")
@@ -371,7 +376,7 @@ def sig_row(x, O, R):
         extra.append(f'<span class="op-who">담당 {E(st["owner"])}</span>')
     memo = f'<p class="op-memo"><b>메모</b> {E(st["memo"])}</p>' if st.get("memo") else ""
     return (f'<li><span class="d">{E(x["idate"][5:].replace("-", "/"))}</span><div>'
-            f'<a href="{R}articles/{x["id"]}.html">{E(x["headline"])}</a>'
+            f'<a href="{R}{apath(x["id"])}">{E(x["headline"])}</a>'
             f'<p class="op-opp"><span class="bz-theme">{E(x["theme"])}</span>{E(x.get("opportunity", ""))}{"".join(extra)}</p>{memo}</div></li>')
 
 
@@ -541,7 +546,7 @@ def build_biz(B, issues_daily, arts):
             what = case["what"] if case else summary_of(h)
             tl.append(f'<li><span class="d">{B.short(h["idate"])}</span><div><div class="bz-meta"><span class="bz-theme">{E(h["theme"])}</span>'
                       f'{"<span class=bz-role>" + E(role) + "</span>" if role else ""}<span class="bz-star">{stars(h["score"])}</span></div>'
-                      f'<h3><a class="t" href="{R2}articles/{h["id"]}.html">{E(h["headline"])}</a></h3><p>{E(what)}</p>'
+                      f'<h3><a class="t" href="{R2}{apath(h["id"])}">{E(h["headline"])}</a></h3><p>{E(what)}</p>'
                       f'{"<p class=bz-opp><b>잠재 기회</b>" + E(h["opportunity"]) + "</p>" if h["opportunity"] else ""}</div></li>')
         out = B.head(f"{e['name']} · 사업자 · 사업 인텔리전스 · {B.SITE_NAME}", R2) + B.header(R2, L, "biz") + f"""
 {tab_bar(tabs_def, R2, "players")}
@@ -560,7 +565,7 @@ def build_biz(B, issues_daily, arts):
             back.setdefault(f, []).append(x["id"])
     for d in biz:
         for it in d["items"]:
-            R = "../"
+            R = "../../../"
             chain_src = dict(id=it["id"], follows=it["follows"])
             chain = B.story_chain(chain_src | {"date": it["idate"], "idate": it["idate"]},
                                   {k: v | {"title": v["headline"], "date": v["idate"]} for k, v in amap.items()}, back)
@@ -582,7 +587,7 @@ def build_biz(B, issues_daily, arts):
             refs = "".join(f'<li><a href="{E(r["url"])}">{E(r["title"])}</a> <small>{E(r.get("name", ""))}</small>'
                            f'{"<p>" + E(r["note"]) + "</p>" if r.get("note") else ""}</li>' for r in it["refs"])
             refs = f'<div class="srcs bz-refs"><h2>함께 볼 뉴스</h2><ul>{refs}</ul></div>' if refs else ""
-            others = "".join(f'<li><a href="{x["id"]}.html"{" aria-current=page" if x["id"] == it["id"] else ""}>'
+            others = "".join(f'<li><a href="{R}{apath(x["id"])}"{" aria-current=page" if x["id"] == it["id"] else ""}>'
                              f'<span><span class="t">{E(x["headline"])}</span><small>{E(x["theme"])} · {stars(x["score"])}</small></span></a></li>' for x in d["items"])
             ps = sorted(it["players"], key=lambda x: ROLE_ORDER.get(x.get("role", ""), 3))
             pbox = ('<section class="side-box"><h2>이 분석에 등장한 사업자 <a href="' + R + 'biz/players.html">전체 ›</a></h2><ul class="bz-pside">' +
@@ -613,7 +618,7 @@ def build_biz(B, issues_daily, arts):
 </aside>
 </div>
 """ + B.footer()
-            B.write(f"articles/{it['id']}.html", out)
+            B.write(f"{apath(it['id'])}", out)
     return biz, all_items
 
 
@@ -622,7 +627,7 @@ def home_block(biz):
     if not biz:
         return ""
     d = biz[-1]
-    rows = "".join(f'<li><a href="articles/{it["id"]}.html"><span class="bz-theme">{E(it["theme"])}</span>'
+    rows = "".join(f'<li><a href="{apath(it["id"])}"><span class="bz-theme">{E(it["theme"])}</span>'
                    f'<span class="t">{E(it["headline"])}</span><span class="bz-star">{stars(it["score"])}</span></a></li>' for it in d["items"])
     return (f'<div class="label"><h2>사업 인텔리전스</h2><span>{E(d["date"][5:].replace("-", "/"))} · <a href="biz/index.html">전체 보기 ›</a></span></div>'
             f'<ul class="bz-home">{rows}</ul>')

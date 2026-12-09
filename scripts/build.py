@@ -5,7 +5,7 @@ python3 scripts/build.py 한 번으로 data/*.json 전체에서 아래를 생성
   index.html                       홈
   search.html, search-index.json   검색
   sectors/<slug>.html              분야 페이지 10개
-  articles/<id>.html               기사(소식 1건)별 페이지
+  articles/YYYY/MM/<id>.html       기사(소식 1건)별 페이지 (옛 articles/<id>.html 은 404.html 이 이동)
   (호별 Daily Letter 페이지는 만들지 않는다: 최신 호 = index.html, 지난 호 = index.html?date=YYYY-MM-DD
    → assets/site.js 가 data/YYYY-MM-DD.json 을 읽어 그린다. 옛 주소 /YYYY-MM-DD.html 은 404.html 이 이동시킨다.)
   letters.html, bookmarks.html     지난 호 목록, 북마크
@@ -28,6 +28,11 @@ CSS_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read(
 JS_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "site.js"), "rb").read()).hexdigest()[:8]
 TH_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "theme.js"), "rb").read()).hexdigest()[:8]
 E = lambda s: html.escape(str(s), quote=True)
+
+
+def apath(i):
+    """기사 페이지 경로: articles/YYYY/MM/<id>.html (id 는 YYYY-MM-DD-로 시작)."""
+    return f"articles/{i[:4]}/{i[5:7]}/{i}.html"
 
 
 def wbr(t):
@@ -138,7 +143,7 @@ def write(rel, text):
 
 def item_li(a, R):
     pk = '<em class="pick">Pick</em>' if a["pick"] else ""
-    return f"""<li data-type="{E(a['type'])}"><span class="d">{short(a['date'])}</span><div><span class="kick s">{pk}{E(tagline(a))}</span><h3><a class="t" href="{R}articles/{a['id']}.html">{E(a['title'])}</a></h3><p>{E(a['summary'])}</p></div></li>"""
+    return f"""<li data-type="{E(a['type'])}"><span class="d">{short(a['date'])}</span><div><span class="kick s">{pk}{E(tagline(a))}</span><h3><a class="t" href="{R}{apath(a['id'])}">{E(a['title'])}</a></h3><p>{E(a['summary'])}</p></div></li>"""
 
 
 # ---------- pages ----------
@@ -169,7 +174,7 @@ ICON_MAIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width
 def share_bar(a, cls=""):
     """기사 공유: 링크 복사 + 메일로 보내기(Outlook 등 기본 메일 앱의 새 메일 창)."""
     from urllib.parse import quote
-    url = f"{SITE_URL}articles/{a['id']}.html"
+    url = f"{SITE_URL}{apath(a['id'])}"
     summ = (a.get("points") or [a.get("summary") or ""])[0]
     subject = f"[AI Link] {a['title']}"
     body = f"{a['title']}\n\n{summ}\n\n기사 보기: {url}\n\n— SKTL AI Link"
@@ -233,7 +238,7 @@ def number_cards(d, R, title="숫자로 보는 오늘"):
         a = amap.get(f"{d['date']}-{nb['ref']}")
         if not a:
             continue
-        cards.append(f"""<a class="ncard" href="{R}articles/{a['id']}.html"><strong class="nv{nv_size(nb['value'])}">{nv_html(nb['value'])}</strong><span class="nl">{E(nb['label'])}</span><span class="ns">{E(nb.get('source', ''))} · <span class="u">관련 기사 →</span></span></a>""")
+        cards.append(f"""<a class="ncard" href="{R}{apath(a['id'])}"><strong class="nv{nv_size(nb['value'])}">{nv_html(nb['value'])}</strong><span class="nl">{E(nb['label'])}</span><span class="ns">{E(nb.get('source', ''))} · <span class="u">관련 기사 →</span></span></a>""")
     if not cards:
         return ""
     return f"""<div class="label"><h2>{title}</h2></div><div class="ngrid">{''.join(cards)}</div>"""
@@ -243,13 +248,13 @@ def issue_picks_html(d, R=""):
     """호 화면의 Today's Pick 부분: 왼쪽 1위 크게 + 오른쪽 2~5위 목록. assets/site.js 의 renderIssue 와 같은 마크업."""
     picks = [a for a in d["arts"] if a["pick"]]
     p1 = picks[0]
-    hero = f"""<a class="hero-main" id="pick-1" href="{R}articles/{p1['id']}.html">
+    hero = f"""<a class="hero-main" id="pick-1" href="{R}{apath(p1['id'])}">
 <span class="kick"><span class="num big1">1</span>{E(p1['sec'])} · {E(p1['type'])}</span>
 <h2 class="t">{wbr(p1['title'])}</h2>
 <ul class="pts">{''.join(f'<li>{E(t)}</li>' for t in p1['points'])}</ul>
 <p class="why"><b>왜 중요한가</b>{E(p1['why'])}</p>
 <span class="meta">{E(p1['region'])} · {md(p1['date'])} · 출처 {len(p1['sources'])}건</span></a>"""
-    side = "".join(f"""<li><a id="pick-{a['pick']}" href="{R}articles/{a['id']}.html"><span class="num">{a['pick']}</span><span><span class="kick">{E(a['sec'])} · {E(a['type'])}</span><strong class="t">{E(a['title'])}</strong><span class="meta">{E(a['region'])} · {md(a['date'])}</span></span></a></li>""" for a in picks[1:])
+    side = "".join(f"""<li><a id="pick-{a['pick']}" href="{R}{apath(a['id'])}"><span class="num">{a['pick']}</span><span><span class="kick">{E(a['sec'])} · {E(a['type'])}</span><strong class="t">{E(a['title'])}</strong><span class="meta">{E(a['region'])} · {md(a['date'])}</span></span></a></li>""" for a in picks[1:])
     return f'<div class="hero">{hero}<ol class="side">{side}</ol></div>' + number_cards(d, R)
 
 
@@ -257,7 +262,7 @@ def issue_secs_html(d, R=""):
     cards = []
     for n, s_ in SECTORS:
         its = [a for a in d["arts"] if not a["pick"] and a["sec"] == n]
-        rows = "".join(f"""<li class="lc"><a href="{R}articles/{a['id']}.html"><span class="t">{E(a['title'])}</span><small>{E(a['summary'])}</small></a></li>""" for a in its)
+        rows = "".join(f"""<li class="lc"><a href="{R}{apath(a['id'])}"><span class="t">{E(a['title'])}</span><small>{E(a['summary'])}</small></a></li>""" for a in its)
         cards.append(f"""<section class="sec-card" id="sec-{s_}"><header><a href="{R}sectors/{s_}.html">{E(n)}</a><span>{len(its)}건</span></header><ul>{rows or '<li class="empty">해당 기간 주요 소식 없음</li>'}</ul></section>""")
     return f'<div class="grid lgrid">{"".join(cards)}</div>'
 
@@ -284,7 +289,7 @@ def build_home(issues, arts, monthly, bizblock=""):
             a = next((a for a in x["arts"] if a["pick"] == r), None)
             if a and a not in wk and len(wk) < 5:
                 wk.append(a)
-    week = "".join(f"""<li><a href="articles/{a['id']}.html"><span class="rank">{i}</span><span><span class="t">{E(a['title'])}</span><span class="sum">{E(a['points'][0] if a.get('points') else a.get('summary', ''))}</span><small>{E(a['sec'])} · {md(a['date'])}</small></span></a></li>""" for i, a in enumerate(wk, 1))
+    week = "".join(f"""<li><a href="{apath(a['id'])}"><span class="rank">{i}</span><span><span class="t">{E(a['title'])}</span><span class="sum">{E(a['points'][0] if a.get('points') else a.get('summary', ''))}</span><small>{E(a['sec'])} · {md(a['date'])}</small></span></a></li>""" for i, a in enumerate(wk, 1))
     if monthly:
         mf, mt = monthly[0]
         mblock = f"""<a class="monthly" href="monthly/{E(mf)}" style="display:block"><span class="kick s">최신호</span><h4 class="t">{E(mt)}</h4><p>Insight Report와 10개 분야별 월간 리뷰, 규제 동향을 정리했습니다.</p></a>"""
@@ -333,20 +338,20 @@ def story_chain(a, amap, back):
     return sorted((amap[i] for i in seen), key=lambda x: (x["date"], x["idate"], x["id"]))
 
 
-def story_html(a, chain):
+def story_html(a, chain, R="../../../"):
     if len(chain) < 2:
         return ""
     items = []
     for x in chain:
         cur = x["id"] == a["id"]
         t = f'<span class="t">{E(x["title"])}</span>'
-        link = t if cur else f'<a href="{x["id"]}.html">{t}</a>'
+        link = t if cur else f'<a href="{R}{apath(x["id"])}">{t}</a>'
         items.append(f'<li{" class=cur aria-current=page" if cur else ""}><time>{E(kdate(x["date"]))}{"<em>지금 보는 기사</em>" if cur else ""}</time>{link}</li>')
     return f'<section class="story"><h2>이 소식의 흐름 <span>{len(chain)}건</span></h2><ol>{"".join(items)}</ol></section>'
 
 
 def build_articles(issues, arts):
-    R = "../"
+    R = "../../../"
     L = issues[-1]
     amap = {x["id"]: x for x in arts}
     back = {}
@@ -369,11 +374,11 @@ def build_articles(issues, arts):
             srcs = "".join(f'<li><a href="{E(s["url"])}">{E(s["name"])}</a></li>' for s in a["sources"])
             prv = A[k - 1] if k > 0 else None
             nxt = A[k + 1] if k + 1 < len(A) else None
-            pn = '<div class="pn">' + (f'<a href="{prv["id"]}.html"><small>← 이전 기사</small><span class="t">{E(prv["title"])}</span></a>' if prv else '<span></span>') + \
-                 (f'<a class="next" href="{nxt["id"]}.html"><small>다음 기사 →</small><span class="t">{E(nxt["title"])}</span></a>' if nxt else '<span></span>') + '</div>'
+            pn = '<div class="pn">' + (f'<a href="{R}{apath(prv["id"])}"><small>← 이전 기사</small><span class="t">{E(prv["title"])}</span></a>' if prv else '<span></span>') + \
+                 (f'<a class="next" href="{R}{apath(nxt["id"])}"><small>다음 기사 →</small><span class="t">{E(nxt["title"])}</span></a>' if nxt else '<span></span>') + '</div>'
             kick = f"Today's Pick {a['pick']} · " if a["pick"] else ""
             ipicks = [x for x in A if x["pick"]]
-            side_picks = "".join(f'<li><a href="{x["id"]}.html"{" aria-current=page" if x["id"] == a["id"] else ""}><span class="n2">{x["pick"]}</span><span><span class="t">{E(x["title"])}</span><small>{E(x["sec"])}</small></span></a></li>' for x in ipicks)
+            side_picks = "".join(f'<li><a href="{R}{apath(x["id"])}"{" aria-current=page" if x["id"] == a["id"] else ""}><span class="n2">{x["pick"]}</span><span><span class="t">{E(x["title"])}</span><small>{E(x["sec"])}</small></span></a></li>' for x in ipicks)
             chips = "".join(f'<a href="{R}sectors/{sl}.html">{E(n)}</a>' for n, sl in SECTORS)
             out = head(f"{a['title']} · {SITE_NAME}", R) + header(R, L, a["sec"]) + f"""
 <div class="crumb"><a href="{R}index.html">홈</a> › <a href="{R}sectors/{SLUG[a['sec']]}.html">{E(a['sec'])}</a></div>
@@ -401,7 +406,7 @@ def build_articles(issues, arts):
 </aside>
 </div>
 """ + footer()
-            write(f"articles/{a['id']}.html", out)
+            write(f"{apath(a['id'])}", out)
 
 
 def bm_btn(a, title=None, sec=None):
@@ -427,6 +432,7 @@ def build_404(biz_redirects=None):
 <script>(function(){{var p=location.pathname,h=location.hash,m,R={red};
 if((m=p.match(/^\\/(\\d{{4}}-\\d{{2}}-\\d{{2}})\\.html$/)))location.replace('/index.html?date='+m[1]+h);
 else if((m=p.match(/^\\/biz\\/(\\d{{4}}-\\d{{2}}-\\d{{2}})\\.html$/)))location.replace('/biz/index.html?date='+m[1]+h);
+else if((m=p.match(/^\\/articles\\/(\\d{{4}})-(\\d{{2}})-(\\d{{2}}-[\\w]+)\\.html$/)))location.replace('/articles/'+m[1]+'/'+m[2]+'/'+m[1]+'-'+m[2]+'-'+m[3]+'.html'+location.search+h);
 else if(R[p])location.replace(R[p]+h);}})();</script>
 <div class="page-head"><h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 없는 페이지입니다.</p></div>
 <p><a class="u" href="/index.html">AI Link 홈으로 가기 ›</a></p>
