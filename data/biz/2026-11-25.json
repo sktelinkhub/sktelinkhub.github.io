@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "SATELLITE",
+   "topic": "d2d_ntn",
    "headline": "보츠와나 BTC, 스타링크와 손잡고 휴대폰 직접 위성통신 내년 초 출시",
    "score": 3,
    "market": [
@@ -81,6 +82,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "transit_ip_card",
    "headline": "티머니, 첫 '미피' 캐릭터 교통카드 9종 출시…편의점 4사 채널 판매",
    "score": 3,
    "market": [
@@ -141,6 +143,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "value_added",
    "headline": "KT엠모바일, 요금제 변경 없이 쓰는 '온가족 건강케어' 부가서비스 출시",
    "score": 2,
    "market": [
@@ -212,6 +215,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "satellite_vertical",
    "headline": "SIMPL Wireless, IoT 회선에 위성 자동 전환 서비스 출시…한 화면서 관리",
    "score": 3,
    "market": [

@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "travel_esim",
    "headline": "Maya Mobile, 한 나라만 골라 사는 여행 eSIM 'Country Plans' 출시",
    "score": 3,
    "market": [
@@ -81,6 +82,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "multi_orbit",
    "headline": "Elveo Mobile·SES, 저궤도 D2D와 중궤도·정지궤도 잇는 중계 시연",
    "score": 3,
    "market": [
@@ -169,6 +171,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "security_cx",
    "headline": "美 이통 만족도, Consumer Cellular 3회 연속 1위…대형 3사 하위권",
    "score": 2,
    "market": [
@@ -256,6 +259,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "mobile_wallet",
    "headline": "Apple Pay 파키스탄 상륙…통신사 계열 지갑 JazzCash도 참여",
    "score": 3,
    "market": [
@@ -348,6 +352,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "anti_scam",
    "headline": "WhatsApp, 기기 안 AI로 사기 대화 잡는 'Scam Alert' 시범 도입",
    "score": 3,
    "market": [

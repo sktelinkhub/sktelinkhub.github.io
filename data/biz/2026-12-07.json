@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "wholesale_voice",
    "headline": "BICS, 국제 음성 라우팅 엔진 자체 개발…AI 음성 통화 대응",
    "score": 3,
    "market": [
@@ -96,6 +97,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "leo_b2b",
    "headline": "스타링크 국내 1년, 회선 3300개…해운·항공·재난망서 성장",
    "score": 4,
    "market": [
@@ -225,6 +227,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "security_cx",
    "headline": "프리티·이야기모바일 잇단 해킹…알뜰폰 보안이 경쟁력 변수로",
    "score": 3,
    "market": [
@@ -308,6 +311,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "travel_esim",
    "headline": "스페인 Simsima, 여행 eSIM 앱 출시…다국가 묶음 할인 판매",
    "score": 2,
    "market": [

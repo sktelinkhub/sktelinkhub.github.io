@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "travel_esim",
    "headline": "Nomad eSIM, 가입자 500만 육박…아태 확대·멤버십·스포츠 제휴",
    "score": 3,
    "market": [
@@ -92,6 +93,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "leo_b2b",
    "headline": "베트남 Viettel, 스타링크 재판매 상용화…해상·기업 시장 겨냥",
    "score": 3,
    "market": [
@@ -184,6 +186,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "policy_wholesale",
    "headline": "과기정통부, 풀MVNO 제도안 행정예고…대역폭 도매·접속 180일",
    "score": 4,
    "market": [
@@ -276,6 +279,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "transit_ip_card",
    "headline": "티머니, IPX와 '레니니' 봉제인형 교통카드…편의점 예약판매",
    "score": 2,
    "market": [
@@ -361,6 +365,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "network_quality",
    "headline": "SKT, 5G SA 슬라이싱 무료 체험…'품질 등급' 요금 실험 시작",
    "score": 3,
    "market": [

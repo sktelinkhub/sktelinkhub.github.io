@@ -26,6 +26,7 @@ TYPES = ["도입", "활용", "결합·제휴", "인수·투자", "규제·정책
 WD = "월화수목금토일"
 CSS_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
 JS_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "site.js"), "rb").read()).hexdigest()[:8]
+TH_VER = hashlib.md5(open(os.path.join(ROOT, "assets", "theme.js"), "rb").read()).hexdigest()[:8]
 E = lambda s: html.escape(str(s), quote=True)
 
 
@@ -100,6 +101,7 @@ def head(title, R):
 <title>{E(title)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{R}assets/site.css?v={CSS_VER}">
+<script src="{R}assets/theme.js?v={TH_VER}"></script>
 <script src="{R}assets/site.js?v={JS_VER}" defer></script>
 </head>
 <body>
@@ -111,7 +113,7 @@ def header(R, latest, current=None):
     nav += f'<a href="{R}monthly/"{" aria-current=page" if current == "monthly" else ""}>월간 리뷰</a>'
     nav += f'<a class="nav-biz" href="{R}biz/index.html"{" aria-current=page" if current == "biz" else ""}>사업 인텔리전스</a>'
     return f"""
-<div class="top"><span><b id="today"></b> <span class="latest">· <a class="u" href="{R}index.html">최신 호 보기</a></span></span><a class="top-bm" href="{R}bookmarks.html">북마크 <span class="bm-n"></span></a></div>
+<div class="top"><span><b id="today"></b> <span class="latest">· <a class="u" href="{R}index.html">최신 호 보기</a></span></span><span class="top-r"><button type="button" class="top-theme" aria-label="화면 모드 바꾸기" title="화면 모드">화면 <b>자동</b></button><a class="top-bm" href="{R}bookmarks.html">북마크 <span class="bm-n"></span></a></span></div>
 <header class="mast">
 <a class="logo" href="{R}index.html" aria-label="{SITE_NAME} 홈"><img src="{R}assets/sktelink-logo.png" alt="SK텔링크" width="96" height="46"><span>AI Link</span></a>
 <form class="search" role="search" action="{R}search.html" method="get" data-root="{R}"><input name="q" type="search" placeholder="기사 검색 (예: 로보택시, 규제, 금융)" aria-label="기사 검색" autocomplete="off"><button type="submit">검색</button><div class="drop" aria-live="polite"></div></form>
@@ -156,6 +158,7 @@ def week_views():
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
 
 
+ICON_COPYT = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="1.5"/><path d="M16 8V5a1.5 1.5 0 0 0-1.5-1.5h-9A1.5 1.5 0 0 0 4 5v11a1.5 1.5 0 0 0 1.5 1.5H8M11 12.5h6M11 16h4"/></svg>'
 ICON_LINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>'
 ICON_TG = '<svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 4.2 3.2 10.9c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 1.7 5.3c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.2-2.1 4.6 3.4c.8.5 1.4.2 1.6-.8l2.9-13.8c.3-1.2-.4-1.7-1.5-1.3Zm-3.3 3.6-8 7.2-.3 3.3-1.4-4.6 9.3-5.9c.4-.3.8-.1.4 0Z"/></svg>'
 ICON_SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'
@@ -175,6 +178,7 @@ def share_bar(a, cls=""):
     return (f'<div class="share {cls}">'
             f'<button type="button" class="sh-btn sh-native" hidden aria-label="공유하기" title="공유하기" data-url="{E(url)}" data-title="{E(a["title"])}">{ICON_SHARE}<span>공유하기</span></button>'
             f'<button type="button" class="sh-btn sh-copy" aria-label="링크 복사" title="링크 복사" data-url="{E(url)}">{ICON_LINK}<span>링크 복사</span></button>'
+            f'<button type="button" class="sh-btn sh-copy" aria-label="제목과 링크 복사" title="제목과 링크 복사" data-url="{E(url)}" data-text="{E("[AI Link] " + a["title"] + chr(10) + url)}">{ICON_COPYT}<span>제목+링크 복사</span></button>'
             f'<a class="sh-btn" aria-label="메일로 보내기" title="메일로 보내기" href="{E(mail)}">{ICON_MAIL}<span>메일</span></a>'
             f'<button type="button" class="sh-btn sh-kakao" hidden aria-label="카카오톡으로 공유" title="카카오톡으로 공유" data-url="{E(url)}" data-title="{E(a["title"])}" data-desc="{E(summ)}">{ICON_KAKAO}<span>카카오톡</span></button>'
             f'<a class="sh-btn sh-tg" aria-label="텔레그램으로 공유" title="텔레그램으로 공유" href="{E(tg)}" target="_blank" rel="noopener">{ICON_TG}<span>텔레그램</span></a>'

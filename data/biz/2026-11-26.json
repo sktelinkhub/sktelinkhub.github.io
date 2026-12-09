@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "MVNO",
+   "topic": "plan_pricing",
    "headline": "티플러스, 알뜰폰 5G 요금제 31종으로 확대…내년 50종 목표",
    "score": 3,
    "market": [
@@ -84,6 +85,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "sim_identity",
    "headline": "필리핀 Smart, 국가 신분증 얼굴 인증을 SIM 등록에 첫 연동",
    "score": 3,
    "market": [
@@ -144,6 +146,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "telco_finance",
    "headline": "남아공 Vodacom·Absa, MVNO 대신 '은행+통신' 결합 제휴",
    "score": 3,
    "market": [

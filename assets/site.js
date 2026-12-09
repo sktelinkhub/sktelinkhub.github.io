@@ -31,8 +31,9 @@
   function markRead(root) {
     var R = readSet();
     $$('a[href*="articles/"]', root).forEach(function (a) {
-      var m = a.getAttribute('href').match(/articles\/([\w-]+)\.html/);
-      if (m && R[m[1]] && !a.closest('.drop')) a.classList.add('is-read');
+      if (a.protocol.indexOf('http') !== 0 || a.host !== location.host || a.closest('.drop,.share')) return;
+      var m = a.pathname.match(/\/articles\/([\w-]+)\.html$/);
+      if (m && R[m[1]]) a.classList.add('is-read');
     });
   }
   function addRead(id) { var a = lsGet(READ_K, []); if (a.indexOf(id) < 0) { a.push(id); if (a.length > 3000) a = a.slice(-3000); lsSet(READ_K, a); } }
@@ -214,8 +215,8 @@
     if (navigator.share && matchMedia('(pointer:coarse)').matches) $$('.sh-native').forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { navigator.share({ title: b.dataset.title, url: b.dataset.url }).catch(function () { }); }); });
     $$('.sh-copy').forEach(function (b) {
       b.addEventListener('click', function () {
-        var u = b.dataset.url, m = b.parentNode.querySelector('.sh-msg');
-        function done(ok) { m.textContent = ok ? '링크를 복사했습니다' : '복사하지 못했습니다. 주소창의 링크를 이용해 주세요'; clearTimeout(b._t); b._t = setTimeout(function () { m.textContent = ''; }, 2500); }
+        var u = b.dataset.text || b.dataset.url, m = b.parentNode.querySelector('.sh-msg');
+        function done(ok) { m.textContent = ok ? (b.dataset.text ? '제목과 링크를 복사했습니다' : '링크를 복사했습니다') : '복사하지 못했습니다. 주소창의 링크를 이용해 주세요'; clearTimeout(b._t); b._t = setTimeout(function () { m.textContent = ''; }, 2500); }
         function fallback() { var ok = false; try { var t = document.createElement('textarea'); t.value = u; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); ok = document.execCommand('copy'); t.remove(); } catch (e) { } done(ok); }
         if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { done(true); }, fallback); else fallback();
       });
@@ -289,7 +290,52 @@
     draw();
   }
 
+  /* ---------- 화면 모드(자동/밝게/어둡게) ---------- */
+  function themeToggle() {
+    var b = $('.top-theme'); if (!b) return;
+    var order = ['', 'light', 'dark'], label = { '': '자동', light: '밝게', dark: '어둡게' }, d = document.documentElement;
+    function cur() { return d.getAttribute('data-theme') || ''; }
+    function paint() { $('b', b).textContent = label[cur()]; b.title = '화면 모드: ' + label[cur()] + ' (누르면 바뀜)'; }
+    b.addEventListener('click', function () {
+      var n = order[(order.indexOf(cur()) + 1) % order.length];
+      if (n) d.setAttribute('data-theme', n); else d.removeAttribute('data-theme');
+      try { if (n) localStorage.setItem('ailink:theme', n); else localStorage.removeItem('ailink:theme'); } catch (e) { }
+      paint();
+    });
+    paint();
+  }
+
+  /* ---------- 맨 위로 ---------- */
+  function toTop() {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'to-top'; b.setAttribute('aria-label', '맨 위로'); b.title = '맨 위로';
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+    b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); var h = $('.logo'); if (h) h.focus({ preventScroll: true }); });
+    document.body.appendChild(b);
+    var tick = false;
+    function upd() { tick = false; b.classList.toggle('on', window.scrollY > window.innerHeight * 0.9); }
+    window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+    upd();
+  }
+
+  /* ---------- 기사 글자 크기(보통/크게) ---------- */
+  function fontSize() {
+    var act = $('article.post[data-aid]') && $('.post-head .pm-act'); if (!act) return;
+    var d = document.documentElement, g = document.createElement('div');
+    g.className = 'fs-grp'; g.setAttribute('role', 'group'); g.setAttribute('aria-label', '글자 크기');
+    g.innerHTML = '<span>글자</span><button type="button" data-fs="">보통</button><button type="button" data-fs="lg">크게</button>';
+    function paint() { var v = d.getAttribute('data-fs') || ''; $$('button', g).forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.fs === v); }); }
+    $$('button', g).forEach(function (x) {
+      x.addEventListener('click', function () {
+        if (x.dataset.fs) d.setAttribute('data-fs', 'lg'); else d.removeAttribute('data-fs');
+        try { if (x.dataset.fs) localStorage.setItem('ailink:fs', 'lg'); else localStorage.removeItem('ailink:fs'); } catch (e) { }
+        paint();
+      });
+    });
+    act.insertBefore(g, act.firstChild); paint();
+  }
+
   function init() {
+    themeToggle(); toTop(); fontSize();
     topbar(); headerSearch(); searchPage(); typeFilter(); pastIssue(); bizIssues(); bizLists(); share(); article(); bookmarks(); markRead(document);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

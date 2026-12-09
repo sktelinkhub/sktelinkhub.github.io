@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "travel_esim",
    "headline": "Zetexa, 은행·핀테크용 여행 eSIM API 공급…공항 라운지까지 결합",
    "score": 3,
    "market": [
@@ -60,6 +61,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "spectrum_policy",
    "headline": "EU, 2GHz 위성 대역 3분할 합의…D2D 사업자 재편 예고",
    "score": 3,
    "market": [
@@ -156,6 +158,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "plan_pricing",
    "headline": "KT, 온라인 전용 브랜드 '냅냅' 출시…5G 무제한 단일 요금·포인트 환급",
    "score": 4,
    "market": [
@@ -226,6 +229,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "eco_secure_sim",
    "headline": "IDEMIA, 판지 SIM 'APOCa' 아프리카 확산…MTN 가나 전량 전환",
    "score": 2,
    "market": [
@@ -307,6 +311,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "embedded_connectivity",
    "headline": "우크라이나 Uklon, 앱 안에 eSIM 통신 상품…탑승하면 데이터 적립",
    "score": 3,
    "market": [

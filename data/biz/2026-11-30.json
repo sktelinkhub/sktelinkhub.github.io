@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "travel_esim",
    "headline": "왓츠앱, 앱 내 여행 eSIM 판매 착수…Jio·Verizon 등 공급 제휴",
    "score": 4,
    "market": [
@@ -104,6 +105,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "inflight_maritime",
    "headline": "케이앤에스아이앤씨, 어업관리선 위성망 이중화 구축·4년 운영 수주",
    "score": 3,
    "market": [
@@ -185,6 +187,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "policy_wholesale",
    "headline": "통신3사 5G SA 시대 개막…알뜰폰 회선은 제공 대상서 빠져",
    "score": 3,
    "market": [
@@ -248,6 +251,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "inbound_transit",
    "headline": "신세계면세점, 외국인 전용 티머니 출시…교통카드에 쇼핑 혜택 결합",
    "score": 4,
    "market": [
@@ -318,6 +322,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "inbound_alliance",
    "headline": "LF, LG유플러스 '원더조이' 합류…아시아 통신사 연합 방한객 혜택 확대",
    "score": 3,
    "market": [

@@ -22,6 +22,29 @@ BIZ_THEMES = [
 ]
 THEME = {k: (t, s, i) for i, (k, t, s) in enumerate(BIZ_THEMES, 1)}
 
+# 세부 주제(topic). 각 분석의 "topic" 필드에 아래 코드 중 하나를 쓴다(scripts/topic_check.py 가 빈도를 점검).
+# travel_esim 은 모든 부문에서 쓸 수 있는 공통 주제이며, 사이트 전체 상한을 적용한다.
+TOPICS = {
+    "INTL_COMM": {"travel_esim": "여행 eSIM", "roaming": "로밍(5G SA·IoT·정산)", "a2p_rcs": "A2P 메시징·RCS",
+                  "wholesale_voice": "도매(Wholesale) 음성", "network_api": "네트워크 API(Open Gateway·CAMARA)",
+                  "cpaas": "CPaaS·옴니채널", "fraud": "통신 사기 방어(AIT·플래시콜·스캠)", "ipx_signaling": "IPX·시그널링"},
+    "SATELLITE": {"d2d_ntn": "위성 D2D·NTN", "leo_b2b": "위성 B2B·재판매·업종 패키지", "inflight_maritime": "항공·해상 연결",
+                  "satellite_iot": "위성 IoT", "multi_orbit": "멀티오빗(GEO·MEO·LEO)", "spectrum_policy": "주파수·제도",
+                  "in_orbit": "궤도 서비스·위성 인프라", "travel_esim": "여행 eSIM"},
+    "MVNO": {"value_added": "부가서비스·ARPU", "plan_pricing": "요금제·브랜드", "cross_industry": "이종 결합·신규 진입",
+             "mvne_platform": "MVNE·MVNA 플랫폼", "policy_wholesale": "정책·도매대가", "security_cx": "보안·고객 만족",
+             "ai_ops": "AI·제로터치 운영", "travel_esim": "여행 eSIM"},
+    "SMART_CARD": {"transit_ip_card": "캐릭터·IP 교통카드", "inbound_transit": "외국인·관광 교통카드 결합",
+                   "open_loop_payment": "오픈루프·탭 결제", "esim_rsp": "eSIM·iSIM·RSP(SGP.32 등)", "sim_identity": "SIM 인증·Mobile ID",
+                   "eco_secure_sim": "특수 SIM(친환경·보안·PQC)", "mobile_wallet": "모바일 지갑·결제", "travel_esim": "여행 eSIM"},
+    "EMERGING_OPPORTUNITY": {"embedded_connectivity": "비통신 플랫폼·기기 내장 통신", "telco_finance": "통신+금융",
+                             "satellite_vertical": "위성 신규 업종", "network_quality": "네트워크 품질 등급·슬라이싱",
+                             "inbound_alliance": "방한객 혜택 연합", "digital_identity": "디지털 신원·여행증명",
+                             "anti_scam": "사기 방지 서비스", "ai_service": "AI 신규 서비스", "travel_esim": "여행 eSIM"},
+}
+TOPIC_RULES = {"global_capped": {"travel_esim": {"window": 5, "max": 1}},  # 사이트 전체, 이번 호 포함 최근 5개 호 안에 최대 1건(중요도 5 예외)
+               "no_repeat": ["INTL_COMM"]}  # 직전 호와 같은 topic 연속 금지
+
 
 def stars(n):
     n = max(1, min(5, int(n or 3)))

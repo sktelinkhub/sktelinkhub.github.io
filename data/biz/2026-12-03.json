@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "travel_esim",
    "headline": "ANA·Vision, 마일리지 적립 여행 eSIM을 방일 외국인까지 확대",
    "score": 3,
    "market": [
@@ -81,6 +82,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "inflight_maritime",
    "headline": "진에어, 국내 LCC 첫 스타링크 무료 기내 와이파이 도입",
    "score": 3,
    "market": [
@@ -166,6 +168,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "open_loop_payment",
    "headline": "美 IndyGo, 은행카드 탭결제 도입…전용 교통카드와 같은 상한제",
    "score": 2,
    "market": [
@@ -230,6 +233,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "embedded_connectivity",
    "headline": "Meta, 5G 내장 AI 기기 '뮤즈 참' 판매…Verizon 1년 회선 결합",
    "score": 4,
    "market": [

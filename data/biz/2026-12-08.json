@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "travel_esim",
    "headline": "Holafly, 2031년 eSIM 17억 회선 전망…'출국 전 구매' 습관 확산",
    "score": 3,
    "market": [
@@ -70,6 +71,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "multi_orbit",
    "headline": "UAE Space42, Amazon Leo 자체 브랜드 판매…GEO+LEO 멀티오빗 구성",
    "score": 4,
    "market": [
@@ -153,6 +155,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "cross_industry",
    "headline": "다날, 스테이지파이브 플랫폼으로 '다날모바일' 알뜰폰 진입",
    "score": 3,
    "market": [

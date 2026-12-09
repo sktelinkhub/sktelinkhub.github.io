@@ -5,6 +5,7 @@
  "themes": [
   {
    "key": "INTL_COMM",
+   "topic": "a2p_rcs",
    "headline": "Infobip, 블프 주간 메시징 88억 건…RCS 571% 급증",
    "score": 3,
    "market": [
@@ -83,6 +84,7 @@
   },
   {
    "key": "SATELLITE",
+   "topic": "leo_b2b",
    "headline": "Iridium, 내셔널지오그래픽과 3년 제휴…오지 탐사대에 위성 무전 공급",
    "score": 2,
    "market": [
@@ -171,6 +173,7 @@
   },
   {
    "key": "MVNO",
+   "topic": "security_cx",
    "headline": "은행 알뜰폰, 만족도 상위권 굳혀…우리WON모바일 2반기 연속 1위",
    "score": 3,
    "market": [
@@ -270,6 +273,7 @@
   },
   {
    "key": "SMART_CARD",
+   "topic": "inbound_transit",
    "headline": "유통가, 외국인 교통카드에 쇼핑 혜택 결합 확산…동선 선점 경쟁",
    "score": 3,
    "market": [
@@ -360,6 +364,7 @@
   },
   {
    "key": "EMERGING_OPPORTUNITY",
+   "topic": "digital_identity",
    "headline": "EU, 여권 정보 담은 '디지털 여행증명' 합의…모바일 지갑 보관",
    "score": 3,
    "market": [
