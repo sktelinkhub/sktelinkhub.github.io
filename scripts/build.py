@@ -240,17 +240,17 @@ def number_cards(d, R, title="숫자로 보는 오늘"):
 
 
 def issue_picks_html(d, R=""):
-    """호 화면의 Today's Pick 부분(1위 크게 + 나머지 카드). assets/site.js 의 renderIssue 와 같은 마크업."""
+    """호 화면의 Today's Pick 부분: 왼쪽 1위 크게 + 오른쪽 2~5위 목록. assets/site.js 의 renderIssue 와 같은 마크업."""
     picks = [a for a in d["arts"] if a["pick"]]
     p1 = picks[0]
-    lead = f"""<a class="hero-main" id="pick-1" href="{R}articles/{p1['id']}.html" style="border-right:0;padding-right:0">
-<span class="kick"><span class="num big1">1</span>{E(tagline(p1))}</span>
+    hero = f"""<a class="hero-main" id="pick-1" href="{R}articles/{p1['id']}.html">
+<span class="kick"><span class="num big1">1</span>{E(p1['sec'])} · {E(p1['type'])}</span>
 <h2 class="t">{wbr(p1['title'])}</h2>
 <ul class="pts">{''.join(f'<li>{E(t)}</li>' for t in p1['points'])}</ul>
 <p class="why"><b>왜 중요한가</b>{E(p1['why'])}</p>
-<span class="meta">{md(p1['date'])} · 출처 {len(p1['sources'])}건 · <span class="u" style="color:var(--slate)">기사 보기 →</span></span></a>"""
-    rest = "".join(f"""<a class="pcard" id="pick-{a['pick']}" href="{R}articles/{a['id']}.html"><span class="pnum">{a['pick']}</span><span class="kick">{E(tagline(a))}</span><strong class="t">{E(a['title'])}</strong><span class="pw">{E(a['why'])}</span><span class="meta">{md(a['date'])} · <span class="u" style="color:var(--slate)">기사 보기 →</span></span></a>""" for a in picks[1:])
-    return f'<div class="letter-lead">{lead}</div><div class="pgrid">{rest}</div>' + number_cards(d, R)
+<span class="meta">{E(p1['region'])} · {md(p1['date'])} · 출처 {len(p1['sources'])}건</span></a>"""
+    side = "".join(f"""<li><a id="pick-{a['pick']}" href="{R}articles/{a['id']}.html"><span class="num">{a['pick']}</span><span><span class="kick">{E(a['sec'])} · {E(a['type'])}</span><strong class="t">{E(a['title'])}</strong><span class="meta">{E(a['region'])} · {md(a['date'])}</span></span></a></li>""" for a in picks[1:])
+    return f'<div class="hero">{hero}<ol class="side">{side}</ol></div>' + number_cards(d, R)
 
 
 def issue_secs_html(d, R=""):
