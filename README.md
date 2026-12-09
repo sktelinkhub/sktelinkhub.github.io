@@ -73,6 +73,6 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 - 기회 보드: `biz/opportunities.html` = 기회 테마 보드(월간 변화 → 확인된 흐름 → 관찰 중 → 약화 → 묶이지 않은 시그널). 설계·판정 기준·파일 형식은 `docs/opportunity-themes.md`. 데이터는 `data/meta/themes.json`(주 1회 판정 작업이 갱신).
   - 기사별 상태·담당자·메모·우선순위·다음 확인일은 Notion "사업 인텔리전스 아카이브"에서 관리하고, 사업 인텔리전스 작업이 매일 `data/meta/opps.json`으로 내려받아 근거 시그널 옆에 표시한다: `{"updated", "items": {"기사ID": {"status", "owner", "memo", "priority", "next", "notion"}}}`.
 - 페이지: `biz/index.html`(최신 호+지난 호, 특정 호는 `biz/index.html?date=YYYY-MM-DD`; 호별 페이지는 만들지 않음), `biz/<intl|satellite|mvno|smartcard|emerging>.html`, `biz/players.html`(검색·부문·국가 필터·정렬).
-- 사업자 별칭: `data/meta/player_alias.json` = {"aliases": {"다른 표기": "대표 표기"}, "slugs": {"대표 표기": "주소-슬러그"}}. 같은 사업자를 하나로 묶고 페이지 주소를 지정한다. 바뀐 옛 주소는 404.html이 새 주소로 이동시킨다. 홈에 최신 호 블록, 검색에 포함.
+- 사업자 별칭: `data/meta/player_alias.json` = {"aliases": {"다른 표기": "대표 표기"}, "slugs": {"대표 표기": "주소-슬러그"}}. 같은 사업자를 하나로 묶고 페이지 주소를 지정한다. 바뀐 옛 주소는 404.html이 새 주소로 이동시킨다. 한글 등 영문이 아닌 이름의 사업자가 새로 등장하면 slugs에 읽을 수 있는 영문 주소(소문자·하이픈, 공식 영문명 기준, 확인 안 되면 한글 발음)를 추가한다(추가하지 않으면 p-해시 주소가 된다). 홈에 최신 호 블록, 검색에 포함.
 - 현황판 흐름 분석: `data/meta/biz_trend.json` = {"updated": "YYYY-MM-DD", "basis": "분석 기준 설명", "periods": {"15": {"ALL": [...], "INTL_COMM": [...], ...}, "30": {...}, "90": {...}}} — 기간·탭별 2~3문장 bullet. 숫자 카드·그래프는 사이트가 data/biz 에서 자동 집계.
 - 메일: `templates/mail_biz.html` → `mail/biz-latest.json` (type "biz", id "biz-YYYY-MM-DD").
