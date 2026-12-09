@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": {
   "2026-11-30-55": {
    "status": "검토 필요",
@@ -241,22 +241,6 @@
    "next": "",
    "notion": "https://app.notion.com/p/42b1d8490b57811d8c8dd3929c9e21ca"
   },
-  "2026-12-04-51": {
-   "status": "검토 필요",
-   "owner": "",
-   "memo": "",
-   "priority": "",
-   "next": "",
-   "notion": "https://app.notion.com/p/42b1d8490b5781659ba5da7c4793f5d6"
-  },
-  "2026-12-04-54": {
-   "status": "검토 필요",
-   "owner": "",
-   "memo": "",
-   "priority": "",
-   "next": "",
-   "notion": "https://app.notion.com/p/42b1d8490b57817e9b9df503e3d6825e"
-  },
   "2026-12-04-55": {
    "status": "검토 필요",
    "owner": "",
@@ -272,6 +256,22 @@
    "priority": "",
    "next": "",
    "notion": "https://app.notion.com/p/42b1d8490b5781ff9f98e6348d67cf17"
+  },
+  "2026-12-04-51": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/42b1d8490b5781659ba5da7c4793f5d6"
+  },
+  "2026-12-04-54": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/42b1d8490b57817e9b9df503e3d6825e"
   },
   "2026-12-07-52": {
    "status": "검토 필요",
@@ -328,6 +328,46 @@
    "priority": "",
    "next": "",
    "notion": "https://app.notion.com/p/42f1d8490b5781e29eb6caa6d544f8d0"
+  },
+  "2026-12-09-53": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/4301d8490b5781448cfcc8b2285ae88d"
+  },
+  "2026-12-09-55": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/4301d8490b5781e68d9ae530a3dad4a9"
+  },
+  "2026-12-09-52": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/4301d8490b578116a137c6a1c88f9b0c"
+  },
+  "2026-12-09-51": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/4301d8490b578120b0b8f1c3216023e0"
+  },
+  "2026-12-09-54": {
+   "status": "검토 필요",
+   "owner": "",
+   "memo": "",
+   "priority": "",
+   "next": "",
+   "notion": "https://app.notion.com/p/4301d8490b57815792dfdf1738bf7785"
   }
  }
 }

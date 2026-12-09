@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-10",
+ "issue": 9,
+ "range": "2026.12.09 ~ 12.10",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "network_api",
+   "headline": "루마니아 Orange·Vodafone, SMS 인증 대체 번호확인 API 공동 출시",
+   "score": 3,
+   "market": [
+    "루마니아의 Orange와 Vodafone이 12월 9일 GSMA Open Gateway 체계에서 휴대폰 번호를 통신망으로 바로 확인하는 네트워크 API 'Number Verification 2'를 공동으로 출시했습니다. 기업은 이용자가 입력한 번호가 실제 접속 중인 회선의 번호와 일치하는지를 통신사 망에서 확인할 수 있어, 회원 가입·로그인·계정 복구·고액 거래 전 본인 확인 과정에서 SMS 일회용 인증번호(OTP)를 받아 입력하는 절차를 없앨 수 있습니다.",
+    "이 API는 리눅스재단의 CAMARA 표준을 따르며 모바일 데이터뿐 아니라 와이파이 환경에서도 동작합니다. 경쟁 관계인 두 통신사가 같은 규격으로 함께 내놓았다는 점에서 기업 개발자가 한 번의 연동으로 시장 대부분의 회선을 확인할 수 있는 구조가 만들어졌습니다. Orange는 이미 프랑스·스페인·폴란드에서 네트워크 API를 상용 판매하고 있으며, 두 회사는 수요에 따라 API를 더 늘릴 계획이라고 밝혔습니다. 가격과 이용 기업 수는 공개되지 않았습니다."
+   ],
+   "implications": [
+    "번호 확인이 SMS OTP에서 통신망 API로 옮겨 가면, 국제 A2P 인증 문자 물량은 장기적으로 줄어드는 대신 '망 기반 신뢰 확인'이라는 새 과금 상품이 생깁니다. 인증 문자 사업자는 문자와 API를 함께 파는 쪽으로 사업 구조를 바꿀 필요가 있습니다.",
+    "경쟁 통신사들이 같은 CAMARA 규격으로 공동 출시하고, Aduna 같은 집계 사업자가 여러 나라 통신사 API를 묶어 파는 흐름이 굳어지고 있습니다. 개별 통신사보다 여러 망을 한 번에 연결해 주는 중개 역할의 가치가 커지는 구조입니다.",
+    "SK텔링크는 국내외 금융·플랫폼 기업을 대상으로 해외 통신사 번호확인·SIM 교체 확인 API를 국제 문자 인증과 묶어 재판매하는 모델을 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Vodafone",
+     "what": "2026년 7월 13일 SMS 인증번호 없이 망에서 번호를 확인하는 Number Verify 2.0을 독일·네덜란드·영국에서 먼저 출시하고 전 세계로 넓혀 가겠다고 밝혔습니다. 은행·유통·소셜미디어 기업이 주요 대상입니다.",
+     "name": "Vodafone",
+     "url": "https://www.vodafone.com/news/newsroom/technology/vodafone-begins-global-rollout-of-number-verify-to-strengthen-protection-against-online-fraud"
+    },
+    {
+     "who": "Aduna·AT&T·T-Mobile·Verizon",
+     "what": "네트워크 API 집계 사업자 Aduna는 미국 3대 통신사와 함께 고객정보 대조(KYC)·단말 교체 확인 API를 2026년 4분기에 내놓고, 착신전환 확인 API도 준비한다고 밝혔습니다.",
+     "name": "Telco Magazine",
+     "url": "https://telcomagazine.com/news/aduna-unveils-us-fraud-apis-with-at-t-and-verizon"
+    },
+    {
+     "who": "Smart Communications·Globe Telecom·DITO Telecommunity",
+     "what": "필리핀 3사는 GSMA 디지털 네이션 서밋(2026년 11월)에서 SIM 교체·단말 위치·로밍 여부 확인 API를 Open Gateway로 제공하기로 하고, PLDT·Smart는 OTP 없는 인증 등 'SmartSafe' 상품군을 소개했습니다.",
+     "name": "Gadget Pilipinas",
+     "url": "https://www.gadgetpilipinas.net/2026/12/gsma-digital-nation-summit/"
+    }
+   ],
+   "opportunity": "해외 번호확인 API와 국제 인증문자 결합 판매",
+   "opp_detail": {
+    "target": "국제전화(국제 A2P 문자·인증 사업)",
+    "partner": "Aduna 등 네트워크 API 집계 사업자, 해외 통신사, 해외 이용자를 둔 국내 금융·핀테크·플랫폼 기업",
+    "model": "해외 통신사의 번호확인·SIM 교체 확인 API를 도매로 받아 국제 인증 문자와 한 계약으로 재판매하고, API 호출당 과금과 문자 대체 수수료를 함께 받는 구조",
+    "next": "현재 국제 인증 문자 물량이 많은 국가와 해당 국가 통신사의 CAMARA API 상용 현황을 대조해 우선 연동 대상 국가를 추립니다."
+   },
+   "players": [
+    {
+     "name": "Orange",
+     "role": "주체",
+     "country": "루마니아"
+    },
+    {
+     "name": "Vodafone",
+     "role": "주체",
+     "country": "루마니아"
+    },
+    {
+     "name": "Aduna",
+     "role": "사례",
+     "country": "유럽"
+    },
+    {
+     "name": "AT&T",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Smart Communications",
+     "role": "사례",
+     "country": "필리핀"
+    },
+    {
+     "name": "Globe Telecom",
+     "role": "사례",
+     "country": "필리핀"
+    },
+    {
+     "name": "DITO Telecommunity",
+     "role": "사례",
+     "country": "필리핀"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Economica.net",
+     "url": "https://www.economica.net/orange-si-vodafone-schimba-modul-in-care-sunt-verificate-numerele-de-telefon-in-romania-la-autentificarea-in-aplicatii_1003327.html"
+    },
+    {
+     "name": "Telco Magazine",
+     "url": "https://telcomagazine.com/news/vodafone-number-verify-2-0-is-live-in-three-european-markets"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Airtel Africa·Cisco, 14개국 IoT 연결 관리 제휴",
+     "name": "TechAfrica News",
+     "url": "https://techafricanews.com/2026/12/09/airtel-africa-cisco-expand-iot-connectivity-14-markets",
+     "note": "한 나라용으로 만든 IoT 기기를 아프리카 14개국에서 별도 계약 없이 개통·관리하는 국경 간 IoT 연결 서비스(5개국 먼저 출시)."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "d2d_ntn",
+   "headline": "Space42·Viasat 합작 Equatys 출범…D2D 위성 160기 26억달러 발주",
+   "score": 4,
+   "market": [
+    "UAE Space42와 미국 Viasat이 위성-휴대폰 직접통신(D2D) 합작사 Equatys를 12월 9일 아일랜드에 정식 설립하고, Viasat에 첫 위성 160기와 지상망 구축을 최대 26억 달러에 맡기는 계약을 체결했습니다. 두 회사는 각각 2억 달러를 출자했으며, 상용 서비스는 2029년 말까지 시작한다는 목표입니다.",
+    "Equatys는 위성과 지상 설비를 여러 통신사와 주파수 사업자가 함께 쓰는 '위성 타워회사' 모델을 내세웠습니다. 통신사는 자신의 주파수 면허와 고객, 요금 관계를 그대로 유지하면서 위성망을 빌려 쓰는 방식이며, 전 세계적으로 조정된 100MHz 이상의 위성이동통신(MSS) 주파수를 바탕으로 합니다. 두 창립사는 이미 400곳이 넘는 이동통신사와 상업 계약을 맺고 있다고 밝혔습니다. 자체 고객을 직접 모으는 Starlink, 통신사별 제휴로 확장하는 AST SpaceMobile과 달리 공용 인프라를 표방해 D2D 시장의 세 번째 사업 모델이 등장한 셈입니다."
+   ],
+   "implications": [
+    "D2D 경쟁이 '누가 가입자를 갖느냐'에서 '누가 공용 위성 인프라를 빌려주느냐'로 갈라지고 있습니다. 통신사가 고객을 유지한 채 위성 용량만 빌리는 구조는 자체 망이 작은 사업자에게도 진입 문을 넓힐 수 있습니다.",
+    "다만 상용 서비스가 2029년 말로 잡혀 있어 그 사이 시장은 Starlink·AST SpaceMobile 같은 선발 사업자가 통신사 제휴로 먼저 채우게 됩니다. 후발 사업자는 주파수와 기존 통신사 관계를 무기로 장기 계약을 확보하려 할 것입니다.",
+    "SK텔링크는 위성 재판매·해상 사업과 알뜰폰·로밍 사업을 함께 가진 만큼, 공용 D2D 인프라가 열릴 때 도매로 이용할 수 있는 조건과 시점을 미리 파악해 둘 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Airtel Africa·Starlink",
+     "what": "Airtel Africa는 2025년 12월 SpaceX와 계약해 2026년부터 아프리카 14개국에서 Starlink 위성-휴대폰 직접통신을 단계적으로 제공하기로 했습니다. 앞서 기지국 백홀에도 Starlink를 쓰기로 했습니다.",
+     "name": "Ecofin Agency",
+     "url": "https://www.ecofinagency.com/news-digital/1712-51483-airtel-africa-partners-with-spacex-to-roll-out-starlink-direct-to-cell"
+    },
+    {
+     "who": "Verizon·AST SpaceMobile",
+     "what": "Verizon은 2025년 10월 자사 850MHz 저대역 주파수를 활용해 2026년부터 미국 본토의 커버리지 공백 지역에 AST SpaceMobile의 위성 직접통신을 상용 제공하는 계약을 맺었습니다.",
+     "name": "TeckNexus",
+     "url": "https://tecknexus.com/verizon-and-ast-spacemobile-direct-to-cell-deal-for-2026/"
+    },
+    {
+     "who": "Elveo Mobile·SES",
+     "what": "Lynk Global과 Omnispace가 합병해 2026년 8월 출범한 Elveo Mobile은 60여 개국 50여 개 통신·유통사와 상용 계약을 두고 있으며, SES가 투자와 위성·지상 인프라를 지원합니다.",
+     "name": "TelecomTV",
+     "url": "https://www.telecomtv.com/content/access-evolution/lynk-and-omnispace-complete-merger-to-launch-d2d-satellite-challenger-56092/"
+    }
+   ],
+   "opportunity": "공용 D2D 위성망 도매 이용 선제 검토",
+   "opp_detail": {
+    "target": "위성(위성통신 재판매·해상) 및 알뜰폰·로밍",
+    "partner": "Equatys 등 공용 D2D 인프라 사업자, D2D 주파수를 가진 위성사업자, 국내 망 제공 통신사",
+    "model": "공용 D2D 위성 용량을 도매로 받아 해상·재난·오지 고객용 위성 문자·데이터 부가상품이나 해외 로밍 부가상품으로 묶어 파는 구조",
+    "next": "Equatys·Elveo·AST SpaceMobile의 통신사 대상 도매 조건과 국내 주파수·인가 요건을 정리한 비교표를 만듭니다."
+   },
+   "players": [
+    {
+     "name": "Space42",
+     "role": "주체",
+     "country": "UAE"
+    },
+    {
+     "name": "Viasat",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Equatys",
+     "role": "주체",
+     "country": "아일랜드"
+    },
+    {
+     "name": "Airtel Africa",
+     "role": "사례",
+     "country": "아프리카"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "AST SpaceMobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Elveo Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "SES",
+     "role": "사례",
+     "country": "유럽"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Light Reading",
+     "url": "https://lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029"
+    },
+    {
+     "name": "Space Intel Report",
+     "url": "https://www.spaceintelreport.com/viasat-space42-equatys-d2d-jv-incorporates-in-ireland-awards-viasat-a-160-satellite-contract-aims-for-end-2029-service-start/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Paratus·Roke, 우간다에 Starlink 기반 기관용 접속 서비스 출시",
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/news/telecom-news-texmin-iti-ericsson-etisalat-uae-paratus-roke-starlink-129053",
+     "note": "의료·교육기관 등을 겨냥해 할인 요금·현지 청구·설치 지원을 묶은 Starlink 재판매 상품(12월 8일)."
+    },
+    {
+     "title": "독일 Condor 항공, SES 멀티오빗 기내 연결 도입",
+     "name": "Light Reading",
+     "url": "https://www.lightreading.com/virtualization/eurobites-nokia-tests-digital-twin-tech-with-sk-telecom-nvidia",
+     "note": "A320·A321·A330 기단에 GEO·LEO를 함께 쓰는 SES 전자식 안테나를 순차 장착."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "topic": "plan_pricing",
+   "headline": "日 NEXT, 3사 망 자동 선택 5G 모바일 와이파이 'WiMOTTA' 출시",
+   "score": 2,
+   "market": [
+    "일본의 NEXT가 12월 9일 NTT도코모·KDDI(au)·소프트뱅크 3사 망을 클라우드 SIM으로 자동 선택하는 5G 모바일 와이파이 서비스 'WiMOTTA'를 출시했습니다. 단말기(26,400엔)를 빌리지 않고 사서 쓰는 방식이며, 월 4,950엔에 국내 데이터 400GB를 주고 약정 기간과 해지 위약금이 없습니다.",
+    "출시 기념으로 단말과 회선을 함께 가입하면 24개월간 월 3,850엔으로 낮춰 주고, 해외 지원 국가에서는 앱으로 데이터를 충전해 같은 단말을 쓸 수 있습니다. 한 회사 망에 묶이지 않는 커버리지와 무약정 조건을 앞세워 동영상 시청·화상회의 이용자와 집 유선 인터넷 대체 수요를 겨냥했습니다. 일본에서는 비슷한 3사 대응·해외 겸용 라우터 상품이 잇따르고 있어, 데이터 전용 재판매 시장에서 '여러 망 묶음+해외 사용'이 표준 구성으로 자리 잡는 흐름입니다."
+   ],
+   "implications": [
+    "데이터 전용 재판매 사업자가 특정 통신사 대신 여러 망을 자동으로 골라 쓰는 클라우드 SIM으로 커버리지 약점을 메우고 있습니다. 망 품질 차이를 상품 경쟁력으로 바꾸는 방식입니다.",
+    "국내 데이터와 해외 데이터 충전을 한 단말·한 앱에 묶어, 출국 때마다 따로 사던 해외 데이터 수요를 기존 고객 안에서 흡수하려는 결합 방식이 늘고 있습니다.",
+    "SK텔링크는 알뜰폰 데이터 요금제와 해외 로밍 데이터를 한 기기나 한 가입으로 이어 쓰게 하는 상품 구성을 검토해 볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Kaus Media",
+     "what": "'리차지 모바일' 브랜드로 2026년 11월 도코모·au·UQ mobile·소프트뱅크 망과 해외 106개국을 지원하는 5G 라우터 M5를 내놓았으며, 월 기본료 없이 필요한 만큼 데이터를 충전하는 구매형 모델입니다.",
+     "name": "PR TIMES",
+     "url": "https://prtimes.jp/main/html/rd/p/000000042.000109431.html"
+    },
+    {
+     "who": "Pelephone",
+     "what": "이스라엘 Pelephone은 2026년 12월 8일 국내 데이터와 함께 매달 해외 로밍 데이터 2~3GB를 기본 포함하고 3년간 요금을 고정하는 5G 요금제를 내놓고, 왓츠앱 AI 비서로 로밍 상품 구매도 지원한다고 밝혔습니다.",
+     "name": "The Jerusalem Post",
+     "url": "https://jpost.com/business-and-innovation/tech-and-start-ups/article-917501"
+    }
+   ],
+   "opportunity": "국내 데이터+해외 로밍 한 기기 결합 상품",
+   "opp_detail": {
+    "target": "알뜰폰 및 로밍·eSIM",
+    "partner": "멀티망·클라우드 SIM 라우터 제조사, 해외 데이터 도매 공급사, 온라인 판매 채널",
+    "model": "알뜰폰 데이터 회선과 해외 데이터 충전을 한 단말·한 앱으로 제공하고, 국내 월 요금과 해외 사용분 충전 수익을 함께 얻는 구조",
+    "next": "국내 알뜰폰 망 정책상 멀티망 단말·클라우드 SIM 판매가 가능한지와 해외 데이터 공급 단가를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "NEXT",
+     "role": "주체",
+     "country": "일본"
+    },
+    {
+     "name": "Kaus Media",
+     "role": "사례",
+     "country": "일본"
+    },
+    {
+     "name": "Pelephone",
+     "role": "사례",
+     "country": "이스라엘"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "url": "https://prtimes.jp/main/html/rd/p/000000123.000030879.html"
+    }
+   ],
+   "refs": [
+    {
+     "title": "슬로바키아 Tesco Mobile, 앱 전용 '디지털 가격'으로 데이터 할인",
+     "name": "Telecompaper",
+     "url": "https://telecompaper.com/news/tesco-mobile-sk-offers-data-bonus-on-app--1591374",
+     "note": "유통사 Tesco와 O2 합작 MVNO가 앱에서 사면 20GB 데이터를 11유로 대신 10유로에 판매."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "ai_service",
+   "headline": "AgentPhone, AI 에이전트 전용 전화번호 서비스로 450만달러 유치",
+   "score": 3,
+   "market": [
+    "미국 스타트업 AgentPhone이 12월 9일 AI 에이전트가 사람 없이 스스로 전화번호를 발급받아 문자·RCS·iMessage·왓츠앱·음성통화를 쓰게 해 주는 서비스로 450만 달러(시드)를 유치했다고 밝혔습니다. Y Combinator 출신으로 Robinhood Ventures 등이 투자했습니다.",
+    "개발자는 웹 API 하나와 웹훅 하나로 연동하고, 에이전트가 직접 가입 절차를 밟습니다. 4월 서비스 시작 후 하루 100만 건이 넘는 통화·문자가 오가고 있으며, 고객 약 7,500곳 중 25% 정도가 유료이고 매출은 최근 6개월간 매달 두 배 이상 늘었다고 합니다. 요금은 메시지·통화 분당 종량제이며, 현재 미국·캐나다·영국에서 제공하고 내년에는 직접 통신사업자가 되는 것을 목표로 하고 있습니다. 기존 문자·음성 사업자의 사람 중심 가입·규제 절차가 AI 에이전트에 맞지 않는다는 점을 파고든 사업입니다."
+   ],
+   "implications": [
+    "전화번호·문자·음성의 새 수요자로 'AI 에이전트'가 등장하면서, 사람이 아닌 소프트웨어가 가입하고 번호를 쓰는 시장이 생기고 있습니다. Telnyx 등 기존 통신 API 사업자도 에이전트 자동 가입을 지원하며 같은 수요를 잡으려 하고 있습니다.",
+    "에이전트 통화·문자가 늘어날수록 발신자 확인과 스팸·사기 방지 요구도 함께 커집니다. 번호 공급과 신뢰 확인을 묶은 사업자가 유리해질 수 있습니다.",
+    "SK텔링크는 AI 에이전트 플랫폼을 대상으로 국제 음성·문자 착신과 번호 공급을 도매로 제공하는 모델을 살펴볼 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Telnyx",
+     "what": "2026년 6월 AI 에이전트가 사람 도움 없이 자체 메일함으로 인증하고 API 키를 만들어 체험 계정에 가입할 수 있는 기능을 내놓았습니다. 음성·문자·번호·추론을 에이전트용으로 묶어 제공한다는 전략입니다.",
+     "name": "Telnyx",
+     "url": "https://telnyx.com/release-notes/agent-inbox-autonomous-signup"
+    },
+    {
+     "who": "Pelephone",
+     "what": "이스라엘 Pelephone은 2026년 12월 8일 요금 조회·단말 비교·로밍 상품 구매를 돕는 무료 AI 비서를 몇 주 안에 왓츠앱에 내놓겠다고 밝혔습니다.",
+     "name": "The Jerusalem Post",
+     "url": "https://jpost.com/business-and-innovation/tech-and-start-ups/article-917501"
+    }
+   ],
+   "opportunity": "AI 에이전트용 번호·국제 음성·문자 도매",
+   "opp_detail": {
+    "target": "국제전화(국제 음성·A2P 문자)",
+    "partner": "AI 에이전트 통신 플랫폼(AgentPhone·Telnyx 유형), 음성 AI 개발사, 국내 AI 서비스 기업",
+    "model": "에이전트 플랫폼에 국제 음성 착신·문자 발송 경로와 번호를 API로 도매 공급하고, 분당·건당 종량 수익을 얻는 구조",
+    "next": "국내 번호를 AI 에이전트에 부여할 때의 본인확인·발신번호 규제 요건과 해외 플랫폼의 한국 착신 수요를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "AgentPhone",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Telnyx",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Pelephone",
+     "role": "사례",
+     "country": "이스라엘"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
