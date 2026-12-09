@@ -16,12 +16,15 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
   - `index.html` 홈, `search.html` + `search-index.json` 검색
   - `sectors/<slug>.html` 분야 페이지 10개
   - `articles/<YYYY-MM-DD>-p1..p5.html` Today's Pick 기사, `articles/<YYYY-MM-DD>-01..NN.html` 분야별 소식 기사
-  - `YYYY-MM-DD.html` 호별 Daily Letter
-  - `letters.html` 지난 호 목록
+  - 호별 페이지(`YYYY-MM-DD.html`)는 만들지 않는다. 최신 호 = `index.html`(Today's Pick·숫자·분야별 소식 전체), 지난 호 = `index.html?date=YYYY-MM-DD`(`assets/site.js`가 `data/YYYY-MM-DD.json`을 읽어 그림). 메일의 "이번 호 전체 보기"도 이 주소를 쓴다.
+  - `404.html`: 옛 주소 `/YYYY-MM-DD.html` → `/index.html?date=…`, `/biz/YYYY-MM-DD.html` → `/biz/index.html?date=…` 로 자동 이동(이미 보낸 메일 링크 보호)
+  - `letters.html` 지난 호 목록, `bookmarks.html` 북마크(브라우저 localStorage)
+  - `search-index.json`: 가벼운 필드만(id, t 제목, s 분야, y 유형, d 날짜, r 지역, m 요약 한 줄, p 사업자). 본문은 넣지 않는다.
+  - `data/meta/site.json`: 빌드가 latest·issues·biz 키를 갱신(hit_url·kakao_key 설정은 유지). 상단 바 "최신 제N호"는 site.js가 이 파일로 그리므로 기사 페이지는 새 호가 나와도 다시 쓰이지 않는다.
   - `monthly/index.html` 월간 리뷰 목록 (`monthly/YYYY-MM.html`은 월간 작업이 직접 작성, 스타일은 `assets/site.css` 사용)
     - 월간 페이지 구성: 이달의 핵심 5가지(#core) → Insight Report ①②(#insight-1, #insight-2) → 다음 달 주목할 일정 달력(#next) → 참고 출처(#sources). 분야별 리뷰·규제 동향 섹션은 두지 않는다.
     - 다음 달 일정 달력은 `scripts/monthly_cal.py`의 `cal_html(year, month, events, more)`로 만든다. events = {일: [(짧은 일정명, 출처 URL), ...]}, more = [("12월 초"·"연말"처럼 날짜 미정 표기, 일정명, 출처 URL, 출처 도메인), ...]. 스타일은 site.css의 `.mr-cal`(모바일에서는 일정 있는 날만 목록으로 표시).
-- `assets/site.css` 공통 스타일, `assets/sktelink-logo.png` CI
+- `assets/site.css` 공통 스타일, `assets/site.js` 공통 스크립트(페이지에 인라인 스크립트를 넣지 않는다: 검색·필터·지난 호·공유·유용해요·조회·북마크·읽음 표시), `assets/sktelink-logo.png` CI
 
 ## 발행 절차
 1. `data/`에 새 JSON 추가
@@ -69,6 +72,7 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 - 사업자: `biz/players.html`(목록), `biz/players/<slug>.html`(사업자별 타임라인). 사례의 사업자명은 자동 링크.
 - 기회 보드: `biz/opportunities.html` = 기회 테마 보드(월간 변화 → 확인된 흐름 → 관찰 중 → 약화 → 묶이지 않은 시그널). 설계·판정 기준·파일 형식은 `docs/opportunity-themes.md`. 데이터는 `data/meta/themes.json`(주 1회 판정 작업이 갱신).
   - 기사별 상태·담당자·메모·우선순위·다음 확인일은 Notion "사업 인텔리전스 아카이브"에서 관리하고, 사업 인텔리전스 작업이 매일 `data/meta/opps.json`으로 내려받아 근거 시그널 옆에 표시한다: `{"updated", "items": {"기사ID": {"status", "owner", "memo", "priority", "next", "notion"}}}`.
-- 페이지: `biz/index.html`(최신 호+지난 호), `biz/YYYY-MM-DD.html`, `biz/<intl|satellite|mvno|smartcard|emerging>.html`. 홈에 최신 호 블록, 검색에 포함.
+- 페이지: `biz/index.html`(최신 호+지난 호, 특정 호는 `biz/index.html?date=YYYY-MM-DD`; 호별 페이지는 만들지 않음), `biz/<intl|satellite|mvno|smartcard|emerging>.html`, `biz/players.html`(검색·부문·국가 필터·정렬).
+- 사업자 별칭: `data/meta/player_alias.json` = {"aliases": {"다른 표기": "대표 표기"}, "slugs": {"대표 표기": "주소-슬러그"}}. 같은 사업자를 하나로 묶고 페이지 주소를 지정한다. 바뀐 옛 주소는 404.html이 새 주소로 이동시킨다. 홈에 최신 호 블록, 검색에 포함.
 - 현황판 흐름 분석: `data/meta/biz_trend.json` = {"updated": "YYYY-MM-DD", "basis": "분석 기준 설명", "periods": {"15": {"ALL": [...], "INTL_COMM": [...], ...}, "30": {...}, "90": {...}}} — 기간·탭별 2~3문장 bullet. 숫자 카드·그래프는 사이트가 data/biz 에서 자동 집계.
 - 메일: `templates/mail_biz.html` → `mail/biz-latest.json` (type "biz", id "biz-YYYY-MM-DD").
