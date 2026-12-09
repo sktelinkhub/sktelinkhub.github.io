@@ -33,7 +33,7 @@
   function markRead(root) {
     var R = readSet();
     $$('a[href*="articles/"]', root).forEach(function (a) {
-      if (a.protocol.indexOf('http') !== 0 || a.host !== location.host || a.closest('.drop,.share')) return;
+      if (a.protocol.indexOf('http') !== 0 || a.host !== location.host || a.closest('.drop,.share') || a.matches('.hero-main,.pcard,.ncard,.monthly')) return;  // 큰 카드는 읽음 표시 제외
       var m = a.pathname.match(/\/articles\/(?:\d{4}\/\d{2}\/)?([\w-]+)\.html$/);  // 새 경로·옛 경로 모두
       if (m && R[m[1]]) a.classList.add('is-read');
     });
