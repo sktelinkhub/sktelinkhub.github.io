@@ -336,7 +336,17 @@
     act.insertBefore(g, act.firstChild); paint();
   }
 
+  /* ---------- 접힘 상태 기억 (details[data-remember]) ---------- */
+  function rememberDetails() {
+    $$('details[data-remember]').forEach(function (d) {
+      var k = 'ailink:fold:' + d.getAttribute('data-remember');
+      try { if (localStorage.getItem(k) === '1') d.open = false; } catch (e) { }
+      d.addEventListener('toggle', function () { try { if (d.open) localStorage.removeItem(k); else localStorage.setItem(k, '1'); } catch (e) { } });
+    });
+  }
+
   function init() {
+    rememberDetails();
     themeToggle(); toTop(); fontSize();
     topbar(); headerSearch(); searchPage(); typeFilter(); pastIssue(); bizIssues(); bizLists(); share(); article(); bookmarks(); markRead(document);
   }
