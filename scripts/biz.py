@@ -409,6 +409,15 @@ def hyp_url(hid):
     return f"biz/hypotheses/{hid}.html"
 
 
+def _rel_line(h):
+    """카드의 '우리 사업' 한 줄: 기존 사업 / 미보유 분야 + 관련 사업."""
+    fit, biz = h.get("fit", ""), "·".join(h.get("biz") or [])
+    if not fit:
+        return ""
+    txt = f"{fit} · {biz}" if fit == "기존 사업" else f"{fit} · 영향: {biz}"
+    return f'<p class="hv-rel hv-rel-{"own" if fit == "기존 사업" else "new"}"><b>우리 사업</b> {E(txt)}</p>'
+
+
 def hcard(h, sigs, O, R):
     """기회 보드의 요약 카드. 상세는 가설별 보고서 페이지(biz/hypotheses/<id>.html)."""
     v, cls = _verdict(h)
@@ -419,10 +428,9 @@ def hcard(h, sigs, O, R):
     body = ""
     if h.get("reason"):
         body += f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p>'
-    if nx.get("action"):
-        body += f'<p class="hv-act"><b>첫 액션</b> {E(nx["action"])}</p>'
-    if not body and h.get("why"):
-        body = f'<p class="th-sum">{E(h["why"])}</p>'
+    if not body and (h.get("why") or h.get("impact")):
+        body = f'<p class="th-sum">{E(h.get("why") or h.get("impact"))}</p>'
+    body += _rel_line(h)
     if mk:
         foot = f'시장 검증: 실제 사례 {len(mk.get("cases") or [])} · 반대 근거 {len(mk.get("counter") or [])} · 규모 {len(mk.get("size") or [])}'
     else:
@@ -448,14 +456,22 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
     def dt(d):
         return E(d.replace("-", ".")) if d else ""
     secs = []
-    if h.get("reason") or h.get("why"):
+    if h.get("reason"):
         secs.append('<section class="hr-sec"><h2>판정 요약</h2>'
-                    + (f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p>' if h.get("reason") else "")
-                    + (f'<p><b class="hr-k">우리에게 의미</b> {E(h["why"])}</p>' if h.get("why") else "") + "</section>")
-    if nx.get("action") or nx.get("question"):
-        secs.append('<section class="hr-sec"><h2>다음 액션</h2><dl class="hv-next">'
-                    + (f'<dt>첫 액션</dt><dd>{E(nx["action"])}</dd>' if nx.get("action") else "")
-                    + (f'<dt>확인할 질문</dt><dd>{E(nx["question"])}</dd>' if nx.get("question") else "") + "</dl></section>")
+                    f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p></section>')
+    fit = h.get("fit", "")
+    rel = ""
+    if fit:
+        rel += f'<dt>구분</dt><dd><span class="hv-fit hv-fit-{"own" if fit == "기존 사업" else "new"}">{E(fit)}</span> {E("·".join(h.get("biz") or []))}</dd>'
+    if fit == "미보유 분야":
+        rel += (f'<dt>기존 사업 영향</dt><dd>{E(h["impact"])}</dd>' if h.get("impact") else "")
+        rel += (f'<dt>신규 진입 검토</dt><dd>{E(h["entry"])}</dd>' if h.get("entry") else "")
+    elif h.get("why"):
+        rel += f'<dt>검증할 흐름 변화</dt><dd>{E(h["why"])}</dd>'
+    if rel:
+        secs.append(f'<section class="hr-sec"><h2>우리 사업과의 관계</h2><dl class="hv-next">{rel}</dl></section>')
+    if nx.get("question"):
+        secs.append(f'<section class="hr-sec"><h2>다음 확인</h2><p>{E(nx["question"])}</p></section>')
     if mk:
         cases = mk.get("cases") or []
         body = (f'<p class="hr-period">조사 기간 {E(mk.get("period", ""))}</p>' if mk.get("period") else "")
@@ -538,7 +554,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     out = B.head(f"기회 보드 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
-<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: 사업 인텔리전스 - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 → 다음 액션 - 추진 검토·더 지켜봄·기각, 판정 이유와 첫 액션."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
+<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: 사업 인텔리전스 - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 - 추진 검토·더 지켜봄·기각, 판정 이유와 우리 사업에 미치는 영향."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
 {"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>
