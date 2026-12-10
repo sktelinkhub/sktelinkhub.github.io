@@ -124,7 +124,7 @@ def issue_body(d, R, all_keys=True):
             cards.append(theme_card(have[key], R))
         elif all_keys:
             cards.append(f'<article class="bz-card empty"><div class="bz-top"><span class="bz-theme">{E(title)}</span></div>'
-                         f'<p class="bz-sum">이번 호 수집 범위에서 새로 분석할 만한 소식이 없었습니다.</p></article>')
+                         f'<p class="bz-sum">오늘은 주목할만한 시그널을 찾지 못했습니다.</p></article>')
     return signal_box(d["items"], R) + f'<div class="bz-grid">{"".join(cards)}</div>'
 
 
