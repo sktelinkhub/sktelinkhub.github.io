@@ -315,56 +315,23 @@ def opp_card(it, st, today, R):
 OPP_JS = ""  # assets/site.js
 
 
-def load_themes(root):
-    p = os.path.join(root, "data", "meta", "themes.json")
+HYP_VERDICTS = [("추진 검토", "go"), ("더 지켜봄", "watch"), ("검증 전", "new"), ("기각", "no")]
+HYP_TARGETS = ["로밍·eSIM", "국제전화", "위성", "알뜰폰", "Smart Card"]
+
+
+def load_hyps(root):
+    """data/meta/hypotheses.json (기회 가설 보드). 구조는 docs/opportunity-hypotheses.md."""
+    p = os.path.join(root, "data", "meta", "hypotheses.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
 
 
-def theme_metrics(t, byid, C, today):
-    """근거 시그널로 판정 지표 계산: 서로 다른 날짜 수, 주체 사업자 수, 기간, 국내/해외, 단계, 강도."""
-    import datetime as _dt
-    sig = [byid[i] for i in t.get("signals", []) if i in byid]
-    sig.sort(key=lambda x: x["idate"])
-    td = _dt.date.fromisoformat(today)
-    win = [x for x in sig if (td - _dt.date.fromisoformat(x["idate"])).days < C["window_days"]]
-    prev = [x for x in sig if C["window_days"] <= (td - _dt.date.fromisoformat(x["idate"])).days < 2 * C["window_days"]]
-    dates = sorted({x["idate"] for x in win})
-    mains = set()
-    dom = ovs = 0
-    for x in win:
-        ps = [p for p in x["players"] if p.get("role") == "주체"] or x["players"][:1]
-        for p in ps:
-            mains.add(p["name"])
-        if ps:
-            if ps[0].get("country") == "한국":
-                dom += 1
-            else:
-                ovs += 1
-    span = (_dt.date.fromisoformat(dates[-1]) - _dt.date.fromisoformat(dates[0])).days if dates else 0
-    ok = {"dates": len(dates) >= C["dates"], "players": len(mains) >= C["players"], "span": span >= C["span_days"]}
-    last = sig[-1]["idate"] if sig else ""
-    if not sig or (td - _dt.date.fromisoformat(last)).days >= C["fade_days"]:
-        stage = "약화"
-    elif all(ok.values()):
-        stage = "확인된 흐름"
-    elif (td - _dt.date.fromisoformat(last)).days >= C.get("watch_expire_days", 30):
-        stage = "보관"  # 관찰 단계에서 30일간 새 시그널 없음
-    else:
-        stage = "관찰"
-    if not prev:
-        trend = "신규"
-    elif len(win) > len(prev):
-        trend = "강해짐"
-    elif len(win) < len(prev):
-        trend = "약해짐"
-    else:
-        trend = "유지"
-    secs = []
-    for x in sig:
-        if x["theme"] not in secs:
-            secs.append(x["theme"])
-    return dict(sig=sig, ndates=len(dates), nplayers=len(mains), mains=sorted(mains), span=span, ok=ok, stage=stage,
-                trend=trend, dom=dom, ovs=ovs, secs=secs, first=sig[0]["idate"] if sig else "", last=last)
+def _md(d):
+    return d[5:].replace("-", "/") if d else ""
+
+
+def _src(x):
+    u, n = x.get("url", ""), x.get("name", "")
+    return f' <a class="hv-src" href="{E(u)}" target="_blank" rel="noopener">{E(n or "출처")}</a>' if u else ""
 
 
 def sig_row(x, O, R):
@@ -375,113 +342,167 @@ def sig_row(x, O, R):
     if st.get("owner"):
         extra.append(f'<span class="op-who">담당 {E(st["owner"])}</span>')
     memo = f'<p class="op-memo"><b>메모</b> {E(st["memo"])}</p>' if st.get("memo") else ""
-    return (f'<li><span class="d">{E(x["idate"][5:].replace("-", "/"))}</span><div>'
+    return (f'<li><span class="d">{E(_md(x["idate"]))}</span><div>'
             f'<a href="{R}{apath(x["id"])}">{E(x["headline"])}</a>'
             f'<p class="op-opp"><span class="bz-theme">{E(x["theme"])}</span>{E(x.get("opportunity", ""))}{"".join(extra)}</p>{memo}</div></li>')
 
 
-def tcard(t, m, O, C, R, open_=False):
-    chips = [
-        (m["ok"]["dates"], f'날짜 {m["ndates"]}/{C["dates"]}'),
-        (m["ok"]["players"], f'사업자 {m["nplayers"]}/{C["players"]}'),
-        (m["ok"]["span"], f'기간 {m["span"]}/{C["span_days"]}일'),
-    ]
-    prog = "".join(f'<span class="th-c{" ok" if ok else ""}">{"✓ " if ok else ""}{E(lab)}</span>' for ok, lab in chips)
-    trend_cls = {"강해짐": "up", "약해짐": "down"}.get(m["trend"], "")
-    ev = t.get("eval") or {}
-    evh = ""
-    if ev:
-        evh = '<dl class="th-ev">' + "".join(f"<dt>{k}</dt><dd>{E(ev[k])}</dd>" for k in ("적합도", "영향", "난이도", "시급성") if ev.get(k)) + "</dl>"
-    memo = t.get("memo") or {}
-    memoh = ""
-    if memo:
-        memoh = '<details class="th-memo"><summary>검토 메모</summary><dl>' + "".join(
-            f"<dt>{k}</dt><dd>{E(v)}</dd>" for k, v in memo.items() if v) + "</dl></details>"
-    sigs = "".join(sig_row(x, O, R) for x in reversed(m["sig"]))
-    return (f'<article class="th-card" id="t-{E(t["id"])}">'
-            f'<div class="bz-meta"><span class="th-tr {trend_cls}">{E(m["trend"])}</span>{"".join("<span class=bz-theme>" + E(s_) + "</span>" for s_ in m["secs"])}</div>'
-            f'<h3>{E(t["name"])}</h3><p class="th-sum">{E(t.get("summary", ""))}</p>'
-            f'<p class="th-stat">시그널 {len(m["sig"])}건 · 주체 사업자 {m["nplayers"]}곳 · 해외 {m["ovs"]} / 국내 {m["dom"]} · {E(m["first"][5:].replace("-", "/"))}~{E(m["last"][5:].replace("-", "/"))}</p>'
-            f'<div class="th-prog" aria-label="확인된 흐름 기준 진행도">{prog}</div>{evh}{memoh}'
-            f'<details class="th-sigs"{" open" if open_ else ""}><summary>근거 시그널 {len(m["sig"])}건</summary><ul class="th-list">{sigs}</ul></details>'
-            f'</article>')
+def hyp_progress(sigs, O):
+    """가설에 연결된 분석들의 Notion 진행 상태 요약."""
+    cnt, owners, nxt = {}, [], []
+    for x in sigs:
+        st = opp_state(x, O)
+        cnt[st["status"]] = cnt.get(st["status"], 0) + 1
+        if st.get("owner") and st["owner"] not in owners:
+            owners.append(st["owner"])
+        if st.get("next") and st["status"] != "종료":
+            nxt.append(st["next"])
+    parts = [f'{k} {cnt[k]}' for k in OPP_STATUS if cnt.get(k) and k != "검토 필요"]
+    if not parts:
+        parts = [f'검토 필요 {cnt.get("검토 필요", 0)}']
+    if owners:
+        parts.append("담당 " + "·".join(owners))
+    if nxt:
+        parts.append("다음 확인 " + _md(min(nxt)))
+    return " · ".join(parts)
+
+
+def hcard(h, sigs, O, R):
+    v = h.get("verdict") or "검증 전"
+    cls = dict(HYP_VERDICTS).get(v, "new")
+    mk = h.get("market") or {}
+    nx = h.get("next") or {}
+    body = []
+    if h.get("reason"):
+        body.append(f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p>')
+    if mk:
+        cases = mk.get("cases") or []
+        counter = mk.get("counter") or []
+        size = mk.get("size") or []
+        li = lambda xs, f: "".join(f"<li>{f(x)}</li>" for x in xs)
+        mh = f'<p class="hv-msum">{E(mk.get("summary", ""))}</p>' if mk.get("summary") else ""
+        if cases:
+            mh += (f'<h4>실제 사례 <span>{len(cases)}건 · 사업자 {len({c.get("who") for c in cases})}곳</span></h4><ul class="hv-ul">'
+                   + li(cases, lambda c: f'<b>{E(c.get("who", ""))}</b> {E(c.get("what", ""))}'
+                        + (f' <span class="hv-meta">{E(c.get("country", ""))}{" · " if c.get("country") and c.get("date") else ""}{E(_md(c.get("date", "")) if len(c.get("date", "")) == 10 else c.get("date", ""))}</span>' if c.get("country") or c.get("date") else "")
+                        + _src(c)) + "</ul>")
+        if counter:
+            mh += '<h4>반대 근거·리스크</h4><ul class="hv-ul hv-neg">' + li(counter, lambda c: E(c.get("what", "")) + _src(c)) + "</ul>"
+        if size:
+            mh += '<h4>규모</h4><ul class="hv-ul">' + li(size, lambda c: f'<b>{E(c.get("value", ""))}</b> {E(c.get("what", ""))}' + _src(c)) + "</ul>"
+        per = f' <span>{E(mk.get("period", ""))}</span>' if mk.get("period") else ""
+        body.append(f'<details class="hv-mkt" open><summary>시장 검증{per}</summary>{mh}</details>')
+    if nx.get("question") or nx.get("action"):
+        body.append('<dl class="hv-next">' + (f'<dt>확인할 질문</dt><dd>{E(nx["question"])}</dd>' if nx.get("question") else "")
+                    + (f'<dt>첫 액션</dt><dd>{E(nx["action"])}</dd>' if nx.get("action") else "") + "</dl>")
+    hist = h.get("history") or []
+    if len(hist) > 1:
+        body.append('<details class="hv-hist"><summary>판정 이력</summary><ul>' + "".join(
+            f'<li>{E(_md(x.get("date", "")))} <b>{E(x.get("verdict", ""))}</b> {E(x.get("note", ""))}</li>' for x in reversed(hist)) + "</ul></details>")
+    rows = "".join(sig_row(x, O, R) for x in sorted(sigs, key=lambda x: x["idate"], reverse=True))
+    chk = f'<span class="hv-chk">검증 {E(_md(h["checked"]))}</span>' if h.get("checked") else '<span class="hv-chk">아직 검증 전</span>'
+    return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
+            f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{chk}</div>'
+            f'<h3>{E(h["name"])}</h3>'
+            + (f'<p class="th-sum">{E(h["why"])}</p>' if h.get("why") else "")
+            + "".join(body)
+            + f'<p class="th-stat">진행: {E(hyp_progress(sigs, O))}</p>'
+            + f'<details class="th-sigs"><summary>우리 리포트에서 본 사례 {len(sigs)}건</summary><ul class="th-list">{rows}</ul></details>'
+            + '</article>')
 
 
 def build_opps(B, all_items, tabs_def, counts, nplayers, L):
-    """기회 보드 = 기회 테마 보드. data/meta/themes.json(주 1회 판정)을 바탕으로 그린다."""
+    """기회 보드 = 기회 가설 보드. data/meta/hypotheses.json(월·목 시장 검증, 매일 근거 연결)으로 그린다."""
+    import datetime as _dt
     O = load_opps(B.ROOT)
-    T = load_themes(B.ROOT)
-    C = dict(dates=3, players=2, span_days=14, window_days=30, fade_days=45, watch_expire_days=30, watch_show=6)
-    C.update(T.get("criteria") or {})
-    today = T.get("updated") or __import__("datetime").date.today().isoformat()
+    H = load_hyps(B.ROOT)
     byid = {it["id"]: it for it in all_items}
-    rows = [(t, theme_metrics(t, byid, C, today)) for t in T.get("themes", [])]
-    names = {t["id"]: t["name"] for t, _ in rows}
-    conf = [r for r in rows if r[1]["stage"] == "확인된 흐름"]
-    watch = [r for r in rows if r[1]["stage"] == "관찰"]
-    fade = [r for r in rows if r[1]["stage"] == "약화"]
-    keep = [r for r in rows if r[1]["stage"] == "보관"]
-    key = lambda r: (-sum(r[1]["ok"].values()), -len(r[1]["sig"]), r[1]["last"])
-    conf.sort(key=lambda r: (-len(r[1]["sig"]), r[1]["last"]))
-    watch.sort(key=key)
     R = "../"
-    # 월간 변화
-    mon = T.get("monthly", [])
-    def mblock(mm, latest):
-        y, mo = mm["month"].split("-")
-        parts = []
-        for k, lab in (("new_confirmed", "새로 확인된 흐름"), ("stronger", "강해진 테마"), ("weaker", "약해진 테마"), ("new_watch", "새로 관찰 시작")):
-            ids = mm.get(k) or []
-            parts.append(f'<div><dt>{lab} <b>{len(ids)}</b></dt><dd>{"".join("<a href=#t-" + E(i) + ">" + E(names.get(i, i)) + "</a>" for i in ids) or "<span class=th-none>없음</span>"}</dd></div>')
-        body = f'<p>{E(mm.get("note", ""))}</p><dl class="th-mon">{"".join(parts)}</dl>'
-        title = f'{int(y)}년 {int(mo)}월'
-        return (f'<div class="th-month"><h3>{title}</h3>{body}</div>' if latest else
-                f'<details class="th-month"><summary>{title}</summary>{body}</details>')
-    monh = ""
-    if mon:
-        mon = sorted(mon, key=lambda x: x["month"], reverse=True)
-        monh = '<section class="th-sec"><h2>월간 변화</h2>' + mblock(mon[0], True) + "".join(mblock(x, False) for x in mon[1:]) + "</section>"
-    if conf:
-        confh = '<div class="th-grid">' + "".join(tcard(t, m, O, C, R) for t, m in conf) + "</div>"
-    else:
-        near = watch[0] if watch else None
-        hint = ""
-        if near:
-            miss = ", ".join(lab for ok, lab in ((near[1]["ok"]["dates"], "날짜"), (near[1]["ok"]["players"], "사업자"), (near[1]["ok"]["span"], "기간")) if not ok)
-            hint = f' 가장 가까운 테마는 <a href="#t-{E(near[0]["id"])}">{E(near[0]["name"])}</a>입니다(남은 조건: {miss}).'
-        confh = f'<p class="empty-msg">아직 기준을 넘은 테마가 없습니다.{hint}</p>'
-    nshow = int(C.get("watch_show", 6))
-    if watch:
-        watchh = '<div class="th-grid">' + "".join(tcard(t, m, O, C, R) for t, m in watch[:nshow]) + "</div>"
-        if len(watch) > nshow:
-            watchh += ('<details class="th-more"><summary>관찰 중 더 보기 <span>' + str(len(watch) - nshow) + '</span></summary><div class="th-grid">' +
-                       "".join(tcard(t, m, O, C, R) for t, m in watch[nshow:]) + "</div></details>")
-    else:
-        watchh = '<p class="empty-msg">관찰 중인 테마가 없습니다.</p>'
-    fadeh = ('<details class="th-sec th-fold"><summary>약화 <span>' + str(len(fade)) + '</span> <small>확인된 흐름 이후 45일간 새 시그널 없음</small></summary><div class="th-grid">' +
-             "".join(tcard(t, m, O, C, R) for t, m in fade) + "</div></details>") if fade else ""
-    keeph = ('<details class="th-sec th-fold"><summary>보관 <span>' + str(len(keep)) + '</span> <small>관찰 중 30일간 새 시그널 없음</small></summary><div class="th-grid">' +
-             "".join(tcard(t, m, O, C, R) for t, m in keep) + "</div></details>") if keep else ""
-    un = [byid[i] for i in T.get("unassigned", []) if i in byid]
-    assigned = {i for t, _ in rows for i in t.get("signals", [])}
-    un += [it for it in all_items if it["id"] not in assigned and it["id"] not in T.get("unassigned", []) and it["idate"] > (T.get("updated") or "")]
-    unh = ('<details class="th-sec th-fold"><summary>아직 묶이지 않은 시그널 <span>' + str(len(un)) + '</span></summary><ul class="th-list">' +
+    today = _dt.date.today().isoformat()
+    hs = H.get("hypotheses", [])
+    names = {h["id"]: h["name"] for h in hs}
+    owner_of = {i: h["id"] for h in hs for i in h.get("signals", [])}
+    # 이번 주 바뀐 점
+    ch = sorted(H.get("changes", []), key=lambda x: x["date"], reverse=True)
+    def chblock(c, latest):
+        lis = "".join(f'<li><span class="hv-k">{E(x.get("kind", ""))}</span>'
+                      + (f'<a href="#h-{E(x["id"])}">{E(names.get(x["id"], x["id"]))}</a> ' if x.get("id") else "")
+                      + f'{E(x.get("text", ""))}</li>' for x in c.get("items", []))
+        t = f'{_md(c["date"])} 검증'
+        return (f'<div class="th-month"><h3>{t}</h3><ul class="hv-ch">{lis}</ul></div>' if latest else
+                f'<details class="th-month"><summary>{t}</summary><ul class="hv-ch">{lis}</ul></details>')
+    chh = ""
+    if ch:
+        chh = '<section class="th-sec"><h2>이번 주 바뀐 점</h2>' + chblock(ch[0], True) + "".join(chblock(c, False) for c in ch[1:6])
+        if len(ch) > 6:
+            chh += '<details class="th-month"><summary>이전 기록 더 보기</summary>' + "".join(chblock(c, False) for c in ch[6:]) + "</details>"
+        chh += "</section>"
+    # 이번 주 확인할 것 (Notion 상태·다음 확인일)
+    lim = (_dt.date.today() + _dt.timedelta(days=7)).isoformat()
+    todo = []
+    for it in all_items:
+        st = opp_state(it, O)
+        if st["status"] == "종료":
+            continue
+        if (st.get("next") and st["next"] <= lim) or st["status"] in ("검토 중", "추진"):
+            todo.append((st.get("next") or "9999", it, st))
+    todo.sort(key=lambda x: (x[0], x[1]["idate"]))
+    def todo_li(n, it, st):
+        due = " due" if st.get("next") and st["next"] <= today else ""
+        hid = owner_of.get(it["id"])
+        return (f'<li><span class="d{due}">{E(_md(st["next"])) if st.get("next") else "-"}</span><div>'
+                f'<a href="{R}{apath(it["id"])}">{E(it.get("opportunity") or it["headline"])}</a>'
+                f'<p class="op-opp"><span class="op-st">{E(st["status"])}</span>'
+                + (f'<span class="op-who">담당 {E(st["owner"])}</span>' if st.get("owner") else "")
+                + (f'<a class="hv-in" href="#h-{E(hid)}">가설: {E(names[hid])}</a>' if hid else "")
+                + "</p>"
+                + (f'<p class="op-memo"><b>메모</b> {E(st["memo"])}</p>' if st.get("memo") else "")
+                + (f'<a class="op-edit" href="{E(st["notion"])}" target="_blank" rel="noopener">Notion ›</a>' if st.get("notion") else "")
+                + "</div></li>")
+    todoh = ('<ul class="th-list hv-todo">' + "".join(todo_li(*t) for t in todo) + "</ul>") if todo else (
+        f'<p class="empty-msg">이번 주 확인할 항목이 없습니다. <a href="{NOTION_BIZ_DB}" target="_blank" rel="noopener">Notion 사업 인텔리전스 아카이브</a>에서 상태·담당자·다음 확인일을 입력하면 여기에 모입니다.</p>')
+    # 가설 카드
+    groups = {v: [] for v, _ in HYP_VERDICTS}
+    for h in hs:
+        groups.setdefault(h.get("verdict") or "검증 전", []).append(h)
+    def sigs_of(h):
+        return [byid[i] for i in h.get("signals", []) if i in byid]
+    def grid(lst):
+        lst = sorted(lst, key=lambda h: (-(len(h.get("market", {}).get("cases") or [])), -len(h.get("signals", []))))
+        return '<div class="th-grid">' + "".join(hcard(h, sigs_of(h), O, R) for h in lst) + "</div>"
+    secs = []
+    desc = {"추진 검토": "시장에서 여러 사업자의 실제 출시가 확인되고, 우리 사업과 연결 경로가 분명한 가설",
+            "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
+            "검증 전": "새로 만들어져 다음 검증(월·목)에서 판정될 가설",
+            "기각": "시장 조사에서 근거가 부족하거나 후퇴 사례가 더 많은 가설"}
+    for v, cls in HYP_VERDICTS:
+        lst = groups.get(v) or []
+        if not lst:
+            continue
+        if v == "기각":
+            secs.append(f'<details class="th-sec th-fold"><summary>기각 <span>{len(lst)}</span> <small>{desc[v]}</small></summary>{grid(lst)}</details>')
+        else:
+            secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2><p class="th-crit">{desc[v]}</p>{grid(lst)}</section>')
+    un = [byid[i] for i in H.get("unassigned", []) if i in byid]
+    seen = {i for h in hs for i in h.get("signals", [])} | set(H.get("unassigned", []))
+    un += [it for it in all_items if it["id"] not in seen]
+    unh = ('<details class="th-sec th-fold"><summary>아직 가설에 연결되지 않은 분석 <span>' + str(len(un)) + '</span></summary><ul class="th-list">' +
            "".join(sig_row(x, O, R) for x in sorted(un, key=lambda x: x["idate"], reverse=True)) + "</ul></details>") if un else ""
-    crit = f'30일 안에 서로 다른 날짜 {C["dates"]}건 이상 · 주체 사업자 {C["players"]}곳 이상 · 첫·마지막 시그널 간격 {C["span_days"]}일 이상'
+    upd = (f' <span class="op-upd">마지막 검증 {E(H["updated"])}</span>') if H.get("updated") else ""
+    nopen = sum(len(groups.get(v) or []) for v in ("추진 검토", "더 지켜봄", "검증 전"))
     out = B.head(f"기회 보드 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
-{tab_bar(tabs_def, "../", "opps", counts, nplayers, len(conf) + len(watch))}
+{tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
-<p class="th-head">여러 날 반복해서 관찰된 사업 시그널을 기회 테마로 묶어 매주 월요일 판정합니다.{(" <span class=op-upd>마지막 판정 " + E(T["updated"]) + "</span>") if T.get("updated") else ""}</p>
-{monh}
-<section class="th-sec"><h2>확인된 흐름 <span>{len(conf)}</span></h2><p class="th-crit">기준: {crit}</p>{confh}</section>
-<section class="th-sec"><h2>관찰 중 <span>{len(watch)}</span></h2>{watchh}</section>
-{fadeh}
-{keeph}
+<p class="th-head">사업 인텔리전스에서 본 사례를 '기회 가설'로 묶고, 가설마다 시장 전체를 따로 조사해 판정합니다. 새 분석은 매일 관련 가설에 연결되고, 시장 검증은 매주 월·목 오전에 다시 합니다.{upd}</p>
+{chh}
+<section class="th-sec"><h2>이번 주 확인할 것 <span>{len(todo)}</span></h2><p class="th-crit">Notion에서 '검토 중'·'추진'이거나 다음 확인일이 7일 안에 있는 기회</p>{todoh}</section>
+{"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>
 """ + B.footer()
     B.write("biz/opportunities.html", out)
-    return len(conf) + len(watch)
+    return nopen
+
 
 def build_biz(B, issues_daily, arts):
     """B: build 모듈(head/header/footer/write/kdate/md/short 등 재사용)."""

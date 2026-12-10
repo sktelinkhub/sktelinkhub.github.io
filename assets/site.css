@@ -557,3 +557,34 @@ a.is-read:hover{opacity:.85}
 :root[data-fs=lg] .post .pts{font-size:19.5px}
 :root[data-fs=lg] .post .why{font-size:17px}
 :root[data-fs=lg] .bz-oppbox{font-size:17.5px}
+/* 기회 가설 보드 */
+.hv-v{display:inline-block;padding:1px 9px;font-size:12px;font-weight:700;border:1px solid var(--rule);color:var(--mute)}
+.th-sec>h2 .hv-v{font-size:16px;padding:2px 10px;margin-left:0}
+.hv-v.hv-go{color:light-dark(#1f6b3e,#8fd3ad);border-color:light-dark(#1f8a4c,#4fae7c);background:light-dark(#e6f4ec,#173324)}
+.hv-v.hv-watch{color:light-dark(#8a5a00,#e8c27a);border-color:light-dark(#d4a017,#a8822a);background:light-dark(#fbf3de,#2e2614)}
+.hv-v.hv-new{color:var(--slate);border-color:var(--slate)}
+.hv-v.hv-no{color:var(--mute)}
+.hv-card.hv-go{border-top-color:light-dark(#1f8a4c,#4fae7c)}
+.hv-card.hv-watch{border-top-color:light-dark(#d4a017,#a8822a)}
+.hv-chk{font-size:12px;color:var(--mute);padding:1px 2px}
+.hv-reason{margin:0;font-size:14px;line-height:1.65;background:var(--panel);padding:8px 10px}
+.hv-reason b,.hv-next dt{color:var(--mute);font-weight:700;margin-right:4px}
+.hv-mkt summary span{color:var(--mute);font-size:12px;margin-left:4px}
+.hv-mkt h4{font:700 13px/1.4 "Noto Sans KR",sans-serif;margin:10px 0 4px;color:var(--ink)}
+.hv-mkt h4 span{font-weight:500;color:var(--mute);margin-left:4px}
+.hv-msum{margin:8px 0 0;font-size:14px;line-height:1.65}
+.hv-ul{margin:0;padding-left:18px;font-size:14px;line-height:1.6}
+.hv-ul li{margin:2px 0}
+.hv-neg li::marker{color:var(--red)}
+.hv-meta{font-size:12px;color:var(--mute)}
+.hv-src{font-size:12px;color:var(--slate);white-space:nowrap}
+.hv-next{display:grid;grid-template-columns:auto 1fr;gap:4px 8px;margin:0;font-size:14px;line-height:1.6}
+.hv-next dd{margin:0}
+.hv-hist ul{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--mute)}
+.hv-ch{margin:0;padding-left:0;list-style:none;font-size:15px;line-height:1.65}
+.hv-ch li{padding:4px 0;border-bottom:1px solid var(--rule)}
+.hv-ch li:last-child{border-bottom:0}
+.hv-k{display:inline-block;font-size:12px;font-weight:700;color:var(--slate);border:1px solid var(--slate);padding:0 6px;margin-right:6px}
+.hv-ch a{font-weight:700;color:var(--ink)}
+.hv-todo .d.due{color:var(--red);font-weight:700}
+.hv-in{font-size:12px;color:var(--slate);margin-left:6px}

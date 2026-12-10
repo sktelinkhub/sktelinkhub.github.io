@@ -71,7 +71,7 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
   분석할 소식이 없는 부문은 themes에서 뺀다(페이지에 "없음"으로 표시).
 - ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/YYYY/MM/<ID>.html`.
 - 사업자: `biz/players.html`(목록), `biz/players/<slug>.html`(사업자별 타임라인). 사례의 사업자명은 자동 링크.
-- 기회 보드: `biz/opportunities.html` = 기회 테마 보드(월간 변화 → 확인된 흐름 → 관찰 중 → 약화 → 묶이지 않은 시그널). 설계·판정 기준·파일 형식은 `docs/opportunity-themes.md`. 데이터는 `data/meta/themes.json`(주 1회 판정 작업이 갱신).
+- 기회 보드: `biz/opportunities.html` = 기회 가설 보드(이번 주 바뀐 점 → 이번 주 확인할 것 → 추진 검토 → 더 지켜봄 → 검증 전 → 기각). 데이터 `data/meta/hypotheses.json`, 설계·판정 기준은 `docs/opportunity-hypotheses.md`, 점검은 `python3 scripts/hyp_check.py`. 사업 인텔리전스 작업은 매일 새 분석을 가설 signals 에 연결하거나 unassigned 에 넣고(가설 생성·판정 변경은 하지 않음), 기회 가설 검증 작업(월·목 오전)이 시장 전체를 따로 조사해 판정한다.
   - 기사별 상태·담당자·메모·우선순위·다음 확인일은 Notion "사업 인텔리전스 아카이브"에서 관리하고, 사업 인텔리전스 작업이 매일 `data/meta/opps.json`으로 내려받아 근거 시그널 옆에 표시한다: `{"updated", "items": {"기사ID": {"status", "owner", "memo", "priority", "next", "notion"}}}`.
 - 페이지: `biz/index.html`(최신 호+지난 호, 특정 호는 `biz/index.html?date=YYYY-MM-DD`; 호별 페이지는 만들지 않음), `biz/<intl|satellite|mvno|smartcard|emerging>.html`, `biz/players.html`(검색·부문·국가 필터·정렬).
 - 세부 주제(topic) 빈도 관리: 주제를 고르기 전에 `python3 scripts/topic_check.py` 를 실행한다. 규칙(scripts/biz.py TOPIC_RULES): travel_esim(여행 eSIM)은 사이트 전체(모든 부문 합산)에서 이번 호를 포함한 최근 5개 호 안에 메인 최대 1건(중요도 5만 예외, 막힌 소식은 그 부문 refs로), 국제통신은 직전 호와 같은 topic 연속 금지. 30일간 안 다룬 topic을 먼저 검색한다.
