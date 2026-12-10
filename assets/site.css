@@ -635,3 +635,30 @@ a.is-read:hover{opacity:.85}
 .hv-card.hv-new{border-top-color:var(--slate)}
 .hv-card.hv-no{border-top-color:var(--line);opacity:.75}
 .hv-card.hv-no:hover{opacity:1}
+/* 기회 보드 요약 카드 + 가설 보고서 페이지 */
+.th-board .th-grid{align-items:start}
+.hv-card h3 a{color:inherit;text-decoration:none}
+.hv-card h3 a:hover{text-decoration:underline}
+.hv-act{margin:0;font-size:14px;line-height:1.6}
+.hv-act b{color:var(--mute);margin-right:4px}
+.hv-foot{margin:2px 0 0;display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--mute)}
+.hv-foot a{color:var(--slate);font-weight:700;white-space:nowrap}
+.hr-page{max-width:860px}
+.hr-crumb{margin:16px 0 10px;font-size:14px}
+.hr-crumb a{color:var(--slate)}
+.hr-title{font:700 24px/1.45 "Noto Sans KR",sans-serif;margin:10px 0 6px}
+.hr-sec{margin-top:26px}
+.hr-sec>h2{font:700 17px/1.3 "Noto Sans KR",sans-serif;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.hr-sec>h2 span{font-size:13px;font-weight:500;color:var(--mute);margin-left:4px}
+.hr-sec h3{font:700 15px/1.4 "Noto Sans KR",sans-serif;margin:16px 0 6px}
+.hr-sec h3 span{font-weight:500;color:var(--mute);font-size:13px;margin-left:4px}
+.hr-sec p{font-size:15px;line-height:1.75;margin:6px 0}
+.hr-k{color:var(--mute);margin-right:4px}
+.hr-period{color:var(--mute);font-size:13px!important}
+.hr-cases,.hr-hist{list-style:none;margin:0;padding:0}
+.hr-cases li,.hr-hist li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.65}
+.hr-cases .d,.hr-hist .d{flex:none;width:84px;color:var(--mute);font-size:13px;padding-top:2px}
+.hr-cases p{margin:2px 0 0;font-size:14px}
+.hr-q summary{font-size:13px;color:var(--slate);cursor:pointer;margin-top:12px}
+.hr-q p{font-size:13px;color:var(--mute)}
+.hr-page .hv-ul{font-size:15px}

@@ -365,60 +365,120 @@ def hyp_progress(sigs, O):
     return " · ".join(parts)
 
 
-def hcard(h, sigs, O, R):
+def _verdict(h):
     v = h.get("verdict") or "검증 전"
-    cls = dict(HYP_VERDICTS).get(v, "new")
+    return v, dict(HYP_VERDICTS).get(v, "new")
+
+
+def _chg_badge(h):
+    """최근 7일 안에 판정이 바뀌었으면 '12/14 더 지켜봄 → 추진 검토' 표시."""
+    import datetime as _dt
+    hist = h.get("history") or []
+    if not hist:
+        return ""
+    last = hist[-1]
+    if last.get("date", "") <= (_dt.date.today() - _dt.timedelta(days=7)).isoformat():
+        return ""
+    prev = hist[-2]["verdict"] if len(hist) > 1 else ""
+    if prev == "검증 전":
+        txt = "첫 판정"
+    elif prev and prev != last.get("verdict"):
+        txt = f'{prev} → {last.get("verdict", "")}'
+    else:
+        txt = "판정 갱신"
+    return f'<span class="hv-chg">{E(_md(last["date"]))} {E(txt)}</span>'
+
+
+def hyp_url(hid):
+    return f"biz/hypotheses/{hid}.html"
+
+
+def hcard(h, sigs, O, R):
+    """기회 보드의 요약 카드. 상세는 가설별 보고서 페이지(biz/hypotheses/<id>.html)."""
+    v, cls = _verdict(h)
     mk = h.get("market") or {}
     nx = h.get("next") or {}
-    body = []
+    url = R + hyp_url(h["id"])
+    chk = f'<span class="hv-chk">검증 {E(_md(h["checked"]))}</span>' if h.get("checked") else ""
+    body = ""
     if h.get("reason"):
-        body.append(f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p>')
+        body += f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p>'
+    if nx.get("action"):
+        body += f'<p class="hv-act"><b>첫 액션</b> {E(nx["action"])}</p>'
+    if not body and h.get("why"):
+        body = f'<p class="th-sum">{E(h["why"])}</p>'
+    if mk:
+        foot = f'시장 검증: 실제 사례 {len(mk.get("cases") or [])} · 반대 근거 {len(mk.get("counter") or [])} · 규모 {len(mk.get("size") or [])}'
+    else:
+        foot = f'우리 리포트 사례 {len(sigs)}건'
+    return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
+            f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{_chg_badge(h)}{chk}</div>'
+            f'<h3><a href="{url}">{E(h["name"])}</a></h3>{body}'
+            f'<p class="hv-foot"><span>{E(foot)}</span><a href="{url}">보고서 보기 →</a></p></article>')
+
+
+def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
+    """가설별 보고서 페이지."""
+    R = "../../"
+    v, cls = _verdict(h)
+    mk = h.get("market") or {}
+    nx = h.get("next") or {}
+    hist = h.get("history") or []
+
+    def src(x):
+        u, n = x.get("url", ""), x.get("name", "")
+        return f' <a class="hv-src" href="{E(u)}" target="_blank" rel="noopener">{E(n or "출처")} ↗</a>' if u else ""
+
+    def dt(d):
+        return E(d.replace("-", ".")) if d else ""
+    secs = []
+    if h.get("reason") or h.get("why"):
+        secs.append('<section class="hr-sec"><h2>판정 요약</h2>'
+                    + (f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p>' if h.get("reason") else "")
+                    + (f'<p><b class="hr-k">우리에게 의미</b> {E(h["why"])}</p>' if h.get("why") else "") + "</section>")
+    if nx.get("action") or nx.get("question"):
+        secs.append('<section class="hr-sec"><h2>다음 액션</h2><dl class="hv-next">'
+                    + (f'<dt>첫 액션</dt><dd>{E(nx["action"])}</dd>' if nx.get("action") else "")
+                    + (f'<dt>확인할 질문</dt><dd>{E(nx["question"])}</dd>' if nx.get("question") else "") + "</dl></section>")
     if mk:
         cases = mk.get("cases") or []
-        counter = mk.get("counter") or []
-        size = mk.get("size") or []
-        li = lambda xs, f: "".join(f"<li>{f(x)}</li>" for x in xs)
-        mh = f'<p class="hv-msum">{E(mk.get("summary", ""))}</p>' if mk.get("summary") else ""
+        body = (f'<p class="hr-period">조사 기간 {E(mk.get("period", ""))}</p>' if mk.get("period") else "")
+        body += f'<p>{E(mk.get("summary", ""))}</p>' if mk.get("summary") else ""
         if cases:
-            mh += (f'<h4>실제 사례 <span>{len(cases)}건 · 사업자 {len({c.get("who") for c in cases})}곳</span></h4><ul class="hv-ul">'
-                   + li(cases, lambda c: f'<b>{E(c.get("who", ""))}</b> {E(c.get("what", ""))}'
-                        + (f' <span class="hv-meta">{E(c.get("country", ""))}{" · " if c.get("country") and c.get("date") else ""}{E(_md(c.get("date", "")) if len(c.get("date", "")) == 10 else c.get("date", ""))}</span>' if c.get("country") or c.get("date") else "")
-                        + _src(c)) + "</ul>")
-        if counter:
-            mh += '<h4>반대 근거·리스크</h4><ul class="hv-ul hv-neg">' + li(counter, lambda c: E(c.get("what", "")) + _src(c)) + "</ul>"
-        if size:
-            mh += '<h4>규모</h4><ul class="hv-ul">' + li(size, lambda c: f'<b>{E(c.get("value", ""))}</b> {E(c.get("what", ""))}' + _src(c)) + "</ul>"
-        per = f' <span>{E(mk.get("period", ""))}</span>' if mk.get("period") else ""
-        body.append(f'<details class="hv-mkt" open><summary>시장 검증{per}</summary>{mh}</details>')
-    if nx.get("question") or nx.get("action"):
-        body.append('<dl class="hv-next">' + (f'<dt>확인할 질문</dt><dd>{E(nx["question"])}</dd>' if nx.get("question") else "")
-                    + (f'<dt>첫 액션</dt><dd>{E(nx["action"])}</dd>' if nx.get("action") else "") + "</dl>")
-    hist = h.get("history") or []
-    if len(hist) > 1:
-        body.append('<details class="hv-hist"><summary>판정 이력</summary><ul>' + "".join(
-            f'<li>{E(_md(x.get("date", "")))} <b>{E(x.get("verdict", ""))}</b> {E(x.get("note", ""))}</li>' for x in reversed(hist)) + "</ul></details>")
-    rows = "".join(sig_row(x, O, R) for x in sorted(sigs, key=lambda x: x["idate"], reverse=True))
-    prog = hyp_progress(sigs, O)
-    # 최근 7일 안에 판정이 바뀌었으면 카드에 표시 (예: 12/14 더 지켜봄 → 추진 검토)
-    import datetime as _dt
-    badge = ""
+            body += (f'<h3>실제 사례 <span>{len(cases)}건 · 사업자 {len({c.get("who") for c in cases})}곳</span></h3><ul class="hr-cases">'
+                     + "".join(f'<li><span class="d">{dt(c.get("date", ""))}</span><div><b>{E(c.get("who", ""))}</b>'
+                               + (f' <span class="hv-meta">{E(c.get("country", ""))}</span>' if c.get("country") else "")
+                               + f'<p>{E(c.get("what", ""))}{src(c)}</p></div></li>' for c in cases) + "</ul>")
+        if mk.get("counter"):
+            body += '<h3>반대 근거·리스크</h3><ul class="hv-ul hv-neg">' + "".join(f'<li>{E(c.get("what", ""))}{src(c)}</li>' for c in mk["counter"]) + "</ul>"
+        if mk.get("size"):
+            body += '<h3>규모</h3><ul class="hv-ul">' + "".join(f'<li><b>{E(c.get("value", ""))}</b> {E(c.get("what", ""))}{src(c)}</li>' for c in mk["size"]) + "</ul>"
+        if mk.get("queries"):
+            body += f'<details class="hr-q"><summary>사용한 검색어 {len(mk["queries"])}개</summary><p>{E(" · ".join(mk["queries"]))}</p></details>'
+        secs.append(f'<section class="hr-sec"><h2>시장 검증</h2>{body}</section>')
+    else:
+        secs.append('<section class="hr-sec"><h2>시장 검증</h2><p class="hv-empty">아직 시장 검증 전입니다.</p></section>')
     if hist:
-        last = hist[-1]
-        if last.get("date", "") > (_dt.date.today() - _dt.timedelta(days=7)).isoformat():
-            prev = hist[-2]["verdict"] if len(hist) > 1 else ""
-            txt = (f'{prev} → {last.get("verdict", "")}' if prev and prev != last.get("verdict") else "판정 갱신")
-            if prev == "검증 전":
-                txt = "첫 판정"
-            badge = f'<span class="hv-chg">{E(_md(last["date"]))} {E(txt)}</span>'
-    chk = f'<span class="hv-chk">검증 {E(_md(h["checked"]))}</span>' if h.get("checked") else '<span class="hv-chk">아직 검증 전</span>'
-    return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
-            f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{badge}{chk}</div>'
-            f'<h3>{E(h["name"])}</h3>'
-            + (f'<p class="th-sum">{E(h["why"])}</p>' if h.get("why") else "")
-            + "".join(body)
-            + (f'<p class="th-stat">진행(Notion): {E(prog)}</p>' if prog else "")
-            + f'<details class="th-sigs"><summary>우리 리포트에서 본 사례 {len(sigs)}건</summary><ul class="th-list">{rows}</ul></details>'
-            + '</article>')
+        secs.append('<section class="hr-sec"><h2>판정 이력</h2><ul class="hr-hist">' + "".join(
+            f'<li><span class="d">{dt(x.get("date", ""))}</span><span class="hv-v hv-{dict(HYP_VERDICTS).get(x.get("verdict"), "new")}">{E(x.get("verdict", ""))}</span> {E(x.get("note", ""))}</li>'
+            for x in reversed(hist)) + "</ul></section>")
+    prog = hyp_progress(sigs, O)
+    rows = "".join(sig_row(x, O, R) for x in sorted(sigs, key=lambda x: x["idate"], reverse=True))
+    secs.append(f'<section class="hr-sec"><h2>우리 리포트에서 본 사례 <span>{len(sigs)}건</span></h2>'
+                + (f'<p class="hv-meta">진행(Notion): {E(prog)}</p>' if prog else "")
+                + f'<ul class="th-list">{rows or "<li>없음</li>"}</ul></section>')
+    chk = f'<span class="hv-chk">검증 {dt(h["checked"])}</span>' if h.get("checked") else ""
+    out = B.head(f'{h["name"]} · 기회 보드 · {B.SITE_NAME}', R) + B.header(R, L, "biz") + f"""
+{tab_bar(tabs_def, R, "opps", counts, nplayers, nopen)}
+<div class="th-board hr-page">
+<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회 보드</a></p>
+<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{_chg_badge(h)}{chk}</div>
+<h1 class="hr-title">{E(h["name"])}</h1>
+{"".join(secs)}
+<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회 보드로 돌아가기</a></p>
+</div>
+""" + B.footer()
+    B.write(hyp_url(h["id"]), out)
 
 
 def build_opps(B, all_items, tabs_def, counts, nplayers, L):
@@ -468,6 +528,16 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
 </div>
 """ + B.footer()
     B.write("biz/opportunities.html", out)
+    # 가설별 보고서 페이지 (지워진 가설의 옛 페이지는 정리)
+    d = os.path.join(B.ROOT, "biz", "hypotheses")
+    os.makedirs(d, exist_ok=True)
+    keep = set()
+    for h in hs:
+        hyp_page(B, h, sigs_of(h), O, L, tabs_def, counts, nplayers, nopen)
+        keep.add(h["id"] + ".html")
+    for f in os.listdir(d):
+        if f.endswith(".html") and f not in keep:
+            os.remove(os.path.join(d, f))
     return nopen
 
 
