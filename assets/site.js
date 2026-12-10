@@ -87,9 +87,30 @@
 
   /* ---------- 분야 페이지 유형 필터 ---------- */
   function typeFilter() {
-    var w = $('[data-typefilter]'); if (!w) return;
-    var b = $$('button', w), li = $$('#lst>li');
-    b.forEach(function (x) { x.addEventListener('click', function () { b.forEach(function (y) { y.setAttribute('aria-pressed', y === x); }); var f = x.dataset.f; li.forEach(function (l) { l.hidden = !!f && l.dataset.type !== f; }); }); });
+    /* 분야 페이지: 유형 필터 + 페이지 나눔(5/10/20개씩, ‹ 번호 ›) */
+    var w = $('[data-seclist]'); if (!w) return;
+    var b = $$('[data-typefilter] button', w), li = $$('#lst>li', w), sel = $('select', w), pager = $('.bz-pager', w);
+    var f = '', page = 1, size = 10;
+    try { var v = localStorage.getItem('secSize'); if (v) size = +v; } catch (e) { }
+    if (sel) sel.value = String(size);
+    function btn(label, p, dis, cur, aria) {
+      var x = document.createElement('button'); x.type = 'button'; x.textContent = label;
+      if (aria) x.setAttribute('aria-label', aria); if (dis) x.disabled = true; if (cur) { x.className = 'on'; x.setAttribute('aria-current', 'page'); }
+      x.onclick = function () { page = p; draw(); w.scrollIntoView({ block: 'start', behavior: 'smooth' }); }; pager.appendChild(x);
+    }
+    function draw() {
+      var h = li.filter(function (l) { return !f || l.dataset.type === f; });
+      var pages = Math.max(1, Math.ceil(h.length / size)); if (page > pages) page = pages;
+      li.forEach(function (l) { l.hidden = true; }); h.slice((page - 1) * size, page * size).forEach(function (l) { l.hidden = false; });
+      pager.innerHTML = ''; if (pages < 2) return;
+      btn('‹', page - 1, page === 1, false, '이전 페이지');
+      var a = Math.max(1, page - 2), z = Math.min(pages, a + 4); a = Math.max(1, z - 4);
+      for (var i = a; i <= z; i++) btn(String(i), i, false, i === page);
+      btn('›', page + 1, page === pages, false, '다음 페이지');
+    }
+    b.forEach(function (x) { x.addEventListener('click', function () { b.forEach(function (y) { y.setAttribute('aria-pressed', y === x); }); f = x.dataset.f; page = 1; draw(); }); });
+    if (sel) sel.addEventListener('change', function () { size = +sel.value; page = 1; try { localStorage.setItem('secSize', sel.value); } catch (e) { } draw(); });
+    draw();
   }
 
   /* ---------- 지난 호 보기 (index.html?date=) ---------- */

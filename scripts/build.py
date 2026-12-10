@@ -321,9 +321,13 @@ def build_sectors(issues, arts):
         btns = '<button type="button" aria-pressed="true" data-f="">전체</button>' + "".join(f'<button type="button" aria-pressed="false" data-f="{E(t)}">{E(t)}</button>' for t in types)
         out = head(f"{n} · {SITE_NAME}", R) + header(R, L, n) + f"""
 <div class="page-head"><h1>{E(n)}</h1><p>{E(n)} 분야의 AI 도입·활용·규제 소식 · 전체 {len(its)}건 · 최신순</p></div>
-<div class="filters" role="group" aria-label="유형 필터" data-typefilter>{btns if its else ''}</div>
+<div class="sec-list" data-seclist>
+<div class="sec-tool"><div class="filters" role="group" aria-label="유형 필터" data-typefilter>{btns if its else ''}</div>
+{'<label class="bz-size">보기 <select aria-label="한 페이지에 보기"><option value="5">5개씩</option><option value="10">10개씩</option><option value="20">20개씩</option></select></label>' if len(its) > 5 else ''}</div>
 <ul class="list" id="lst">{''.join(item_li(a, R) for a in its)}</ul>
-{'' if its else '<p class="empty-msg">아직 등록된 소식이 없습니다.</p>'}""" + footer()
+{'' if its else '<p class="empty-msg">아직 등록된 소식이 없습니다.</p>'}
+<nav class="bz-pager" aria-label="페이지"></nav>
+</div>""" + footer()
         write(f"sectors/{s}.html", out)
 
 def story_chain(a, amap, back):

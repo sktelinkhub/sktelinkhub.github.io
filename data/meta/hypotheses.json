@@ -1,5 +1,5 @@
 {
- "updated": "",
+ "updated": "2026-12-10",
  "next_check": "",
  "hypotheses": [
   {
@@ -15,12 +15,101 @@
     "2026-12-03-51"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": []
+   "verdict": "추진 검토",
+   "reason": "최근 90일 항공(Air New Zealand·Garuda Indonesia)·은행(ING)·메신저(WhatsApp) 4곳이 실제로 여행 eSIM 판매를 시작했습니다. 다만 '통신사 로밍보다 더 많이 팔린다'는 판매량 비교 자료는 아직 없고, 통신사의 자체 여행 eSIM 브랜드와 일부 국가 규제가 반대 요인입니다.",
+   "checked": "2026-12-10",
+   "market": {
+    "period": "2026.09.11 ~ 2026.12.10",
+    "summary": "항공사·은행·메신저가 통신사나 eSIM 전문 기업과 손잡고 자사 앱·예약 흐름 안에서 여행 eSIM을 파는 사례가 최근 90일에도 이어졌습니다. 눈에 띄는 점은 판매는 비통신 브랜드가 하고, 회선은 통신사(One NZ, Jio·Verizon 등)나 eSIM 플랫폼(Gigs, Yoowifi, 1GLOBAL)이 뒤에서 공급하는 구조라는 것입니다. 이용자 비중도 늘고 있지만, 비통신 채널 판매량이 통신사 로밍을 넘었다는 자료는 찾지 못했습니다.",
+    "cases": [
+     {
+      "who": "Air New Zealand",
+      "what": "통신사 One NZ와 손잡고 140여 개 목적지 여행 eSIM과 국내 선불 요금제를 묶은 'Air New Zealand Mobile'을 출시. 다른 통신사 이용자도 살 수 있음.",
+      "date": "2026-11-12",
+      "country": "뉴질랜드",
+      "name": "CAPA",
+      "url": "https://centreforaviation.com/news/air-new-zealand-and-one-nz-launch-esim-mobile-service-plans-for-travelling-and-domestic-customers-1379495"
+     },
+     {
+      "who": "Garuda Indonesia",
+      "what": "Yoowifi Indonesia와 함께 160여 개국 'Garuda eSIM' 출시. 신규 이용자에게 2GB(7일) 무료, 10월 1~11일 50% 할인.",
+      "date": "2026-10-02",
+      "country": "인도네시아",
+      "name": "Marketing-Interactive",
+      "url": "https://www.marketing-interactive.com/garuda-indonesia-partners-with-yoowifi-on-international-esim-service"
+     },
+     {
+      "who": "ING",
+      "what": "Gigs와 손잡고 네덜란드 ING 앱에서 여행 eSIM 출시. 은행 유료 계좌 패키지에 포함하고 폴란드·벨기에·독일 등으로 확대 계획.",
+      "date": "2026-11",
+      "country": "네덜란드",
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/fintech/news/ing-and-gigs-launch-travel-esim-in-ing-app-in-the-netherlands"
+     },
+     {
+      "who": "WhatsApp",
+      "what": "앱 안에서 여행 eSIM 데이터 요금제를 찾아 사고 설치하는 기능 발표. Reliance Jio·Smart·Verizon 등 통신사가 협력사로 참여(우리 리포트 11/30에도 실림).",
+      "date": "2026-11-26",
+      "country": "글로벌",
+      "name": "Mobile Ecosystem Forum",
+      "url": "https://mobileecosystemforum.com/2026/12/01/whatsapp-brings-travel-esim-purchasing-inside-its-app/"
+     }
+    ],
+    "counter": [
+     {
+      "what": "통신사도 반격: 도이치텔레콤이 기존 고객이 아닌 새 고객을 겨냥한 독립 여행 eSIM 앱 'T-Travel'을 200여 개 목적지로 출시(2026.09).",
+      "name": "Mobile World Live",
+      "url": "https://www.mobileworldlive.com/?p=514694"
+     },
+     {
+      "what": "규제 리스크: 쿠웨이트가 2026년 3월 여행 eSIM 판매를 중단시켰고 Airalo가 현지 판매를 멈추는 등, 일부 국가가 외국 여행 eSIM을 제한하는 흐름.",
+      "name": "MyRoami",
+      "url": "https://myroami.com/our-voice/permanent-roaming-loophole-closing/"
+     },
+     {
+      "what": "근거리(지역 내) 여행에서는 여전히 기존 로밍이 우위라는 분석. 여행 eSIM 트래픽 대부분도 기술적으로는 도매 로밍 경로를 씀.",
+      "name": "Opensignal",
+      "url": "https://insights.opensignal.com/2026/07/travel-esim-roaming-webinar/dt"
+     }
+    ],
+    "size": [
+     {
+      "value": "1.7% → 3.3%",
+      "what": "Opensignal 이용자 중 여행 eSIM 사용 비중(2025년 2분기 → 2026년 2분기). 같은 기간 로밍 비중은 5.2%p 감소",
+      "name": "Opensignal",
+      "url": "https://insights.opensignal.com/2026/07/travel-esim-roaming-webinar/dt"
+     },
+     {
+      "value": "156억 → 113억 달러",
+      "what": "세계 통신사 소매 로밍 매출 전망(2026년 → 2031년, Juniper Research)",
+      "name": "TelecomLead",
+      "url": "https://telecomlead.com/5g/international-roaming-revenue-in-2026-how-airtel-verizon-att-and-vodafone-compete-for-travel-spending-128143"
+     }
+    ],
+    "queries": [
+     "airline launches travel eSIM partnership 2026",
+     "bank fintech app travel eSIM launch customers 2026",
+     "travel eSIM embedded super app booking platform launch November 2026",
+     "travel eSIM provider shuts down OR discontinued 2026",
+     "operators roaming revenue travel eSIM competition response 2026"
+    ]
+   },
+   "next": {
+    "question": "국내 항공사·카드사·여행 플랫폼 중 자체 브랜드 여행 eSIM을 팔고 있거나 검토 중인 곳은 어디이고, 회선은 누가 공급하고 있는가?",
+    "action": "국내 항공사·카드사 2~3곳을 골라 화이트라벨 여행 eSIM(도매·API 공급) 제안 가능성을 확인하는 사전 미팅을 잡는다."
+   },
+   "history": [
+    {
+     "date": "2026-12-10",
+     "verdict": "검증 전",
+     "note": "기회 테마에서 가설로 옮김"
+    },
+    {
+     "date": "2026-12-10",
+     "verdict": "추진 검토",
+     "note": "첫 판정(샘플 검증): 최근 90일 비통신 채널 실제 출시 4곳 확인"
+    }
+   ]
   },
   {
    "id": "inbound-benefit-bundle",
@@ -167,6 +256,16 @@
     {
      "kind": "안내",
      "text": "기회 테마 보드를 '기회 가설 보드'로 바꿨습니다. 기존 테마 8개는 '검증 전'이며 다음 검증에서 판정됩니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "kind": "판정 변경",
+     "id": "travel-esim-channels",
+     "text": "검증 전 → 추진 검토(샘플 검증). 최근 90일 항공·은행·메신저 4곳 실제 출시 확인, 통신사 반격·규제는 반대 요인"
     }
    ]
   }

@@ -347,6 +347,22 @@ def sig_row(x, O, R):
             f'<p class="op-opp"><span class="bz-theme">{E(x["theme"])}</span>{E(x.get("opportunity", ""))}{"".join(extra)}</p>{memo}</div></li>')
 
 
+def sig_card(x, O, R):
+    """가설 보고서의 '우리 리포트에서 본 사례' 카드."""
+    st = opp_state(x, O)
+    extra = ""
+    if st["status"] != "검토 필요":
+        extra += f'<span class="op-st">{E(st["status"])}</span>'
+    if st.get("owner"):
+        extra += f'<span class="op-who">담당 {E(st["owner"])}</span>'
+    return (f'<li class="hr-sc"><a href="{R}{apath(x["id"])}">'
+            f'<span class="hr-sc-top"><span class="bz-theme">{E(x["theme"])}</span><span class="d">{E(x["idate"].replace("-", "."))}</span></span>'
+            f'<strong>{E(x["headline"])}</strong>'
+            + (f'<span class="hr-sc-opp"><b>잠재 기회</b> {E(x.get("opportunity", ""))}</span>' if x.get("opportunity") else "")
+            + (f'<span class="hr-sc-st">{extra}</span>' if extra else "")
+            + '</a></li>')
+
+
 def hyp_progress(sigs, O):
     """가설에 연결된 분석들의 Notion 진행 상태 요약."""
     cnt, owners, nxt = {}, [], []
@@ -463,10 +479,10 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
             f'<li><span class="d">{dt(x.get("date", ""))}</span><span class="hv-v hv-{dict(HYP_VERDICTS).get(x.get("verdict"), "new")}">{E(x.get("verdict", ""))}</span> {E(x.get("note", ""))}</li>'
             for x in reversed(hist)) + "</ul></section>")
     prog = hyp_progress(sigs, O)
-    rows = "".join(sig_row(x, O, R) for x in sorted(sigs, key=lambda x: x["idate"], reverse=True))
+    rows = "".join(sig_card(x, O, R) for x in sorted(sigs, key=lambda x: x["idate"], reverse=True))
     secs.append(f'<section class="hr-sec"><h2>우리 리포트에서 본 사례 <span>{len(sigs)}건</span></h2>'
                 + (f'<p class="hv-meta">진행(Notion): {E(prog)}</p>' if prog else "")
-                + f'<ul class="th-list">{rows or "<li>없음</li>"}</ul></section>')
+                + f'<ul class="hr-sgrid">{rows or "<li>없음</li>"}</ul></section>')
     chk = f'<span class="hv-chk">검증 {dt(h["checked"])}</span>' if h.get("checked") else ""
     out = B.head(f'{h["name"]} · 기회 보드 · {B.SITE_NAME}', R) + B.header(R, L, "biz") + f"""
 {tab_bar(tabs_def, R, "opps", counts, nplayers, nopen)}

@@ -662,3 +662,17 @@ a.is-read:hover{opacity:.85}
 .hr-q summary{font-size:13px;color:var(--slate);cursor:pointer;margin-top:12px}
 .hr-q p{font-size:13px;color:var(--mute)}
 .hr-page .hv-ul{font-size:15px}
+/* 분야 페이지 목록 도구 */
+.sec-tool{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.sec-tool .filters{margin-bottom:0}
+.sec-list .bz-pager{margin-top:18px}
+/* 가설 보고서: 우리 리포트 사례 카드 격자 */
+.hr-sgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.hr-sc a{display:flex;flex-direction:column;gap:8px;height:100%;min-height:170px;box-sizing:border-box;padding:14px 14px 12px;border:1px solid var(--rule);border-top:3px solid var(--slate);color:var(--ink);text-decoration:none}
+.hr-sc a:hover{border-color:var(--slate)}
+.hr-sc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.hr-sc-top .d{color:var(--mute)}
+.hr-sc strong{font-size:15px;line-height:1.5}
+.hr-sc-opp{font-size:13px;line-height:1.55;color:var(--sub);margin-top:auto}
+.hr-sc-opp b{color:#9a3412;margin-right:4px}
+.hr-sc-st{display:flex;gap:6px;font-size:12px}
