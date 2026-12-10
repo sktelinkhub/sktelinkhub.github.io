@@ -475,9 +475,22 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
             "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
             "검증 전": "새로 만들어져 다음 검증(월·목)에서 판정될 가설",
             "기각": "시장 조사에서 근거가 부족하거나 후퇴 사례가 더 많은 가설"}
+    def pend_row(h):
+        sg = sigs_of(h)
+        rows = "".join(sig_row(x, O, R) for x in sorted(sg, key=lambda x: x["idate"], reverse=True))
+        return (f'<li id="h-{E(h["id"])}"><details><summary><span class="bz-theme">{E(h.get("target", ""))}</span>'
+                f'<span class="hv-pn">{E(h["name"])}</span><span class="hv-pc">우리 사례 {len(sg)}건</span></summary>'
+                + (f'<p class="hv-pw">{E(h["why"])}</p>' if h.get("why") else "")
+                + f'<ul class="th-list">{rows}</ul></details></li>')
     for v, cls in HYP_VERDICTS:
         lst = groups.get(v) or []
         if not lst:
+            continue
+        if v == "검증 전":
+            nxt = "월·목 오전"
+            secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2>'
+                        f'<p class="th-crit">아직 시장 조사 전이라 판정·시사점이 없는 가설입니다. 다음 검증({nxt})에서 실제 사례·반대 근거·판정 이유·첫 액션이 채워집니다.</p>'
+                        f'<ul class="hv-pending">{"".join(pend_row(h) for h in lst)}</ul></section>')
             continue
         if v == "기각":
             secs.append(f'<details class="th-sec th-fold"><summary>기각 <span>{len(lst)}</span> <small>{desc[v]}</small></summary>{grid(lst)}</details>')

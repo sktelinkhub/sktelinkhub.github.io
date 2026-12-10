@@ -588,3 +588,22 @@ a.is-read:hover{opacity:.85}
 .hv-ch a{font-weight:700;color:var(--ink)}
 .hv-todo .d.due{color:var(--red);font-weight:700}
 .hv-in{font-size:12px;color:var(--slate);margin-left:6px}
+/* 가설 카드 크기 줄임 + 검증 전 한 줄 목록 */
+.hv-card{padding:12px 14px 10px;gap:6px}
+.hv-card h3{font-size:16px;line-height:1.5}
+.hv-card .th-sum{font-size:14px;line-height:1.6;color:var(--mute)}
+.hv-card .th-stat{font-size:12px}
+.hv-card details summary{font-size:13px}
+.th-sec>h2 .hv-v{font-size:14px;padding:1px 8px}
+.hv-pending{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.hv-pending>li{border-bottom:1px solid var(--rule)}
+.hv-pending summary{display:flex;align-items:baseline;gap:10px;padding:9px 2px;cursor:pointer;font-size:15px;line-height:1.5;list-style:none}
+.hv-pending summary::-webkit-details-marker{display:none}
+.hv-pending summary::before{content:"›";color:var(--mute);transition:transform .15s;display:inline-block}
+.hv-pending details[open] summary::before{transform:rotate(90deg)}
+.hv-pending .bz-theme{flex:none;font-size:12px}
+.hv-pn{flex:1}
+.hv-pc{flex:none;font-size:12px;color:var(--mute)}
+.hv-pw{margin:0 0 6px 22px;font-size:14px;color:var(--mute)}
+.hv-pending .th-list{margin:0 0 10px 22px}
+@media(max-width:600px){.hv-pending summary{flex-wrap:wrap}.hv-pc{width:100%;padding-left:22px}}
