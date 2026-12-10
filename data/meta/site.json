@@ -2,8 +2,8 @@
  "hit_url": "https://script.google.com/macros/s/AKfycbzXVbxNaBxVhFOAXoPzVZP4SFiYD5Eyhzx5ZFICGtJCat6g5jGKfq1uB7tZaU5Cbl1Z/exec",
  "kakao_key": "17a159b717d31658ceaece90a5cae165",
  "latest": {
-  "date": "2026-12-10",
-  "issue": 11
+  "date": "2026-12-11",
+  "issue": 12
  },
  "issues": [
   [
@@ -49,6 +49,10 @@
   [
    "2026-12-10",
    11
+  ],
+  [
+   "2026-12-11",
+   12
   ]
  ],
  "biz": [
