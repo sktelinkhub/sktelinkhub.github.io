@@ -621,3 +621,4 @@ a.is-read:hover{opacity:.85}
 .hv-empty{margin:0;font-size:14px;color:var(--mute)}
 .hv-empty a{color:var(--slate)}
 .hv-pending .bz-theme{min-width:86px;text-align:center;box-sizing:border-box}
+.hv-new{font-size:12px;font-weight:700;color:var(--red);border:1px solid var(--red);padding:0 6px}

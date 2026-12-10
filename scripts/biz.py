@@ -358,8 +358,6 @@ def hyp_progress(sigs, O):
         if st.get("next") and st["status"] != "종료":
             nxt.append(st["next"])
     parts = [f'{k} {cnt[k]}' for k in OPP_STATUS if cnt.get(k) and k != "검토 필요"]
-    if not parts:
-        parts = [f'검토 필요 {cnt.get("검토 필요", 0)}']
     if owners:
         parts.append("담당 " + "·".join(owners))
     if nxt:
@@ -400,13 +398,25 @@ def hcard(h, sigs, O, R):
         body.append('<details class="hv-hist"><summary>판정 이력</summary><ul>' + "".join(
             f'<li>{E(_md(x.get("date", "")))} <b>{E(x.get("verdict", ""))}</b> {E(x.get("note", ""))}</li>' for x in reversed(hist)) + "</ul></details>")
     rows = "".join(sig_row(x, O, R) for x in sorted(sigs, key=lambda x: x["idate"], reverse=True))
+    prog = hyp_progress(sigs, O)
+    # 최근 7일 안에 판정이 바뀌었으면 카드에 표시 (예: 12/14 더 지켜봄 → 추진 검토)
+    import datetime as _dt
+    badge = ""
+    if hist:
+        last = hist[-1]
+        if last.get("date", "") > (_dt.date.today() - _dt.timedelta(days=7)).isoformat():
+            prev = hist[-2]["verdict"] if len(hist) > 1 else ""
+            txt = (f'{prev} → {last.get("verdict", "")}' if prev and prev != last.get("verdict") else "판정 갱신")
+            if prev == "검증 전":
+                txt = "첫 판정"
+            badge = f'<span class="hv-new">{E(_md(last["date"]))} {E(txt)}</span>'
     chk = f'<span class="hv-chk">검증 {E(_md(h["checked"]))}</span>' if h.get("checked") else '<span class="hv-chk">아직 검증 전</span>'
     return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
-            f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{chk}</div>'
+            f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{badge}{chk}</div>'
             f'<h3>{E(h["name"])}</h3>'
             + (f'<p class="th-sum">{E(h["why"])}</p>' if h.get("why") else "")
             + "".join(body)
-            + f'<p class="th-stat">진행: {E(hyp_progress(sigs, O))}</p>'
+            + (f'<p class="th-stat">진행(Notion): {E(prog)}</p>' if prog else "")
             + f'<details class="th-sigs"><summary>우리 리포트에서 본 사례 {len(sigs)}건</summary><ul class="th-list">{rows}</ul></details>'
             + '</article>')
 
@@ -420,46 +430,6 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     R = "../"
     today = _dt.date.today().isoformat()
     hs = H.get("hypotheses", [])
-    names = {h["id"]: h["name"] for h in hs}
-    owner_of = {i: h["id"] for h in hs for i in h.get("signals", [])}
-    # 이번 주 바뀐 점
-    ch = sorted(H.get("changes", []), key=lambda x: x["date"], reverse=True)
-    def chlis(c):
-        return "".join(f'<li><span class="hv-d">{E(_md(c["date"]))}</span><span class="hv-k">{E(x.get("kind", ""))}</span>'
-                       + (f'<a href="#h-{E(x["id"])}">{E(names.get(x["id"], x["id"]))}</a> ' if x.get("id") else "")
-                       + f'{E(x.get("text", ""))}</li>' for x in c.get("items", []))
-    chh = ""
-    if ch:
-        wk = (_dt.date.today() - _dt.timedelta(days=7)).isoformat()
-        cur = [c for c in ch if c["date"] > wk] or ch[:1]
-        old = [c for c in ch if c not in cur]
-        chh = ('<section class="th-sec"><h2>이번 주 바뀐 점</h2><ul class="hv-ch">' + "".join(chlis(c) for c in cur) + "</ul>"
-               + (f'<details class="hv-old"><summary>이전 기록 {len(old)}회</summary><ul class="hv-ch">' + "".join(chlis(c) for c in old) + "</ul></details>" if old else "")
-               + "</section>")
-    # 이번 주 확인할 것 (Notion 상태·다음 확인일)
-    lim = (_dt.date.today() + _dt.timedelta(days=7)).isoformat()
-    todo = []
-    for it in all_items:
-        st = opp_state(it, O)
-        if st["status"] == "종료":
-            continue
-        if (st.get("next") and st["next"] <= lim) or st["status"] in ("검토 중", "추진"):
-            todo.append((st.get("next") or "9999", it, st))
-    todo.sort(key=lambda x: (x[0], x[1]["idate"]))
-    def todo_li(n, it, st):
-        due = " due" if st.get("next") and st["next"] <= today else ""
-        hid = owner_of.get(it["id"])
-        return (f'<li><span class="d{due}">{E(_md(st["next"])) if st.get("next") else "-"}</span><div>'
-                f'<a href="{R}{apath(it["id"])}">{E(it.get("opportunity") or it["headline"])}</a>'
-                f'<p class="op-opp"><span class="op-st">{E(st["status"])}</span>'
-                + (f'<span class="op-who">담당 {E(st["owner"])}</span>' if st.get("owner") else "")
-                + (f'<a class="hv-in" href="#h-{E(hid)}">가설: {E(names[hid])}</a>' if hid else "")
-                + "</p>"
-                + (f'<p class="op-memo"><b>메모</b> {E(st["memo"])}</p>' if st.get("memo") else "")
-                + (f'<a class="op-edit" href="{E(st["notion"])}" target="_blank" rel="noopener">Notion ›</a>' if st.get("notion") else "")
-                + "</div></li>")
-    todoh = ('<ul class="th-list hv-todo">' + "".join(todo_li(*t) for t in todo) + "</ul>") if todo else (
-        f'<p class="hv-empty">지금은 없습니다. <a href="{NOTION_BIZ_DB}" target="_blank" rel="noopener">Notion</a>에서 상태·담당자·다음 확인일을 넣으면 여기 모입니다.</p>')
     # 가설 카드
     groups = {v: [] for v, _ in HYP_VERDICTS}
     for h in hs:
@@ -506,8 +476,6 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
 <p class="th-head">우리 리포트 사례를 '기회 가설'로 묶고 시장을 따로 조사해 판정합니다 · 사례 연결 매일, 시장 검증 월·목 오전{upd}</p>
-{chh}
-<section class="th-sec"><h2>이번 주 확인할 것 <span>{len(todo)}</span> <small>Notion '검토 중'·'추진' 또는 7일 안 확인 예정</small></h2>{todoh}</section>
 {"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>
