@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-11",
+ "issue": 10,
+ "range": "2026.12.10 ~ 12.11",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "roaming",
+   "headline": "Proximus 산하 BICS, iBASIS 1억700만유로에 인수…로밍·도매 통합",
+   "score": 4,
+   "market": [
+    "벨기에 Proximus 그룹의 국제 도매통신 자회사 BICS가 12월 10일 프랑스 Tofane Global이 보유한 국제 도매통신 사업자 iBASIS를 현금 1억700만유로에 인수하기로 합의했습니다. 두 회사는 모두 통신사를 상대로 국제 음성·메시징·로밍·IoT 연결을 파는 도매 사업자로, 거래는 규제 승인을 거쳐 2027년 중반 마무리될 예정입니다.",
+    "Proximus Global은 두 회사가 비슷한 통신사용 플랫폼을 운영하고 있어 통합 효과를 스스로 통제할 수 있고, 단위 원가를 낮춰 이동통신·IoT·네트워크 API·차세대 통신에 대한 투자 여력을 키울 수 있다고 설명했습니다. iBASIS는 전 세계 1,400여 고객사를 두고 있으며, 인수 후 iBASIS 최고경영자가 BICS와 iBASIS 핵심 사업을 묶은 'Connect' 사업부를 이끌게 됩니다. 업계에서는 eSIM·IoT·새 로밍 모델로 수익 구조가 바뀌는 가운데 국제 음성·문자 도매 마진이 줄면서 규모를 키워 원가를 낮추려는 도매 사업자 간 통합이 이어지는 흐름으로 보고 있습니다."
+   ],
+   "implications": [
+    "국제 도매 시장이 소수 대형 허브 사업자 중심으로 재편되면, 국제전화·국제 SMS 착발신 경로를 구매하는 중소 사업자는 협상력이 줄고 거래 상대가 단일화될 위험이 커집니다. 거래처 집중도와 대체 경로를 다시 점검할 필요가 있습니다.",
+    "인수 명분이 음성 도매가 아니라 IoT·로밍·네트워크 API 투자 여력 확보라는 점에서, 도매 사업자의 수익원이 '통화·문자 물량'에서 '연결 관리·API·사기 방지' 같은 부가 서비스로 옮겨 가고 있음을 보여 줍니다.",
+    "SK텔링크는 통합 법인을 국제전화·국제 SMS 경로 공급처이자 CPaaS 제휴 후보로 동시에 보고, 통합 과정에서 요율·경로 정책이 바뀔 가능성에 대비해 다중 공급 구조를 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "iBASIS",
+     "what": "2025년 9월 호주 Telstra International의 국제 도매 음성·모바일·메시징 고객 계약과 인력을 장기 계약으로 인수해 호주·뉴질랜드로 거점을 넓히고, 태평양 섬나라 통신사의 국제 음성 독점 공급권도 넘겨받았습니다.",
+     "name": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/telstra/ibasis-buys-telstra-international-wholesale-assets/"
+    },
+    {
+     "who": "Tofane Global",
+     "what": "iBASIS 모회사 Tofane Global은 2022년 IoT 연결관리 플랫폼·MVNE 사업자 Simfony를 인수해, 원격 프로비저닝 eSIM 기반 IoT 회선의 주문·개통·과금 관리 기능을 iBASIS 도매 연결 상품에 얹었습니다(4년간 여섯 번째 인수).",
+     "name": "iBASIS",
+     "url": "https://ibasis.com/?p=8834"
+    }
+   ],
+   "opportunity": "도매 통합기 국제 경로 다변화·제휴 재점검",
+   "opp_detail": {
+    "target": "국제전화(국제전화·국제 SMS 도매 경로)",
+    "partner": "BICS·iBASIS 통합 법인 등 대형 국제 도매 허브 사업자, 대체 경로를 제공할 아시아 지역 도매 사업자",
+    "model": "통합 법인과는 경로 구매와 함께 IoT·네트워크 API 상품 재판매 제휴를 협의하고, 동시에 대체 경로 사업자와 복수 공급 계약을 맺어 요율 변동 위험을 분산하는 구조",
+    "next": "현재 국제전화·국제 SMS 착발신 물량 중 BICS·iBASIS 경유 비중을 집계해 통합 후 의존도를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "BICS",
+     "role": "주체",
+     "country": "벨기에"
+    },
+    {
+     "name": "Proximus Global",
+     "role": "주체",
+     "country": "벨기에"
+    },
+    {
+     "name": "iBASIS",
+     "role": "주체",
+     "country": "프랑스"
+    },
+    {
+     "name": "Tofane Global",
+     "role": "제휴",
+     "country": "프랑스"
+    },
+    {
+     "name": "Telstra",
+     "role": "사례",
+     "country": "호주"
+    },
+    {
+     "name": "Simfony",
+     "role": "사례",
+     "country": "네덜란드"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TelecomTV",
+     "url": "https://www.telecomtv.com/content/access-evolution/bics-snaps-up-ibasis-for-107m-56852/"
+    },
+    {
+     "name": "Telecoms.com",
+     "url": "https://www.telecoms.com/enterprise-telecoms/roaming-consolidation-as-bics-splashes-107-on-ibasis"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/10/bics-acquire-ibasis-undisclosed-deal"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Sunrise, Aduna와 번호확인·SIM 교체 확인 등 사기 방지 네트워크 API 출시",
+     "name": "Telecompaper",
+     "url": "https://www.telecompaper.com/news/sunrise-introduces-new-network-apis-in-partnership-with-aduna-to-protect-businesses-against-online-fraud--1591352",
+     "note": "스위스 Sunrise가 번호확인·SIM 교체·KYC 대조 API를 내놓음(직전 호와 같은 네트워크 API 주제라 참고로만 수록)."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "leo_b2b",
+   "headline": "Ooredoo 오만, Ka밴드 위성 'SAT-Connect' 출시…석유·광산 기업 겨냥",
+   "score": 3,
+   "market": [
+    "오만 통신사 Ooredoo Oman이 12월 10일 현지 위성통신 사업자 SatMENA와 함께 기업 전용 고처리량 Ka밴드 위성 서비스 'SAT-Connect'를 출시했습니다. 광케이블이나 5G가 닿지 않는 사막 캠프·시추 설비·해상 플랫폼 등을 위해 기존 Ku밴드 위성 회선을 더 넓은 대역폭과 낮은 비용으로 대체하는 것이 목표입니다.",
+    "주요 대상은 석유·가스, 광업, 물류, 정부·국방 고객입니다. 고객의 기존 기업 인터넷 회선에 점대점 또는 허브 방식으로 연결되며, 트래픽은 오만 국내의 Ooredoo 허브를 거쳐 데이터 통제·보안·데이터 주권·규제 준수를 맞출 수 있다고 회사는 설명했습니다. 지상 텔레포트와 Ka밴드 역량은 SatMENA가 맡고, Ooredoo는 24시간 현지 관제와 서비스 수준 협약(SLA)을 붙여 파는 구조입니다. 요금과 사용 위성은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "통신사가 위성 사업자의 용량을 받아 '현지 허브 경유·데이터 주권·SLA·관제'를 묶어 업종별 기업 상품으로 파는 모델이 저궤도뿐 아니라 정지궤도 Ka밴드에서도 확산되고 있습니다. 위성 재판매의 경쟁력이 위성 자체보다 운영·보안·현지 지원에서 갈린다는 뜻입니다.",
+    "국내에서도 LG유플러스가 KDDI 경유 재재판매로 스타링크 기업용 상품을 내놓는 등 재판매 사업자가 늘고 있어, 스타링크 망 재판매를 하는 SK텔링크는 요금보다 업종 패키지·이중화·관제 서비스로 차별화할 필요가 커졌습니다.",
+    "석유·광산·해상처럼 지상망이 없는 업종은 저궤도와 정지궤도 회선을 함께 쓰는 이중화 수요가 큽니다. SK텔링크는 기존 스타링크 재판매 상품에 정지궤도 백업 회선과 관제를 묶은 업종 패키지를 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "LG유플러스·KDDI",
+     "what": "LG유플러스는 2026년 하반기 KDDI가 확보한 스타링크 용량 일부를 재재판매 방식으로 받아 기업·공공 대상 위성 인터넷을 출시했으며, 육상 4종(약 11만~91만원)과 해상 4종 요금제를 운영하고 개인 고객은 받지 않습니다.",
+     "name": "전자신문",
+     "url": "https://www.etnews.com/20261207000368"
+    },
+    {
+     "who": "Paratus·Roke",
+     "what": "우간다 합작법인 Paratus Uganda는 12월 8일 스타링크 기반 'Essential Access'를 내놓고 할인 요금·현지 과금·우선 기술지원·설치를 묶어 의료·교육 기관부터, 이후 농업 단체·NGO로 넓혀 판매합니다.",
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/news/telecom-news-texmin-iti-ericsson-etisalat-uae-paratus-roke-starlink-129053"
+    },
+    {
+     "who": "Honeywell·Eutelsat",
+     "what": "Honeywell Aerospace는 12월 8일 Eutelsat Network Solutions와 계약해 기존 Ka밴드 기내 위성통신 JetWave X에 OneWeb 저궤도 회선을 더해 군·정부·VVIP 항공기 운영사에 멀티오빗 연결로 판매하기로 했습니다.",
+     "name": "Via Satellite",
+     "url": "https://www.satellitetoday.com/government-military/2026/12/08/honeywell-aerospace-adds-oneweb-leo-to-defense-connectivity-portfolio/"
+    }
+   ],
+   "opportunity": "스타링크 재판매에 업종 패키지·이중화 결합",
+   "opp_detail": {
+    "target": "위성(스타링크 망 재판매)",
+    "partner": "해운·에너지·건설 등 원격지 현장을 가진 기업, 정지궤도 Ka밴드 용량을 가진 위성 사업자",
+    "model": "스타링크 회선에 정지궤도 백업 회선·24시간 관제·SLA를 묶어 업종별 월정액 패키지로 판매하고, 관제·이중화 수수료로 회선 단가 경쟁을 피하는 구조",
+    "next": "현재 스타링크 기업 고객 중 이중화나 SLA를 요구한 사례를 업종별로 정리해 패키지 수요를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Ooredoo Oman",
+     "role": "주체",
+     "country": "오만"
+    },
+    {
+     "name": "SatMENA",
+     "role": "제휴",
+     "country": "오만"
+    },
+    {
+     "name": "LG유플러스",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "KDDI",
+     "role": "사례",
+     "country": "일본"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Paratus",
+     "role": "사례",
+     "country": "우간다"
+    },
+    {
+     "name": "Roke",
+     "role": "사례",
+     "country": "우간다"
+    },
+    {
+     "name": "Honeywell",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Eutelsat",
+     "role": "사례",
+     "country": "유럽"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21260-ooredoo-oman-and-satmena-launch-ka-band-satellite-service-for-verticals.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
