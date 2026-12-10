@@ -458,7 +458,6 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
         if v == "검증 전":
             nxt = "월·목 오전"
             secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2>'
-                        f'<p class="th-crit">시장 조사 전이라 아직 판정·시사점이 없습니다. 다음 검증({nxt})에서 채워집니다.</p>'
                         f'<ul class="hv-pending">{"".join(pend_row(h) for h in lst)}</ul></section>')
             continue
         if v == "기각":
@@ -477,7 +476,6 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
 <div class="th-board">
 <details class="hv-guide" open data-remember="opp-guide"><summary>기회 보드는 이렇게 만들어집니다</summary>
 <div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: 사업 인텔리전스 - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 → 다음 액션 - 추진 검토·더 지켜봄·기각, 판정 이유와 첫 액션."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></details>
-<p class="th-head">사례 연결 매일 · 시장 검증 월·목 오전{upd}</p>
 {"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>
