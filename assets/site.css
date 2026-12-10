@@ -9,7 +9,7 @@ html{scroll-padding-top:20px}
 a{color:inherit;text-decoration:none}
 a:hover .t,a.t:hover,.u:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible,input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px)}
 .serif{font-family:"Noto Serif KR",serif}
 /* header */
 .top{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;font-size:13px;color:var(--mute);padding:14px 0 0}
@@ -95,7 +95,7 @@ nav.cats a[aria-current]{font-weight:700}
 .list>li[hidden]{display:none}
 .list .d{font-size:14px;color:var(--mute);padding-top:2px}
 .list h3{margin:2px 0 4px;font-size:18px;line-height:1.45}
-.list p{margin:0;color:var(--mute);font-size:15px;max-width:75ch}
+.list p{margin:0;color:var(--mute);font-size:15px}
 .empty-msg{color:var(--mute);padding:20px 0}
 /* article */
 .crumb{font-size:14px;color:var(--mute);padding:20px 0 0}
@@ -178,7 +178,7 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .letter-lead .hero-main h2{max-width:none;text-wrap:pretty}
 .letter-lead .pts,.letter-lead .why{max-width:none}
 /* article prose */
-.prose{font-size:17px;line-height:1.85;max-width:44em}
+.prose{font-size:17px;line-height:1.85}
 .prose p{margin:0 0 18px}
 .prose .subt{font:700 20px/1.45 "Noto Sans KR",sans-serif;margin:0 0 18px}
 .prose .imp{font:700 18px/1.4 "Noto Sans KR",sans-serif;margin:30px 0 14px;padding-top:22px;border-top:1px solid var(--rule)}
@@ -308,7 +308,7 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .bz-list h3{font:700 19px/1.45 "Noto Serif KR",serif;margin:0 0 6px}
 .bz-list h3 a{color:var(--ink)}
 .bz-list h3 a:hover{text-decoration:underline;text-underline-offset:3px}
-.bz-list p{margin:0;color:var(--sub);font-size:15px;line-height:1.7;max-width:760px}
+.bz-list p{margin:0;color:var(--sub);font-size:15px;line-height:1.7}
 .bz-list p.bz-opp{margin-top:6px;font-size:14px;color:#9a3412}
 .bz-pager{display:flex;justify-content:center;gap:6px;margin:26px 0 10px}
 .bz-pager button{min-width:38px;height:38px;border:1px solid var(--line);background:var(--bg);font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
@@ -643,7 +643,7 @@ a.is-read:hover{opacity:.85}
 .hv-act b{color:var(--mute);margin-right:4px}
 .hv-foot{margin:2px 0 0;display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--mute)}
 .hv-foot a{color:var(--slate);font-weight:700;white-space:nowrap}
-.hr-page{max-width:860px}
+.hr-page{max-width:none}
 .hr-crumb{margin:16px 0 10px;font-size:14px}
 .hr-crumb a{color:var(--slate)}
 .hr-title{font:700 24px/1.45 "Noto Sans KR",sans-serif;margin:10px 0 6px}
