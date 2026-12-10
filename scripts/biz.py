@@ -424,19 +424,18 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     owner_of = {i: h["id"] for h in hs for i in h.get("signals", [])}
     # 이번 주 바뀐 점
     ch = sorted(H.get("changes", []), key=lambda x: x["date"], reverse=True)
-    def chblock(c, latest):
-        lis = "".join(f'<li><span class="hv-k">{E(x.get("kind", ""))}</span>'
-                      + (f'<a href="#h-{E(x["id"])}">{E(names.get(x["id"], x["id"]))}</a> ' if x.get("id") else "")
-                      + f'{E(x.get("text", ""))}</li>' for x in c.get("items", []))
-        t = f'{_md(c["date"])} 검증'
-        return (f'<div class="th-month"><h3>{t}</h3><ul class="hv-ch">{lis}</ul></div>' if latest else
-                f'<details class="th-month"><summary>{t}</summary><ul class="hv-ch">{lis}</ul></details>')
+    def chlis(c):
+        return "".join(f'<li><span class="hv-d">{E(_md(c["date"]))}</span><span class="hv-k">{E(x.get("kind", ""))}</span>'
+                       + (f'<a href="#h-{E(x["id"])}">{E(names.get(x["id"], x["id"]))}</a> ' if x.get("id") else "")
+                       + f'{E(x.get("text", ""))}</li>' for x in c.get("items", []))
     chh = ""
     if ch:
-        chh = '<section class="th-sec"><h2>이번 주 바뀐 점</h2>' + chblock(ch[0], True) + "".join(chblock(c, False) for c in ch[1:6])
-        if len(ch) > 6:
-            chh += '<details class="th-month"><summary>이전 기록 더 보기</summary>' + "".join(chblock(c, False) for c in ch[6:]) + "</details>"
-        chh += "</section>"
+        wk = (_dt.date.today() - _dt.timedelta(days=7)).isoformat()
+        cur = [c for c in ch if c["date"] > wk] or ch[:1]
+        old = [c for c in ch if c not in cur]
+        chh = ('<section class="th-sec"><h2>이번 주 바뀐 점</h2><ul class="hv-ch">' + "".join(chlis(c) for c in cur) + "</ul>"
+               + (f'<details class="hv-old"><summary>이전 기록 {len(old)}회</summary><ul class="hv-ch">' + "".join(chlis(c) for c in old) + "</ul></details>" if old else "")
+               + "</section>")
     # 이번 주 확인할 것 (Notion 상태·다음 확인일)
     lim = (_dt.date.today() + _dt.timedelta(days=7)).isoformat()
     todo = []
@@ -460,7 +459,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
                 + (f'<a class="op-edit" href="{E(st["notion"])}" target="_blank" rel="noopener">Notion ›</a>' if st.get("notion") else "")
                 + "</div></li>")
     todoh = ('<ul class="th-list hv-todo">' + "".join(todo_li(*t) for t in todo) + "</ul>") if todo else (
-        f'<p class="empty-msg">이번 주 확인할 항목이 없습니다. <a href="{NOTION_BIZ_DB}" target="_blank" rel="noopener">Notion 사업 인텔리전스 아카이브</a>에서 상태·담당자·다음 확인일을 입력하면 여기에 모입니다.</p>')
+        f'<p class="hv-empty">지금은 없습니다. <a href="{NOTION_BIZ_DB}" target="_blank" rel="noopener">Notion</a>에서 상태·담당자·다음 확인일을 넣으면 여기 모입니다.</p>')
     # 가설 카드
     groups = {v: [] for v, _ in HYP_VERDICTS}
     for h in hs:
@@ -489,7 +488,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
         if v == "검증 전":
             nxt = "월·목 오전"
             secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2>'
-                        f'<p class="th-crit">아직 시장 조사 전이라 판정·시사점이 없는 가설입니다. 다음 검증({nxt})에서 실제 사례·반대 근거·판정 이유·첫 액션이 채워집니다.</p>'
+                        f'<p class="th-crit">시장 조사 전이라 아직 판정·시사점이 없습니다. 다음 검증({nxt})에서 채워집니다.</p>'
                         f'<ul class="hv-pending">{"".join(pend_row(h) for h in lst)}</ul></section>')
             continue
         if v == "기각":
@@ -506,9 +505,9 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     out = B.head(f"기회 보드 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
-<p class="th-head">사업 인텔리전스에서 본 사례를 '기회 가설'로 묶고, 가설마다 시장 전체를 따로 조사해 판정합니다. 새 분석은 매일 관련 가설에 연결되고, 시장 검증은 매주 월·목 오전에 다시 합니다.{upd}</p>
+<p class="th-head">우리 리포트 사례를 '기회 가설'로 묶고 시장을 따로 조사해 판정합니다 · 사례 연결 매일, 시장 검증 월·목 오전{upd}</p>
 {chh}
-<section class="th-sec"><h2>이번 주 확인할 것 <span>{len(todo)}</span></h2><p class="th-crit">Notion에서 '검토 중'·'추진'이거나 다음 확인일이 7일 안에 있는 기회</p>{todoh}</section>
+<section class="th-sec"><h2>이번 주 확인할 것 <span>{len(todo)}</span> <small>Notion '검토 중'·'추진' 또는 7일 안 확인 예정</small></h2>{todoh}</section>
 {"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>

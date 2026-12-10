@@ -607,3 +607,17 @@ a.is-read:hover{opacity:.85}
 .hv-pw{margin:0 0 6px 22px;font-size:14px;color:var(--mute)}
 .hv-pending .th-list{margin:0 0 10px 22px}
 @media(max-width:600px){.hv-pending summary{flex-wrap:wrap}.hv-pc{width:100%;padding-left:22px}}
+/* 기회 가설 보드 상단 압축 */
+.th-board .th-head{font-size:14px;margin:0}
+.th-board .th-head .op-upd{margin-left:6px}
+.th-board .th-sec{margin-top:22px}
+.th-board .th-sec>h2{font-size:17px;margin:0 0 6px;padding-bottom:6px}
+.th-board .th-sec>h2 small{font-size:12px;font-weight:400;color:var(--mute);margin-left:6px}
+.th-board .th-crit{margin:0 0 8px}
+.hv-ch{font-size:14px}
+.hv-ch li{padding:5px 0}
+.hv-d{font-size:12px;color:var(--mute);margin-right:8px}
+.hv-old summary{font-size:13px;color:var(--slate);cursor:pointer;padding:4px 0}
+.hv-empty{margin:0;font-size:14px;color:var(--mute)}
+.hv-empty a{color:var(--slate)}
+.hv-pending .bz-theme{min-width:86px;text-align:center;box-sizing:border-box}
