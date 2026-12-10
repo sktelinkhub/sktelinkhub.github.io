@@ -409,7 +409,7 @@ def hcard(h, sigs, O, R):
             txt = (f'{prev} → {last.get("verdict", "")}' if prev and prev != last.get("verdict") else "판정 갱신")
             if prev == "검증 전":
                 txt = "첫 판정"
-            badge = f'<span class="hv-new">{E(_md(last["date"]))} {E(txt)}</span>'
+            badge = f'<span class="hv-chg">{E(_md(last["date"]))} {E(txt)}</span>'
     chk = f'<span class="hv-chk">검증 {E(_md(h["checked"]))}</span>' if h.get("checked") else '<span class="hv-chk">아직 검증 전</span>'
     return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
             f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{badge}{chk}</div>'
@@ -444,26 +444,14 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
             "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
             "검증 전": "새로 만들어져 다음 검증(월·목)에서 판정될 가설",
             "기각": "시장 조사에서 근거가 부족하거나 후퇴 사례가 더 많은 가설"}
-    def pend_row(h):
-        sg = sigs_of(h)
-        rows = "".join(sig_row(x, O, R) for x in sorted(sg, key=lambda x: x["idate"], reverse=True))
-        return (f'<li id="h-{E(h["id"])}"><details><summary><span class="bz-theme">{E(h.get("target", ""))}</span>'
-                f'<span class="hv-pn">{E(h["name"])}</span><span class="hv-pc">우리 사례 {len(sg)}건</span></summary>'
-                + (f'<p class="hv-pw">{E(h["why"])}</p>' if h.get("why") else "")
-                + f'<ul class="th-list">{rows}</ul></details></li>')
     for v, cls in HYP_VERDICTS:
         lst = groups.get(v) or []
         if not lst:
             continue
-        if v == "검증 전":
-            nxt = "월·목 오전"
-            secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2>'
-                        f'<ul class="hv-pending">{"".join(pend_row(h) for h in lst)}</ul></section>')
-            continue
         if v == "기각":
             secs.append(f'<details class="th-sec th-fold"><summary>기각 <span>{len(lst)}</span> <small>{desc[v]}</small></summary>{grid(lst)}</details>')
         else:
-            secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2><p class="th-crit">{desc[v]}</p>{grid(lst)}</section>')
+            secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2>{grid(lst)}</section>')
     un = [byid[i] for i in H.get("unassigned", []) if i in byid]
     seen = {i for h in hs for i in h.get("signals", [])} | set(H.get("unassigned", []))
     un += [it for it in all_items if it["id"] not in seen]
@@ -474,8 +462,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     out = B.head(f"기회 보드 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
-<details class="hv-guide" open data-remember="opp-guide"><summary>기회 보드는 이렇게 만들어집니다</summary>
-<div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: 사업 인텔리전스 - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 → 다음 액션 - 추진 검토·더 지켜봄·기각, 판정 이유와 첫 액션."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></details>
+<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: 사업 인텔리전스 - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 → 다음 액션 - 추진 검토·더 지켜봄·기각, 판정 이유와 첫 액션."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
 {"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>

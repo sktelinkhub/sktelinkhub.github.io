@@ -621,7 +621,7 @@ a.is-read:hover{opacity:.85}
 .hv-empty{margin:0;font-size:14px;color:var(--mute)}
 .hv-empty a{color:var(--slate)}
 .hv-pending .bz-theme{min-width:86px;text-align:center;box-sizing:border-box}
-.hv-new{font-size:12px;font-weight:700;color:var(--red);border:1px solid var(--red);padding:0 6px}
+.hv-chg{font-size:12px;font-weight:700;color:var(--red);border:1px solid var(--red);padding:0 6px}
 /* 기회 보드 안내 이미지 */
 .hv-guide{margin:16px 0 4px}
 .hv-guide>summary{cursor:pointer;font-size:13px;color:var(--slate);padding:2px 0 8px}
@@ -630,3 +630,8 @@ a.is-read:hover{opacity:.85}
 :root[data-theme=dark] .hv-gimg{opacity:.92}
 .hv-swipe{display:none;margin:4px 0 0;font-size:12px;color:var(--mute);text-align:right}
 @media(max-width:760px){.hv-swipe{display:block}}
+/* 판정별 카드 색: 위 테두리 + 배지 */
+.hv-guide{margin:16px 0 0}
+.hv-card.hv-new{border-top-color:var(--slate)}
+.hv-card.hv-no{border-top-color:var(--line);opacity:.75}
+.hv-card.hv-no:hover{opacity:1}
