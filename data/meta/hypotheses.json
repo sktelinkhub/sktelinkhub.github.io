@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "next_check": "",
  "hypotheses": [
   {
@@ -12,7 +12,8 @@
     "2026-11-30-51",
     "2026-12-01-51",
     "2026-12-02-51",
-    "2026-12-03-51"
+    "2026-12-03-51",
+    "2026-12-08-51"
    ],
    "created": "2026-12-10",
    "verdict": "추진 검토",
@@ -121,19 +122,131 @@
    "id": "inbound-benefit-bundle",
    "name": "방한 외국인에게는 교통카드·쇼핑·통신 혜택을 하나로 묶은 상품이 따로 파는 상품보다 잘 팔린다",
    "target": "Smart Card",
-   "why": "교통카드를 쇼핑·관광 혜택과 묶은 방한 외국인 상품이 늘면, 교통카드 제작·O/S 관리 수요가 어디서(관광·유통 업체 등) 생기는지가 달라지는지 검증할 가설입니다.",
+   "why": "외국인 결합 카드는 카드사·핀테크·백화점이 발급 주체로 나서고 있고, 코나아이처럼 제작과 운영을 직접 맡는 사례도 있습니다. 그러나 이런 흐름이 교통카드 제조·O/S 외부 발주 수요를 실제로 늘리거나 발주처를 바꾸는지는 확인하지 못했습니다.",
    "signals": [
     "2026-11-30-54",
     "2026-11-30-55",
     "2026-12-04-54"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "더 지켜봄",
+   "reason": "우리 보고서와 별개로 롯데카드(누적 25만 장), 코나아이 NOL World(3개월 1만 장), WOWPASS(가입자 300만 명) 등 3곳 이상의 상용 사례는 확인했습니다. 다만 결합 상품이 단품보다 잘 팔린다는 비교 데이터가 없고, 2027년 1월 오픈루프 도입이라는 반대 흐름이 있으며, 교통카드 제조·O/S 발주처가 바뀌는지도 확인되지 않았습니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "교통카드 기능에 쇼핑·관광 할인과 환전·결제를 합친 외국인 전용 선불카드는 롯데카드·롯데백화점, 코나아이·우리은행·놀유니버스, WOWPASS 등 여러 사업자가 실제로 판매하고 있으며 발급량도 늘고 있습니다(롯데 누적 25만 장, WOWPASS 가입자 약 300만 명). 다만 결합 상품이 단품보다 더 잘 팔린다는 비교 판매 데이터는 찾지 못했고, 통신까지 묶은 사례도 이번 조사에서는 확인하지 못했습니다. 2026년 3월부터 서울 지하철 승차권을 해외카드로 살 수 있게 되었고 2027년 1월에는 해외카드로 바로 타는 오픈루프 결제가 도입될 예정이어서, 실물 교통카드 수요를 줄일 수 있는 반대 흐름도 함께 나타나고 있습니다.",
+    "cases": [
+     {
+      "who": "롯데카드·롯데백화점",
+      "what": "2026년 10월 롯데백화점 본점에서 선불 교통카드 기능이 들어간 외국인 전용 '투어리스트 멤버십 X 체크인서울' 카드를 출시했습니다. 롯데면세점·세븐일레븐·롯데마트 10% 할인 등 약 70개 제휴처 혜택을 담았습니다.",
+      "date": "2026-10-12",
+      "country": "한국",
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000339284"
+     },
+     {
+      "who": "롯데백화점",
+      "what": "외국인 멤버십 카드의 누적 발급량이 25만 장을 넘었고, 최근에는 본점에서만 하루 1,000장 이상 발급되고 있습니다. 이용자의 90% 이상이 계열사 결제나 교통카드 용도로 썼다고 밝혔습니다.",
+      "date": "2026-10-12",
+      "country": "한국",
+      "name": "MTN 머니투데이방송",
+      "url": "https://news.mtn.co.kr/news-detail/2026101211012644479"
+     },
+     {
+      "who": "코나아이·우리은행·놀유니버스",
+      "what": "교통카드 기능과 전국 결제 기능을 갖춘 외국인 전용 선불카드 'NOL World 카드'가 2026년 5월 정식 출시 후 약 3개월 만에 발급 1만 장을 넘었습니다. 카드 제작과 운영은 코나아이가 직접 맡고 있습니다.",
+      "date": "2026-09-16",
+      "country": "한국",
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000334922"
+     },
+     {
+      "who": "코나아이·우리은행·놀유니버스",
+      "what": "NOL World 카드는 올리브영·무신사·다이소 등 제휴 매장 할인, 공연 티켓 혜택, 갤럭시 스마트폰 대여 10% 할인을 교통·결제 기능과 함께 묶었습니다. 인천공항 우리은행 환전소에서 받을 수 있습니다.",
+      "date": "2026-07-09",
+      "country": "한국",
+      "name": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/banking-finance/20260709/from-k-pop-concerts-to-olive-young-new-travel-card-taps-foreign-tourist-spending"
+     },
+     {
+      "who": "문화체육관광부·한국관광공사",
+      "what": "2026년 10월 부산에서 'K-투어 패스'를 1만5천 원에 시범 출시했습니다(시범). 교통 할인, 관광지 무료입장, 제휴 할인을 묶었고, 공항·역 키오스크에서 교통·결제 겸용 실물 스마트카드도 받을 수 있습니다. 2027년까지 지방공항 중심의 5개 권역으로 넓힐 계획입니다.",
+      "date": "2026-10-01",
+      "country": "한국",
+      "name": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261001/koreas-new-k-tour-pass-offers-foreign-travelers-gateway-beyond-seoul"
+     },
+     {
+      "who": "WOWPASS(오렌지스퀘어)",
+      "what": "환전·결제·교통을 하나로 묶은 외국인 선불카드로, 가입자가 2024년 4월 약 100만 명에서 2026년 3월 약 300만 명으로 늘었습니다. 2025년 매출은 253억 원이었습니다(90일 창 이전 보도).",
+      "date": "2026-04-04",
+      "country": "한국",
+      "name": "이코노미스트",
+      "url": "https://economist.co.kr/article/view/ecn202603310058"
+     },
+     {
+      "who": "롯데카드 외 업계",
+      "what": "롯데카드 '체크인서울' 키오스크가 1월 약 30대에서 149대로 늘었습니다. 금융위원회 지정으로 외국인 선불카드의 무인증 충전 한도도 50만 원에서 100만 원으로 올라, 외국인 전용 선불카드 시장이 커지고 있습니다.",
+      "date": "2026-10-02",
+      "country": "한국",
+      "name": "뉴데일리 경제",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/02/2026100200124.html"
+     }
+    ],
+    "counter": [
+     {
+      "what": "하나카드가 티머니, 비자·마스터 등 글로벌 브랜드와 손잡고 2027년 1월부터 서울 시내버스를 시작으로 해외 발급 카드를 교통카드처럼 바로 찍을 수 있게 할 계획입니다(발표). 시행되면 외국인이 별도 교통카드를 살 필요가 줄어듭니다.",
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000336140"
+     },
+     {
+      "what": "서울시는 2026년 3월 17일부터 지하철 1~8호선 273개 역 신규 발매기 440대에서 해외카드와 간편결제로 기후동행카드 단기권과 1회권을 살 수 있게 했습니다. 환전 후 선불 교통카드를 사야 하는 불편이 줄었습니다.",
+      "name": "서울특별시 교통분야 누리집",
+      "url": "https://news.seoul.go.kr/traffic/archives/516544"
+     }
+    ],
+    "size": [
+     {
+      "value": "14조 180억 원(+48.5%)",
+      "what": "2026년 1~8월 외국인 관광객 카드 소비액이며, 같은 기간 방한객은 1,505만 명(+21.6%)입니다.",
+      "name": "뉴데일리 경제",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/02/2026100200124.html"
+     },
+     {
+      "value": "약 300만 명",
+      "what": "2026년 3월 기준 WOWPASS(환전·결제·교통 결합 선불카드) 누적 가입자 수입니다.",
+      "name": "이코노미스트",
+      "url": "https://economist.co.kr/article/view/ecn202603310058"
+     },
+     {
+      "value": "25만 장 이상",
+      "what": "롯데백화점 외국인 멤버십(교통카드 겸용) 카드의 누적 발급량입니다(2026년 10월 기준).",
+      "name": "MTN 머니투데이방송",
+      "url": "https://news.mtn.co.kr/news-detail/2026101211012644479"
+     }
+    ],
+    "queries": [
+     "외국인 관광객 교통카드 혜택 결합 출시 2026",
+     "코리아 투어 카드 판매 외국인 2026",
+     "WOWPASS 발급 외국인 선불카드 2026",
+     "외국인 전용 선불카드 교통 출시 11월 2026 관광객",
+     "해외 발급 카드 지하철 버스 탑승 오픈루프 외국인 이용 실적",
+     "Welcome Suica Mobile tourists sales 2026",
+     "외국인 관광 카드 판매 부진 종료 중단 코리아투어카드",
+     "하나카드 해외카드 교통카드 2027년 1월 버스 오픈루프 외국인",
+     "체크인서울 롯데카드 외국인 선불카드 발급 2026"
+    ]
+   },
+   "next": {
+    "question": "롯데 체크인서울이나 WOWPASS처럼 교통 기능이 들어간 외국인 선불카드의 실물 카드 제조와 교통 O/S는 누가 맡고 있으며, 2027년 오픈루프 도입 뒤 발급량이 어떻게 변하는가?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "외국인 결합 카드 상용 사례 3곳은 확인했으나 단품보다 잘 팔린다는 비교 자료가 없고, 2027년 1월 해외카드 직접 탑승 도입이 반대 흐름입니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "스마트카드"
@@ -143,7 +256,7 @@
    "id": "satellite-resale-redundancy",
    "name": "저궤도 위성 통신은 기업·공공 고객에게 재판매·이중화 회선·업종별 패키지로 팔리는 B2B 시장이 커진다",
    "target": "위성",
-   "why": "위성 회선을 직접 만들지 않아도 재판매·회선 이중화·업종 패키지로 B2B 매출을 만들 수 있는지가 관건입니다.",
+   "why": "국내에서도 스타링크가 직판과 재판매(SK텔링크·KT SAT)를 합쳐 약 3,300회선까지 늘었고 해운·항공·어선·공공 분야로 쓰임이 확인되어, 국내 B2B 위성 재판매 흐름 자체는 실제로 나타나고 있습니다. 다만 '이중화 회선'으로 명시된 국내 신규 기업 계약은 이번 90일 범위에서 별도로 확인하지 못했습니다.",
    "signals": [
     "2026-11-25-55",
     "2026-11-30-52",
@@ -151,15 +264,137 @@
     "2026-12-03-52",
     "2026-12-04-52",
     "2026-12-07-52",
-    "2026-12-11-52"
+    "2026-12-11-52",
+    "2026-12-08-52"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "더 지켜봄",
+   "reason": "최근 90일 내 우리 보고서 밖 실제 상용 출시·도입은 3건(알래스카 커뮤니케이션즈, NTT 도코모 비즈니스, 대한항공·아시아나)이고 발표·계약 단계가 2건(AT&T–아마존 레오, KT SAT–스카일로)이었습니다. 다만 스타링크의 재판매 도매가 인상(KT SAT 해상 요금 약 53%↑)이라는 수익성 반대 신호가 뚜렷해 추진 확정보다는 관찰이 적절합니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "최근 90일 동안 해외에서는 통신사가 저궤도 위성을 기업용 이중화·원격지 회선으로 묶어 파는 흐름이 이어졌습니다(알래스카 커뮤니케이션즈 재판매 개시, NTT 도코모 비즈니스 신형 단말 출시, AT&T–아마존 레오 번들 계약). 국내에서도 2026년 9월 말 기준 약 3,300회선이 직판과 재판매(SK텔링크·KT SAT)로 개통됐고 항공·해운·공공 분야로 쓰임이 넓어지고 있습니다. 다만 스타링크가 재판매사 도매가를 올려 KT SAT 해상 추가 데이터 요금이 약 53% 오르는 등 재판매 수익성을 압박하는 신호가 함께 나왔습니다.",
+    "cases": [
+     {
+      "who": "Alaska Communications (ATN International 계열)",
+      "what": "스타링크 공인 재판매사 계약을 마치고 에너지·광업·운송·의료 등 기업 고객에게 광케이블·고정무선의 백업(페일오버) 회선으로 설치·관리포털·통합청구까지 묶어 판매하기 시작했습니다.",
+      "date": "2026-10-14",
+      "country": "미국",
+      "name": "Fiber Broadband Association",
+      "url": "https://fiberbroadband.org/2026/10/14/alaska-communications-becomes-authorized-reseller-with-starlink/"
+     },
+     {
+      "who": "NTT 도코모 비즈니스",
+      "what": "기업용 스타링크 사업에 신형 평판 안테나(Performance Gen3)를 2026년 12월 1일부터 공급하기 시작했으며, 어선·상선·원격 건설현장·발전소 등을 대상으로 설치·망설계를 함께 제공합니다. 10월에는 500GB 등 데이터 요금 선택지도 늘렸습니다.",
+      "date": "2026-12-01",
+      "country": "일본",
+      "name": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/ntt-docomo-business-starlink-performance-gen3-satellite-communications-2026.html"
+     },
+     {
+      "who": "AT&T Business · Amazon Leo",
+      "what": "AT&T가 아마존 레오 저궤도 위성망을 자사 광케이블·5G와 묶어 기업·공공 고객에게 이중화(페일오버) 관리형 서비스로 팔기로 전략 계약을 맺었습니다(발표). 단계적 배포 예정이며 구체적 출시 시점과 요금은 추후 공개라고 밝혔습니다.",
+      "date": "2026-09-08",
+      "country": "미국",
+      "name": "AT&T Newsroom",
+      "url": "https://about.att.com/story/2026/amazon-leo-satellite.html"
+     },
+     {
+      "who": "KT SAT · Skylo",
+      "what": "KT SAT이 스카일로의 3GPP NTN 기반 위성 IoT 서비스를 국내에서 판매할 권리를 갖는 계약을 맺었습니다(계약 체결, 출시일 미정). 과기정통부 국경간 공급협정 승인과 기술검증·시범 후 해운·물류 자산추적 등에 출시할 계획입니다.",
+      "date": "2026-11-11",
+      "country": "한국",
+      "name": "CEO스코어데일리",
+      "url": "https://www.ceoscoredaily.com/page/view/2026111114235162460"
+     },
+     {
+      "who": "대한항공 · 아시아나항공",
+      "what": "2026년 9월 15일부터 일부 항공기에서 스타링크 기반 무료 기내 와이파이를 제공하기 시작했습니다. 국내 항공 업종에서 저궤도 위성 도입이 실제 상용 단계로 들어선 사례입니다.",
+      "date": "2026-09-15",
+      "country": "한국",
+      "name": "뉴시스",
+      "url": "https://nwww.newsis.com/view/NISX20261203_0003894764"
+     },
+     {
+      "who": "제주특별자치도",
+      "what": "2026년 어선 안전 지원사업으로 스타링크·원웹 저궤도 위성 단말 도입을 보조하며 예산은 약 9억2,436만원입니다. 국정원이 내부망 직결이 아니어서 보안성 검토가 필요 없다고 본 것으로 전해졌습니다.",
+      "date": "2026-03-25",
+      "country": "한국",
+      "name": "이데일리(다음 뉴스)",
+      "url": "https://v.daum.net/v/20260325171004817"
+     },
+     {
+      "who": "Ooredoo Qatar",
+      "what": "스타링크 공인 재판매사가 되어 B2B 포트폴리오에 지상망 장애 대비 이중화 계층으로 추가했다고 밝혔습니다. 다만 요금·초기 고객 등 상용 조건은 공개되지 않았습니다(발표 수준).",
+      "date": "2026-04-06",
+      "country": "카타르",
+      "name": "MEA Tech Watch",
+      "url": "https://meatechwatch.com/?p=49923"
+     }
+    ],
+    "counter": [
+     {
+      "what": "스타링크가 전 세계 재판매사 도매가를 인상해 KT SAT 해상 추가 50GB 요금이 11월 1일부터 19만원에서 29만1,000원으로 약 53% 올랐고, SK텔링크도 유사한 요청을 받아 검토 중인 것으로 보도됐습니다. 재판매 마진과 고객 가격 경쟁력에 부담이 되는 신호입니다.",
+      "name": "에너지경제신문 (2026-11-02)",
+      "url": "https://m.ekn.kr/view.php?key=20261102028414193"
+     },
+     {
+      "what": "산림청의 스타링크+LTE 펨토셀 산불 통신망 사업(18억원)은 인증·장애책임·보안검토 범위가 불명확하고 대기업 입찰 제한, 통신사 2곳 이중 운영 요건 등으로 유찰 가능성이 거론됐습니다. 공공 패키지 판매에 제도적 장벽이 남아 있음을 보여줍니다.",
+      "name": "이데일리(다음 뉴스, 2026-03-25)",
+      "url": "https://v.daum.net/v/20260325171004817"
+     },
+     {
+      "what": "파푸아뉴기니 규제당국이 무면허를 이유로 스타링크 서비스 중단을 요구해 전면 철수했고 단말 사용 시 처벌 가능성도 경고했습니다(기사 게재일은 확인하지 못함). 국가별 인허가·주권 이슈가 사업 연속성 위험이 될 수 있습니다.",
+      "name": "RNZ",
+      "url": "https://www.rnz.co.nz/international/pacific-news/582834/starlink-withdraws-satellite-services-from-papua-new-guinea"
+     }
+    ],
+    "size": [
+     {
+      "value": "약 3,300회선",
+      "what": "2026년 9월 말 기준 국내 스타링크 회선 수(스타링크코리아 직판 + SK텔링크·KT SAT 재판매 합계)로, 1년차 목표 약 2,100명을 10개월 안에 넘겼습니다.",
+      "name": "뉴시스 (2026-12-06)",
+      "url": "https://nwww.newsis.com/view/NISX20261203_0003894764"
+     },
+     {
+      "value": "척당 월 80만원",
+      "what": "해양수산부가 2026년 2월부터 국제 필수·지정 선박의 저궤도 위성 인터넷 이용료를 척당 월 80만원 지원하고 있습니다.",
+      "name": "뉴시스 (2026-12-06)",
+      "url": "https://nwww.newsis.com/view/NISX20261203_0003894764"
+     },
+     {
+      "value": "약 9억2,436만원",
+      "what": "제주도 2026년 어선 저궤도 위성 단말 지원 예산입니다.",
+      "name": "이데일리(다음 뉴스)",
+      "url": "https://v.daum.net/v/20260325171004817"
+     }
+    ],
+    "queries": [
+     "Starlink Business reseller telco enterprise backup launch November 2026",
+     "OneWeb Eutelsat enterprise distribution partner agreement maritime energy 2026",
+     "스타링크 기업 이중화 회선 출시 2026 해상 공공",
+     "\"authorized reseller\" Starlink OR OneWeb OR \"Amazon Leo\" enterprise December 2026",
+     "Amazon Leo enterprise customers telecom partner commercial service launch 2026",
+     "저궤도 위성 B2B 재판매 KT SAT LG유플러스 원웹 2026년 11월",
+     "telco launches Starlink business failover service October 2026",
+     "Starlink banned OR restrictions OR \"pulls out\" enterprise government sovereignty November 2026",
+     "스타링크 국내 기업 회선 중단 OR 규제 OR 철수 2026",
+     "스타링크 기업용 서비스 계약 선박 통신사 12월 2026",
+     "Starlink price cut business plans OR capacity constraint enterprise churn 2026",
+     "operator \"Starlink\" business customers launch managed satellite backup news November 2026 telecom",
+     "SK텔링크 OR KT SAT 스타링크 공급 계약 공공기관 재난 11월"
+    ]
+   },
+   "next": {
+    "question": "스타링크 도매가 인상 이후 국내 재판매사의 해상·기업 요금 인상이 실제 해지나 원웹·아마존 레오 등 대체 사업자 전환으로 이어지고 있습니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "최근 90일 실제 도입 3곳·계약 2건을 확인했지만, 스타링크의 재판매 도매가 인상(해상 요금 약 53%↑)이 수익성 부담입니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "위성통신"
@@ -169,19 +404,126 @@
    "id": "5g-sa-quality-tier",
    "name": "5G SA·네트워크 슬라이싱으로 품질 등급별 요금·도매 상품이 생기고, 알뜰폰·기업도 이를 살 수 있게 된다",
    "target": "알뜰폰",
-   "why": "품질 등급 상품이 도매로 열리는지에 따라 알뜰폰의 상품 구성과 가격 경쟁력이 달라집니다.",
+   "why": "해외에서는 MVNO의 5G SA 기본 접속(영국 Sky Mobile, 미국 Optimum)과 일본의 5G 코어 개방 가이드라인 초안이 나타나고 있습니다. 하지만 품질 등급이나 슬라이스를 도매로 제공한 사례는 확인하지 못했습니다. 국내에서도 통신 3사가 11~12월 5G SA 전국망을 시작했으나, 알뜰폰에 SA나 슬라이스를 도매로 제공하는 계획은 확인하지 못했습니다.",
    "signals": [
     "2026-11-27-51",
     "2026-11-30-53",
     "2026-12-01-55"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "더 지켜봄",
+   "reason": "슬라이싱 기반 소매 품질 등급은 Singtel, Airtel, T-Mobile 등 3개 이상 사업자에서 상용화가 확인되고, 전 세계 상용 슬라이싱 서비스도 106개로 늘었습니다. 그러나 MVNO가 품질 등급이나 슬라이스를 도매로 사는 사례는 0건이고, 5G SA 기본 접속도 Sky Mobile과 Optimum 2건에 그칩니다. 우리 사업 영역에서는 흐름이 아직 확인되지 않아 추진 검토 기준에 미치지 못합니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "싱가포르 Singtel, 인도 Airtel, 미국 T-Mobile 등이 슬라이싱 기반 품질 등급을 소비자 요금제에 실제로 넣어 판매하고 있어, 소매 단계의 품질 등급화는 상용화가 확인됩니다. 다만 알뜰폰(MVNO)이 접근할 수 있는 범위는 영국 Sky Mobile과 미국 Optimum처럼 5G SA 기본 접속에 머물러 있습니다. 슬라이스나 품질 등급을 도매로 판매한 사례는 찾지 못했고, 일본은 정책 초안 단계입니다. 또한 영국의 상용화 지연, 인도 TRAI의 품질 규제, 유럽 소비자단체의 망중립성 우려 같은 반대 신호가 함께 나타나고 있습니다.",
+    "cases": [
+     {
+      "who": "Singtel",
+      "what": "5G Plus 요금제를 기본형, 약 2배 속도의 Enhanced, 약 4배 속도에 보안·전담 고객지원을 더한 Priority의 3단계 품질 등급으로 나눠 판매하고 있습니다. 회사 측은 상위 등급으로 옮기는 고객이 늘고 있다고 밝혔으나 가입자 수는 공개하지 않았습니다.",
+      "date": "2026-07-27",
+      "country": "싱가포르",
+      "name": "TelecomTV",
+      "url": "https://www.telecomtv.com/content/ericsson-core-network-summit-2026/singtel-monetises-5g-standalone-with-differentiated-connectivity-tiers-55638/"
+     },
+     {
+      "who": "Bharti Airtel",
+      "what": "2026년 5월 'Priority Postpaid'라는 이름으로 소비자용 슬라이싱 서비스를 출시했고, 이후 'Fast Lane'으로 이름을 바꿨습니다. 후불 요금제에 추가 요금 없이 포함되며 최대 2배 속도를 내세우지만, 일부 5G SA 단말은 호환성 검사를 통과하지 못하는 문제가 있습니다.",
+      "date": "2026-10-22",
+      "country": "인도",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/technology/tech-news/airtel-fast-lane-5g-standalone-phone-compatibility-issue-126102200935_1.html"
+     },
+     {
+      "who": "T-Mobile US",
+      "what": "월 55~95달러인 새 T-Mix 요금제에 네트워크 슬라이싱을 활용한 영상통화 우선 처리 기능(Optimized Video Calling)을 넣었고, 요금제는 11월부터 출시됩니다. 슬라이싱의 구체적인 내용은 거의 공개되지 않았습니다(발표 후 출시 단계).",
+      "date": "2026-10-28",
+      "country": "미국",
+      "name": "Telecompetitor",
+      "url": "https://www.telecompetitor.com/t-mobile-slips-a-network-slicing-perk-into-its-new-t-mix-plans/"
+     },
+     {
+      "who": "Sky Mobile (Virgin Media O2 기반 MVNO)",
+      "what": "O2망을 쓰는 MVNO 가운데 처음으로 5G SA(5G+)를 제공하기 시작했습니다. eSIM, 무료 5G 부가서비스, 일부 삼성 폴더블 단말이라는 조건이 붙은 제한적 제공이며, 슬라이싱이나 품질 등급 상품은 포함되지 않았습니다.",
+      "date": "2026-08-28",
+      "country": "영국",
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/08/sky-mobile-uk-becomes-first-o2-mvno-to-launch-5g-standalone-support.html"
+     },
+     {
+      "who": "Optimum (Altice USA) / T-Mobile",
+      "what": "다년 MVNO 계약을 확대해 T-Mobile의 전국 5G SA망을 쓸 수 있게 됐다고 2분기 실적 발표에서 밝혔습니다(발표). 웨어러블·태블릿 지원과 기업 고객 연결 개선이 포함되지만, 슬라이싱에 대한 언급은 없습니다.",
+      "date": "2026-09-01",
+      "country": "미국",
+      "name": "Telco Magazine",
+      "url": "https://telcomagazine.com/news/optimum-gains-access-to-t-mobiles-5g-standalone-network"
+     },
+     {
+      "who": "일본 총무성(MIC)",
+      "what": "MNO가 MVNO에 개방해야 할 기능 목록에 '5G 코어 상호접속 기능'을 추가하는 MVNO 가이드라인 개정안을 공개하고, 2026년 10월 28일부터 11월 26일까지 의견을 받았습니다(정책 초안). MVNO가 자체 코어로 5G SA 서비스를 제공할 수 있게 하는 것이 목적이며, 슬라이싱은 명시되지 않았습니다.",
+      "date": "2026-10-29",
+      "country": "일본",
+      "name": "Tokyo Brief",
+      "url": "https://tokyobrief.com/articles/japan-mvno-guideline-5g-core-interconnection-draft"
+     }
+    ],
+    "counter": [
+     {
+      "what": "영국 3사(EE, VMO2, VodafoneThree)는 아직 슬라이싱을 상용 상품으로 출시하지 않았고 시범 단계에 머물러 있습니다. 걸림돌은 커버리지보다 사업성, 오케스트레이션, 과금 체계이며, 통화의 약 90%가 이미 충분한 품질이라 유료 프리미엄 수요가 약하다는 분석도 나왔습니다.",
+      "name": "Light Reading (2026-02-10)",
+      "url": "https://www.lightreading.com/5g/5g-network-slicing-not-ready-for-prime-time-in-uk"
+     },
+     {
+      "what": "인도 TRAI는 프리미엄 슬라이스가 일반 가입자의 품질을 떨어뜨리지 않도록 혼잡 셀 비율을 1% 이하로 제한했습니다. 또 새 슬라이스를 출시하기 전에 용량을 평가해 제출하도록 하는 등 품질 규제를 강화했고, 대부분 2027년 1월부터 시행됩니다.",
+      "name": "Lapaas Voice (2026-12-01)",
+      "url": "https://lapaasvoice.com/trai-tightens-5g-network-slicing-rules-to-protect-regular-users-from-congestion"
+     },
+     {
+      "what": "독일 소비자단체 vzbv는 BEREC의 슬라이싱 가이드라인 초안에 대해, 슬라이싱은 기술적으로 꼭 필요한 경우에만 허용해야 하고 다른 서비스 품질을 희생해서는 안 된다고 의견을 냈습니다. 유료 우선 처리에도 반대해, 유럽에서는 품질 등급 요금제가 규제 리스크를 안고 있습니다.",
+      "name": "vzbv (2026-08-12)",
+      "url": "https://www.vzbv.de/en/net-neutrality-must-not-be-weakened"
+     }
+    ],
+    "size": [
+     {
+      "value": "106개",
+      "what": "전 세계 상용 슬라이싱 서비스 수로, 1년 전 65개에서 늘었습니다. 46개 사업자가 출시했으며 B2B2C 상품은 60개입니다(에릭슨 모빌리티 리포트 인용).",
+      "name": "Telecoms.com (2026-11-30)",
+      "url": "https://www.telecoms.com/5g-6g/slicing-goes-mainstream-as-global-5g-subs-hit-3-4bn"
+     },
+     {
+      "value": "89개 사업자",
+      "what": "48개 시장에서 공용 5G SA망을 상용화한 사업자 수입니다(GSA, 2025년 11월 기준). 다만 수익화는 아직 미정 단계로 평가됩니다.",
+      "name": "Opensignal (2026-02)",
+      "url": "https://insights.opensignal.com/2026/02/5g-standalone-state-of-play-architecture-deployed-monetisation-pending/dt"
+     },
+     {
+      "value": "약 7%",
+      "what": "국내 알뜰폰 회선 가운데 5G 비중입니다(LTE 약 92%). 수익배분 도매대가는 LTE가 약 40~50%, 5G가 약 60%로 5G가 더 높습니다.",
+      "name": "메트로신문 (2026-11-26)",
+      "url": "https://www.metroseoul.co.kr/article/20261126500565"
+     }
+    ],
+    "queries": [
+     "T-Mobile SuperMobile network slicing business plan launch",
+     "MVNO 5G standalone access network slicing wholesale 2026",
+     "Singtel 5G+ priority plan network slicing consumers",
+     "network slicing consumer plan launch November 2026",
+     "MVNO 5G SA launch October 2026 host network standalone access MVNO customers",
+     "알뜰폰 5G SA 도매 제공 과기정통부",
+     "BEREC net neutrality network slicing premium tiers 2026"
+    ]
+   },
+   "next": {
+    "question": "일본 총무성의 5G 코어 상호접속 개방 가이드라인이 확정되고 국내 과기정통부도 비슷한 논의를 시작해, 2027년 도매 협상에서 알뜰폰의 5G SA 및 슬라이스 접근이 의제가 될 것인가?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "소매 품질 등급은 3곳 이상 상용화됐지만, 알뜰폰이 품질 등급·슬라이스를 도매로 사는 사례는 0건입니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "알뜰폰"
@@ -191,22 +533,155 @@
    "id": "mvno-cross-industry",
    "name": "알뜰폰은 금융·유통·헬스케어 등 이종 업종 결합과 부가서비스로 가입자를 붙잡는 쪽으로 차별화된다",
    "target": "알뜰폰",
-   "why": "저가 요금 경쟁 대신 결합 혜택으로 해지율을 낮추고 객단가를 올릴 수 있는지 확인할 가설입니다.",
+   "why": "국내 알뜰폰 시장에서도 은행(하나·우리·KB), 핀테크(토스), 카드사 연계(코나아이 모나–신한나라사랑카드)가 금융 실적이나 결제 혜택을 요금제와 묶는 흐름이 실제 상품으로 나타나고 있습니다. 다만 90일 창 안의 국내 신규 사례는 대부분 창 직전(8~9월)에 몰려 있고, 결합 상품이 해지율을 낮췄다는 국내 데이터는 확인하지 못했습니다.",
    "signals": [
     "2026-11-25-53",
     "2026-11-26-53",
     "2026-11-26-55",
     "2026-12-02-53",
     "2026-12-04-53",
-    "2026-12-14-53"
+    "2026-12-14-53",
+    "2026-12-08-53"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "추진 검토",
+   "reason": "최근 90일 안에 우리 보고서와 별개로 실제 상용 출시가 4곳(Lidl, Klarna, Revolut, BBVA) 확인됐고, 국내에서도 9월 초 하나은행·우리은행 결합 요금제가 출시돼 기준을 충족합니다. 다만 결합이 가입자 유지에 효과가 있다는 수치는 찾지 못했고, 국내 사업자 46% 적자·6곳 철수 준비, KB 리브엠 누적 605억 원 손실 같은 반대 신호가 있어 수익성 검증이 필요합니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "최근 90일 동안 해외에서는 소매(Lidl)·핀테크(Klarna, Revolut)·은행(BBVA)이 자사 앱, 멤버십, 포인트와 묶은 모바일 요금제를 실제로 출시했고, 국내에서도 하나은행·우리은행·토스모바일이 금융 실적이나 결제 혜택을 요금제와 묶는 흐름이 9월 전후로 확인됩니다. 다만 이런 결합이 해지율이나 가입자 유지에 효과가 있다는 수치는 찾지 못했고, 국내에서는 KB 리브엠의 누적 적자와 사업자 절반 가까이의 영업손실처럼 수익성에 대한 반대 신호도 함께 나타납니다.",
+    "cases": [
+     {
+      "who": "Lidl Ireland",
+      "what": "유통사 Lidl이 eir 망을 쓰는 알뜰폰 'Lidl Connect'를 2026년 10월 5일 아일랜드에서 개시했습니다. 가입은 Lidl Plus 멤버십 앱으로만 받으며, 선착순 10만 명에게 월 8.99유로 평생 요금을 제공합니다.",
+      "date": "2026-09-28",
+      "country": "아일랜드",
+      "name": "The Irish Times",
+      "url": "https://www.irishtimes.com/technology/consumer-tech/2026/09/28/retailer-lidl-enters-irish-mobile-market/"
+     },
+     {
+      "who": "Klarna",
+      "what": "Klarna가 영국의 유료 멤버십 'Max'(월 44.99파운드) 회원에게 무제한 모바일 요금제를 추가 비용 없이 앱에서 제공하기 시작했습니다. 해외 로밍 20GB도 포함되며, 기존 회원 대상으로 즉시 이용할 수 있습니다.",
+      "date": "2026-09-22",
+      "country": "영국",
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/09/finance-network-klarna-adds-free-unlimited-mobile-plan-for-uk-max-users.html"
+     },
+     {
+      "who": "Revolut",
+      "what": "Revolut이 Gigs와 손잡고 아일랜드에서 eSIM 요금제 'Revolut Mobile'을 출시했습니다. 선착순 2만5천 명은 월 9.99유로(정상가 12.99유로)이며, 카드 사용으로 쌓은 RevPoints로 요금을 최대 100%까지 낼 수 있고 VPN도 함께 제공합니다.",
+      "date": "2026-11-09",
+      "country": "아일랜드",
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/fintech/news/revolut-launches-revolut-mobile-in-ireland-in-partnership-with-gigs"
+     },
+     {
+      "who": "BBVA",
+      "what": "BBVA가 Gigs와 함께 은행 앱 안에서 여행용 eSIM 데이터 요금제를 사고 관리하는 서비스를 이탈리아에서 개시했습니다. 국내용 상시 요금제가 아니라 여행 데이터 상품이라는 한계가 있습니다.",
+      "date": "2026-11-03",
+      "country": "이탈리아",
+      "name": "FF News",
+      "url": "https://ffnews.com/news/bbva-announces-mobile-offering-embargo-2731e8e5"
+     },
+     {
+      "who": "하나은행 × 토스모바일",
+      "what": "하나은행이 토스모바일과 함께 나라사랑카드 고객 전용 알뜰폰 요금제를 2026년 9월 7일 출시했습니다. 카드 자동이체를 걸면 정상가 월 38,800원짜리 71GB 요금제를 7개월간 월 3,500원에 쓸 수 있습니다(90일 창 직전).",
+      "date": "2026-09-03",
+      "country": "한국",
+      "name": "CEO스코어데일리",
+      "url": "https://ceoscoredaily.com/page/view/2026090314495720317"
+     },
+     {
+      "who": "우리은행(우리WON모바일)",
+      "what": "우리은행이 급여이체나 4대연금 수급 실적을 채우면 최대 12개월간 통신비를 깎아주는 '우리WON셀럽' 요금제 2종을 출시했습니다. 은행 거래 실적과 통신 요금을 직접 묶은 사례입니다(90일 창 직전, 만족도 기사와는 다른 상품).",
+      "date": "2026-09-01",
+      "country": "한국",
+      "name": "이코노미스트",
+      "url": "https://economist.co.kr/article/view/ecn202609010028"
+     },
+     {
+      "who": "토스모바일",
+      "what": "토스모바일이 얼굴인식 결제 '페이스페이' 쿠폰을 최대 24개월, 총 5만8천 원어치 주는 요금제 5종을 LG유플러스망으로 출시했습니다. 기존 CU 편의점 할인 요금제에 이어 낸 상품이며, 가입자 중 20·30대 비중은 56%입니다.",
+      "date": "2026-08-17",
+      "country": "한국",
+      "name": "아이뉴스24",
+      "url": "https://www.inews24.com/view/1995440"
+     },
+     {
+      "who": "N26",
+      "what": "N26이 독일에 이어 스페인에서 eSIM 월정액 요금제 'N26 SIM'을 출시했습니다. 월 11.99유로이며, 스페인 계좌를 가진 N26 고객만 가입할 수 있습니다.",
+      "date": "2026-06-17",
+      "country": "스페인",
+      "name": "N26 보도자료",
+      "url": "https://n26.com/en-eu/press/press-release/n26-launches-esim-based-local-mobile-plans-expanding-its-telecommunication-offering-in-spain"
+     }
+    ],
+    "counter": [
+     {
+      "what": "2024년 기준 국내 알뜰폰 사업자 59곳 중 27곳(46%)이 영업손실을 냈고, 6곳은 사업 정리를 준비 중입니다. 업계 전체로는 258억 원 적자로 돌아섰으며, 원인으로 0원 요금제 같은 가격 경쟁이 꼽혔습니다(2026-09-10 보도).",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/09/10/2026090922244555561"
+     },
+     {
+      "what": "은행 알뜰폰의 대표 사례인 KB 리브엠은 가입자가 약 43만 명이지만 2019~2023년 누적 영업손실이 605억 원이고, 점유율은 5% 안팎에 머물러 있습니다. 만족도 조사에서도 8분기 연속 1위를 놓쳤습니다(2026-07 보도).",
+      "name": "뉴스토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1305793"
+     },
+     {
+      "what": "남아공 Absa는 MVNO 출시를 준비한다고 밝힌 지 8개월이 지나도록 출시일이나 망 파트너를 내놓지 못했고, 사업을 '검토 중'이라고만 답했습니다(2026-06 보도).",
+      "name": "TechCentral",
+      "url": "https://techcentral.co.za/absa-goes-quiet-on-its-mvno-plans/282415/"
+     },
+     {
+      "what": "샤오미 국내 총판 스피츠가 2025년 3월 시작한 알뜰폰 소매 사업을 시장 악화 전망과 판매 부진을 이유로 접었습니다. 이종 업종 브랜드가 알뜰폰에 들어와도 오래 버티지 못한 사례입니다(2026-05 보도).",
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000310617"
+     }
+    ],
+    "size": [
+     {
+      "value": "약 1,049만 회선",
+      "what": "2026년 6월 기준 국내 알뜰폰 휴대폰 가입자 수(이 중 통신 3사 자회사가 약 492만, 47%)",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/09/10/2026090922244555561"
+     },
+     {
+      "value": "약 43만 명",
+      "what": "은행 알뜰폰 KB 리브엠 가입자 수(점유율 5% 안팎)",
+      "name": "뉴스토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1305793"
+     },
+     {
+      "value": "150만 명",
+      "what": "남아공 은행 MVNO Capitec Connect의 90일 활성 이용자 수(2026년 2월 말 기준)",
+      "name": "MyBroadband",
+      "url": "https://mybroadband.co.za/news/cellular/644749-capitec-launching-major-mobile-network-feature.html"
+     }
+    ],
+    "queries": [
+     "bank launches mobile plan MVNO 2026",
+     "Revolut mobile plan launch eSIM MVNO",
+     "알뜰폰 금융 결합 요금제 출시 2026년 11월",
+     "Gigs launches mobile plan bank fintech November 2026",
+     "retailer launches MVNO mobile service October 2026",
+     "은행 알뜰폰 가입자 2026 KB리브모바일 토스모바일",
+     "MVNO shut down discontinued mobile service 2026",
+     "알뜰폰 사업 철수 중단 2026",
+     "알뜰폰 제휴 요금제 출시 12월 2026 페이 포인트 결합",
+     "알뜰폰 제휴 요금제 출시 10월 2026 은행 카드 쇼핑",
+     "Klarna mobile plan launch subscribers 2026"
+    ]
+   },
+   "next": {
+    "question": "국내외 금융·유통 결합 알뜰폰(토스모바일, 우리WON모바일, Lidl Connect, Revolut Mobile 등)이 일반 요금제 대비 해지율이나 유지 기간에서 실제로 차이를 보였다는 공개 수치가 있는가?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "추진 검토",
+     "note": "최근 90일 이종 업종 결합 요금제 실제 출시 4곳(Lidl·Klarna·Revolut·BBVA), 국내 은행 결합 요금제도 확인. 다만 가입자 유지 효과 수치는 없습니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "알뜰폰"
@@ -216,18 +691,125 @@
    "id": "ip-character-transit-card",
    "name": "캐릭터·IP를 입힌 교통카드는 수집·관광 수요로 일반 교통카드보다 높은 부가가치를 낸다",
    "target": "Smart Card",
-   "why": "카드 발급 사업자에게 IP 제휴 기획 상품이 꾸준한 수익원이 될 수 있는지 확인할 가설입니다.",
+   "why": "국내 발행사(티머니, 이즐)의 캐릭터 카드와 키링형 카드 출시가 늘어 소량 다품종의 특수 카드 제작 수요가 생길 가능성은 있습니다. 다만 이것이 우리 영역의 교통카드 제조 물량이나 단가를 실제로 바꾸는지는 확인하지 못했습니다.",
    "signals": [
     "2026-11-25-54",
     "2026-12-01-54"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "더 지켜봄",
+   "reason": "조사 기간 안에 티머니, 이동의즐거움, 대만 유유카 등 3개 사업자가 실제로 판매를 시작했지만, 높은 부가가치를 수치로 보여 주는 근거는 기간 밖 포켓몬 카드(1만 개 4일 완판, 중고가 4~6배)뿐입니다. 같은 기간 대만에서는 캐릭터 카드를 정가의 20% 수준까지 할인한 재고 소진 사례가 있어 수요가 IP에 따라 크게 갈리는 것으로 보입니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "최근 90일 동안 한국(티머니, 이동의즐거움)과 대만(유유카)에서 캐릭터·IP 교통카드가 잇달아 실제로 판매되기 시작했고, 키링형 상품은 1만 6,000원에 사전예약을 받는 등 일반 카드보다 높은 가격대가 확인됩니다. 다만 품절이나 웃돈 거래처럼 부가가치를 직접 보여 주는 자료는 기간 밖인 2026년 7월 포켓몬 이즐카드 사례뿐이고, 같은 기간 대만에서는 캐릭터 카드를 정가의 20% 수준까지 할인해 파는 재고 소진 행사도 있었습니다.",
+    "cases": [
+     {
+      "who": "이동의즐거움(이즐)",
+      "what": "걸그룹 리센느의 공식 캐릭터 레미니를 3D 아트워크로 입힌 교통카드 3종을 2026년 11월 25일 CU 편의점에서 단독으로 먼저 출시했습니다. 가격과 판매량은 공개되지 않았습니다.",
+      "date": "2026-11-25",
+      "country": "한국",
+      "name": "Businesskorea",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281808"
+     },
+     {
+      "who": "티머니",
+      "what": "헬로키티와 한교동을 넣은 아크릴 쉐이커키링형 교통카드 2종을 권장가 1만 6,000원에 세븐일레븐 앱에서 12월 7~16일 한정 수량으로 사전예약을 받고, 12월 31일부터 수령하도록 했습니다.",
+      "date": "2026-12-07",
+      "country": "한국",
+      "name": "테크수다",
+      "url": "https://www.techsuda.com/tmoney-sanrio-shaker-keyring-2026/"
+     },
+     {
+      "who": "티머니",
+      "what": "같은 산리오 쉐이커키링 교통카드를 세븐일레븐에서 한정 수량으로만 판매한다고 알렸습니다. 수량과 품절 여부는 공개되지 않았습니다.",
+      "date": "2026-12-07",
+      "country": "한국",
+      "name": "신아일보",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092076"
+     },
+     {
+      "who": "悠遊卡(대만 EasyCard)",
+      "what": "도라에몽·도라미·노비타 3종 디자인의 도라에몽 SuperCard 유유카를 2026년 11월 편의점 3사와 온라인몰에서 순차 판매하기 시작했으며, 가격은 빈 카드 기준 150대만달러입니다.",
+      "date": "2026-11-13",
+      "country": "대만",
+      "name": "哆啦A夢中文網",
+      "url": "https://chinesedora.com/news/109993.htm"
+     },
+     {
+      "who": "이동의즐거움(이즐)·편의점 4사",
+      "what": "랜덤 포장한 포켓몬 이즐카드 30종을 5,000원에 팔았는데, CU 초도 물량 1만 개가 4일 만에 다 팔렸고 인기 카드는 중고 시장에서 정가의 4~6배인 2만~3만 원에 거래됐습니다(조사 기간 밖인 2026년 7월 사례입니다).",
+      "date": "2026-07-28",
+      "country": "한국",
+      "name": "인사이트",
+      "url": "https://www.insight.co.kr/news/565011"
+     }
+    ],
+    "counter": [
+     {
+      "what": "대만 유유카 회사가 2026년 11월 9~30일 7개 온라인몰에서 스파이패밀리, 헬로키티 등 지정 캐릭터·3D 카드를 최저 정가의 20% 수준(59~111대만달러)까지 할인해 팔았습니다. 캐릭터 카드가 모두 팔리는 것은 아니고 재고가 쌓일 수 있음을 보여 줍니다.",
+      "name": "悠遊卡 공식 홈페이지",
+      "url": "https://www.easycard.com.tw/new?cls=1&id=1794197239"
+     },
+     {
+      "what": "태국 방콕 MRT는 기존 선불 교통카드의 충전을 2026년 4월에 중단하고 6월부터 EMV 비접촉 결제로 바꿨습니다. 오픈루프 결제가 확산되면 전용 실물 교통카드 수요가 줄 수 있습니다.",
+      "name": "Nation Thailand",
+      "url": "https://www.nationthailand.com/news/policy/40063062"
+     },
+     {
+      "what": "한국은행 집계로 2025년 국내 실물카드 결제는 하루 평균 1조 4,050억 원으로 0.4% 줄었고, 모바일 등 비실물 결제는 7.3% 늘어 전체의 절반을 넘었습니다. 교통카드만 따로 집계한 수치는 아닙니다.",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/economy/2026/03/30/2026033011090787523"
+     }
+    ],
+    "size": [
+     {
+      "value": "1만 개 / 4일",
+      "what": "포켓몬 이즐카드 CU 초도 물량이 4일 만에 모두 팔렸고, 7,500개를 추가로 들여오기로 했습니다(2026년 7월).",
+      "name": "인사이트",
+      "url": "https://www.insight.co.kr/news/565011"
+     },
+     {
+      "value": "정가의 4~6배",
+      "what": "5,000원짜리 포켓몬 교통카드 가운데 인기 캐릭터가 중고 시장에서 2만~3만 원에 거래됐습니다.",
+      "name": "인사이트",
+      "url": "https://www.insight.co.kr/news/565011"
+     },
+     {
+      "value": "1만 6,000원",
+      "what": "티머니 산리오 쉐이커키링 교통카드의 권장 소비자가격입니다(일반 카드 가격과 직접 비교한 자료는 확인하지 못했습니다).",
+      "name": "테크수다",
+      "url": "https://www.techsuda.com/tmoney-sanrio-shaker-keyring-2026/"
+     }
+    ],
+    "queries": [
+     "캐릭터 교통카드 출시 2026",
+     "캐시비 캐릭터 교통카드 출시",
+     "피규어 교통카드 품절 한정판",
+     "한정판 교통카드 출시 티머니 2026년 11월",
+     "EasyCard character figure card launch 2026 悠遊卡 造型卡 新品",
+     "limited edition transit card sold out 2026 Suica ICOCA Octopus collectible",
+     "키링 교통카드 출시 캐릭터 12월",
+     "이즐 교통카드 캐릭터 출시 2026",
+     "조앤프렌즈 티머니 교통카드 키링 가격",
+     "悠遊卡 造型 完售 2026年11月",
+     "교통카드 품절 대란 캐릭터 2026",
+     "실물 교통카드 감소 모바일 교통카드 비중 2026",
+     "open loop contactless transit decline stored value card phase out 2026",
+     "캐릭터 교통카드 재고 판매 부진 할인",
+     "八達通 限量版 紀念卡 2026 售罄"
+    ]
+   },
+   "next": {
+    "question": "국내 캐릭터·키링형 교통카드 1개 모델의 제작 수량과 제조 단가는 일반 카드와 비교해 얼마이고, 출시 후 실제 소진율(완판 또는 재고)은 어느 정도입니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "최근 90일 3개 사업자가 판매를 시작했지만, 높은 부가가치를 보여 주는 수치는 기간 밖 1건뿐이고 대만에선 재고 할인 판매가 있었습니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "스마트카드"
@@ -237,18 +819,152 @@
    "id": "embedded-connectivity",
    "name": "차량 호출 앱·AI 기기 같은 비통신 플랫폼이 자사 서비스 안에 통신 회선을 넣어 판다",
    "target": "알뜰폰",
-   "why": "비통신 플랫폼이 회선을 직접 넣어 팔면 알뜰폰과 가입자를 두고 경쟁하게 되는지, 아니면 알뜰폰의 새 판매 채널이 되는지 검증할 가설입니다.",
+   "why": "국내 알뜰폰 시장에서는 은행(KB 리브모바일, 우리WON모바일)이 직접 회선을 파는 경쟁자로 등장했습니다. 동시에 케이뱅크×티플러스, 하나은행×토스모바일처럼 금융 앱이 기존 알뜰폰사의 요금제를 받아 판매하는 채널형 제휴도 확인되어, 이 흐름은 경쟁과 채널 양쪽으로 나타나고 있습니다.",
    "signals": [
     "2026-12-02-55",
     "2026-12-03-55"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "추진 검토",
+   "reason": "우리 보고서와 별개로 실제 상용 출시 사례를 4곳 이상 확인했습니다(Klarna 영국, Revolut 독일, iFood 브라질, 하나은행×토스모바일). Nubank NuCel 100만 명, KB 리브모바일 약 44만 명처럼 규모가 확인된 사례도 있고, 국내에서도 같은 흐름이 나타나고 있습니다. 다만 국내 알뜰폰이 2026년 4~7월 연속 순유출을 기록한 점은 함께 고려해야 합니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "최근 90일 동안 Klarna(영국), Revolut(독일), iFood(브라질) 같은 비통신 플랫폼이 자사 앱 안에서 이동통신 회선을 실제로 판매하거나 확대했으며, Gigs는 브라질에서 5년 안에 1,000만 회선을 확보하겠다는 목표를 내놓았습니다. 국내에서도 하나은행과 토스모바일의 제휴 요금제, 우리은행의 금융 연계 요금제처럼 금융 플랫폼이 알뜰폰을 묶어 파는 흐름이 확인됩니다. 다만 Microsoft가 Windows 내장 모바일 요금제 앱을 종료했고, 국내 알뜰폰 시장이 2026년 4~7월 연속으로 순유출을 기록한 점은 반대 신호입니다.",
+    "cases": [
+     {
+      "who": "Klarna",
+      "what": "영국 Max 구독(월 44.99파운드) 회원에게 앱 안에서 무제한 4G/5G 요금제 'Klarna Mobile'을 추가 비용 없이 제공하기 시작했습니다. 월 20GB 해외 로밍이 포함되며, Vodafone 망을 쓰는 것으로 보입니다.",
+      "date": "2026-09-22",
+      "country": "영국",
+      "name": "ISPreview",
+      "url": "https://www.ispreview.co.uk/index.php/2026/09/finance-network-klarna-adds-free-unlimited-mobile-plan-for-uk-max-users.html"
+     },
+     {
+      "who": "Revolut",
+      "what": "독일에서 월 14.99유로(120GB, 이후 2Mbps 무제한)의 eSIM 전용 요금제를 앱 안에서 출시했으며, 독일 고객 300만 명 이상을 대상으로 몇 주에 걸쳐 순차 제공합니다. Telefónica 망과 1GLOBAL 인프라를 쓰고, 2025년 12월 영국 출시에 이은 두 번째 시장입니다.",
+      "date": "2026-10-14",
+      "country": "독일",
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/revolut-launches-its-mobile-plan-in-germany-for-e14-99-a-month"
+     },
+     {
+      "who": "iFood (배달 플랫폼)",
+      "what": "2025년 9월 배달 기사용으로 출시한 'iFood Chip'의 개통 후 실제 사용 비율이 1년 만에 약 70%에 이르렀습니다. 등급에 따라 월 25헤알에 15GB를 주거나 20GB를 무료로 제공하며, Surf Telecom 인프라와 TIM 망을 씁니다.",
+      "date": "2026-09-22",
+      "country": "브라질",
+      "name": "Mobile Time",
+      "url": "https://www.mobiletime.com.br/noticias/22/09/2026/ifood-chip-taxa-de-ativa/"
+     },
+     {
+      "who": "하나은행 × 토스모바일",
+      "what": "하나 나라사랑카드로 자동이체하는 신규 가입자에게 71GB 요금제를 7개월 동안 월 3,500원에 주는 제휴 알뜰폰 요금제를 9월 7일 출시한다고 밝혔습니다. 연간 약 20만 명인 병역판정검사 대상자를 겨냥합니다.",
+      "date": "2026-09-07",
+      "country": "한국",
+      "name": "CEO스코어데일리",
+      "url": "https://ceoscoredaily.com/page/view/2026090314495720317"
+     },
+     {
+      "who": "우리은행 (우리WON모바일)",
+      "what": "급여이체·연금계좌 같은 금융 거래 실적에 따라 통신요금을 최대 1만 5천 원 깎아 주는 '우리WON 셀럽' 요금제(15GB+ 0원, 71GB+ 5천 원)를 9월 1일 출시할 예정이라고 보도되었습니다. 출시 예정 시점의 보도이며, 실제 출시 여부는 이 기사로 확인하지 못했습니다.",
+      "date": "2026-08-31",
+      "country": "한국",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/article/2026083110360123420"
+     },
+     {
+      "who": "Gigs (임베디드 통신 플랫폼)",
+      "what": "Nubank·PicPay·Revolut·Motorola 등을 고객사로 두고 브라질에 진출하며, 5년 안에 1,000만 회선과 연 60억 헤알의 반복 매출을 목표로 제시했습니다(발표). 현재 Anatel 인가를 추진하고 있습니다.",
+      "date": "2026-09-18",
+      "country": "브라질",
+      "name": "Mobile Time",
+      "url": "https://www.mobiletime.com.br/noticias/18/09/2026/gigs-10-mi-linhas-moveis/"
+     },
+     {
+      "who": "Nubank (NuCel)",
+      "what": "2025년 1월 Claro 망으로 시작한 NuCel이 약 1년 반 만에 고객 100만 명을 넘었고, 2026년에는 16~18세로 가입 대상을 넓혔습니다.",
+      "date": "2026-06-19",
+      "country": "브라질",
+      "name": "Nubank Newsroom",
+      "url": "https://international.nubank.com.br/consumers/nucel-reaches-1-million-customers-and-consolidates-nubank-as-a-platform-beyond-finance/"
+     },
+     {
+      "who": "케이뱅크 × 티플러스",
+      "what": "케이뱅크 앱 안에서 티플러스 알뜰폰 요금제 28종을 비교하고 가입할 수 있는 서비스를 내놓았습니다. 통신요금을 케이뱅크 계좌에서 자동이체하면 최대 3만 원을 돌려줍니다(판매 채널형 제휴).",
+      "date": "2026-08-06",
+      "country": "한국",
+      "name": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026080609391077182"
+     }
+    ],
+    "counter": [
+     {
+      "what": "Microsoft가 Windows에 내장했던 모바일 요금제 구매 앱(Mobile Plans)을 2026년 2월 27일부로 종료하고, 요금제 구매를 통신사 웹사이트로 넘겼습니다.",
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/pro/windows-mobile-plans-are-being-cut-for-good-heres-what-we-know-and-what-you-can-do-next"
+     },
+     {
+      "what": "국내 알뜰폰은 2026년 1~7월 통신 3사 대비 순증이 약 145명에 그쳤고, 4~7월에는 매달 순유출을 기록했습니다. 통신사 보조금 확대와 저가 통합요금제가 원인으로 꼽혔습니다.",
+      "name": "비즈니스워치",
+      "url": "https://news.bizwatch.co.kr/article/mobile/2026/08/04/0020"
+     },
+     {
+      "what": "우리은행 알뜰폰이 출시 한 달 반 만에 가입자 약 2만 명을 모았지만, 단기 프로모션 이후의 주거래 전환과 장기 유지율은 아직 입증되지 않았다는 평가가 나왔습니다. 선발주자인 KB 리브모바일(약 44만 명)과의 격차도 크다고 합니다.",
+      "name": "더팩트",
+      "url": "https://news.tf.co.kr/read/economy/2331238.htm"
+     },
+     {
+      "what": "네오뱅크의 통신 진출은 기술적으로는 가능해졌지만 상업적 타당성은 아직 입증되지 않았고, 대부분 전략적 실험에 머물 수 있다는 분석가 견해가 소개되었습니다(2025년 10월 기사).",
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/pro/will-challenger-banks-start-to-launch-their-own-mobile-networks-to-keep-their-customers-happy-this-may-well-be-a-defining-trend-in-2026"
+     }
+    ],
+    "size": [
+     {
+      "value": "1,000만 회선 (5년 목표)",
+      "what": "Gigs가 브라질에서 임베디드 통신으로 확보하겠다고 제시한 회선 목표이며, 연 60억 헤알의 반복 매출 목표가 함께 제시되었습니다.",
+      "name": "Mobile Time",
+      "url": "https://www.mobiletime.com.br/noticias/18/09/2026/gigs-10-mi-linhas-moveis/"
+     },
+     {
+      "value": "100만 명",
+      "what": "Nubank NuCel이 출시 약 1년 반 만에 확보한 고객 수입니다.",
+      "name": "Nubank Newsroom",
+      "url": "https://international.nubank.com.br/consumers/nucel-reaches-1-million-customers-and-consolidates-nubank-as-a-platform-beyond-finance/"
+     },
+     {
+      "value": "약 44만 명",
+      "what": "국내 선발 금융권 알뜰폰인 KB 리브모바일의 가입자 규모입니다(2026년 6월 기사 기준).",
+      "name": "더팩트",
+      "url": "https://news.tf.co.kr/read/economy/2331238.htm"
+     }
+    ],
+    "queries": [
+     "fintech launches mobile plan in app eSIM 2026",
+     "Gigs embedded connectivity launches mobile service customers 2026",
+     "토스모바일 네이버 알뜰폰 플랫폼 진출 2026",
+     "Revolut Mobile plan launch UK Germany unlimited 2026",
+     "알뜰폰 진출 핀테크 플랫폼 요금제 출시 2026년 11월",
+     "AI device built-in cellular subscription launch November 2026",
+     "NuCel Nubank Mexico mobile plan launch 2026",
+     "super app ride-hailing launches mobile plan MVNO October 2026",
+     "mobile plan discontinued fintech shuts down MVNO 2026",
+     "알뜰폰 사업 철수 중단 2026 금융 플랫폼",
+     "iFood mobile plan MVNO Brazil launch",
+     "\"embedded connectivity\" OR \"mobile plan\" neobank wind down closes telecom service customers 2026",
+     "알뜰폰 요금제 출시 은행 앱 결합 2026년 10월 OR 11월 OR 12월 가입자"
+    ]
+   },
+   "next": {
+    "question": "국내 금융·플랫폼 앱의 제휴 알뜰폰 요금제에서 가입자당 유치 비용과 혜택 종료 이후 유지율은 어느 수준이며, 제휴 알뜰폰사에 남는 수익 구조는 어떠한가요?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "추진 검토",
+     "note": "최근 90일 비통신 플랫폼의 회선 실제 판매 4곳(Klarna·Revolut·iFood·하나은행×토스모바일), 국내에선 경쟁자·판매 채널 양쪽으로 나타납니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "알뜰폰"
@@ -258,22 +974,439 @@
    "id": "satellite-d2d",
    "name": "일반 휴대폰을 위성에 직접 연결하는(D2D) 서비스가 통신사 부가 상품으로 상용화된다",
    "target": "위성",
-   "why": "D2D가 로밍·해상·재난 통신 상품과 어떻게 묶일지, 국내 주파수 정비 일정이 중요합니다.",
+   "why": "해외에서는 통신사 부가상품으로 D2D 흐름이 뚜렷하고, docomo처럼 해외 D2D망을 국제로밍으로 엮는 모델도 나타났습니다. 다만 국내에서는 통신 3사가 단기 영향은 제한적이라는 입장을 밝힌 수준이고 Skylo가 진출을 검토하는 단계여서, 우리 사업 영역(국내, 위성 재판매)에 이 흐름이 들어왔는지는 확인하지 못했습니다.",
    "signals": [
     "2026-11-25-52",
     "2026-12-02-52",
-    "2026-12-14-52"
+    "2026-12-14-52",
+    "2026-12-09-52",
+    "2026-12-10-52"
    ],
    "created": "2026-12-10",
-   "verdict": "검증 전",
-   "reason": "",
-   "checked": "",
-   "market": {},
-   "next": {},
-   "history": [],
+   "verdict": "더 지켜봄",
+   "reason": "우리 보고서와 별개로 Banglalink·Telstra·Globe·Airtel·VMO2·docomo 등 6개 이상 통신사의 실제 상용 출시를 확인했고, docomo는 2개월 만에 500만 명이 접속했습니다. 그러나 다수가 무료 또는 월 3파운드 안팎의 저가 번들이고 T-Mobile 트래픽 비중은 0.0002%에 그칩니다. 무엇보다 국내에서는 상용 출시나 주파수 결정이 확인되지 않아 추진 검토 기준을 충족하지 못합니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "방글라데시 Banglalink(2026년 10월), 호주 Telstra(2026년 12월 데이터 확대), 필리핀 Globe, 콩고민주공화국 Airtel, 영국 VMO2, 일본 docomo 등 여러 통신사가 스타링크 D2D를 실제 상용 부가상품(유료 애드온 또는 요금제 포함 무료)으로 출시했습니다. 다만 T-Mobile 위성 트래픽이 전체의 0.0002% 수준이고 유료 지불 의향이 낮다는 분석, AST SpaceMobile 위성 배치 지연이 반대 신호로 확인됐습니다. 국내에서는 통신 3사가 2026년 11월 실적발표에서 단기 영향은 제한적이라고 밝혔을 뿐, D2D 상용 출시나 주파수 결정은 확인하지 못했습니다.",
+    "cases": [
+     {
+      "who": "Banglalink (방글라데시 3위 이통사) – Starlink",
+      "what": "2026년 9월 BTRC 승인을 받은 뒤 10월 남아시아 최초로 위성-휴대폰 직접 연결 서비스를 상용 출시했습니다. 첫 달은 무료이고, 이후 지정 데이터·혼합 번들 가입자에게 무료로 제공하며 월 5건의 위성 SMS를 줍니다.",
+      "date": "2026-10-08",
+      "country": "방글라데시",
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/banglalink-launches-satellite-mobile-service-4293161"
+     },
+     {
+      "who": "Telstra – Starlink Direct to Cell",
+      "what": "위성 문자에 이어 지도·날씨·WhatsApp 등 일부 앱 데이터를 쓸 수 있는 'Select Satellite Apps'를 2026년 7월 말 소비자·소상공인용으로 출시했고, 12월에는 Telstra Satellite 애드온에 가입한 기업 고객으로 넓혔습니다. 요금은 공개하지 않았습니다.",
+      "date": "2026-12-10",
+      "country": "호주",
+      "name": "iTnews",
+      "url": "https://www.itnews.com.au/news/telstra-extends-satellite-to-mobile-service-to-apps-630998"
+     },
+     {
+      "who": "NTT docomo – docomo Starlink Direct (로밍)",
+      "what": "2026년 4월 국내 출시에 이어 9월 1일부터 미국(T-Mobile)·필리핀(Globe)·캐나다(Rogers)에서 국제로밍형 위성 직접 연결을 모든 요금제에 무료로 제공하기 시작했습니다. 해외 통신사 D2D망을 로밍으로 엮은 사례입니다.",
+      "date": "2026-09-01",
+      "country": "일본",
+      "name": "NTT docomo 보도자료",
+      "url": "https://www.docomo.ne.jp/info/news_release/2026/09/01_01.html"
+     },
+     {
+      "who": "NTT docomo – docomo Starlink Direct",
+      "what": "2026년 4월 말 출시 후 약 2개월 만에 접속자 500만 명을 넘었습니다. 현재 무료로 제공하며 유료 전환 여부는 밝히지 않았습니다.",
+      "date": "2026-07-13",
+      "country": "일본",
+      "name": "Telecoms.com",
+      "url": "https://www.telecoms.com/satellite/docomo-hits-5-million-starlink-d2d-customers"
+     },
+     {
+      "who": "Globe Telecom – Starlink Mobile",
+      "what": "NTC 승인을 받아 동남아 최초로 상용 D2C 서비스를 출시했습니다. 선불은 30일 99페소(약 1.6달러), 후불은 3개월 1,499페소부터이며 문자·지도·메신저 위주입니다.",
+      "date": "2026-07-08",
+      "country": "필리핀",
+      "name": "Light Reading",
+      "url": "https://www.lightreading.com/satellite/globe-launches-d2c-satellite-service-with-starlink"
+     },
+     {
+      "who": "Airtel Africa(Airtel DRC) – Starlink Mobile",
+      "what": "2026년 8월 콩고민주공화국에서 아프리카 첫 상용 D2D를 개시하고 30일 무료 체험을 제공했습니다. 2026년 말까지 14개 시장(고객 약 1억 7,380만 명)으로 확대할 계획이며, 국가별 규제 승인이 전제입니다.",
+      "date": "2026-08-18",
+      "country": "콩고민주공화국",
+      "name": "Connecting Africa",
+      "url": "https://www.connectingafrica.com/connectivity/airtel-africa-starlink-launch-satellite-to-mobile-service-in-drc"
+     },
+     {
+      "who": "Skylo (미국 위성 D2D 사업자)",
+      "what": "2026년 7월 서울에서 Pixel 단말로 연결을 시연하고 국내 서비스 출시를 검토한다고 밝혔습니다(검토 단계). 국내 통신사와의 제휴는 확인되지 않았습니다.",
+      "date": "2026-07-28",
+      "country": "한국",
+      "name": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20260728_0003726522"
+     }
+    ],
+    "counter": [
+     {
+      "what": "T-Mobile CEO는 2026년 5월 T-Satellite 트래픽이 전체 망 사용량의 0.0002%에 그친다고 밝혀 실제 이용이 매우 적음을 인정했습니다.",
+      "name": "PhoneArena",
+      "url": "https://www.phonearena.com/news/t-mobile-satellite-traffic_id180475"
+     },
+     {
+      "what": "2026년 12월 분석에서 Mobile Experts는 유료 지불 의향 시장을 연 60억 달러로 보면서도 주파수·발사 비용을 감당하지 못한다고 지적했습니다. Ookla는 요금을 붙이면 이용이 줄어든다고 분석해, 별도 유료 부가상품보다는 요금제 기본 포함으로 갈 가능성이 거론됩니다.",
+      "name": "Via Satellite",
+      "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/"
+     },
+     {
+      "what": "AST SpaceMobile이 2026년 11월 위성 45기 궤도 배치 목표를 2026년 말에서 2027년 중반으로 미뤘고, 현재 운용 위성은 13기입니다. 통신사 베타 시험도 2027년 초로 예정되어 있습니다.",
+      "name": "Light Reading",
+      "url": "https://lightreading.com/satellite/ast-spacemobile-d2d-satellite-launch-target-slips-again"
+     },
+     {
+      "what": "국내 통신 3사는 2026년 11월 3분기 실적발표에서 스타링크 D2D가 미칠 단기 영향은 제한적이라고 봤습니다. SKT는 추가 주파수와 실내 커버리지가 필요하다고 언급했고, LG유플러스는 국가별 주파수·규제 차이를 제약으로 꼽았습니다.",
+      "name": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/05/2026110500121.html"
+     }
+    ],
+    "size": [
+     {
+      "value": "연 약 60억 달러",
+      "what": "D2D에 비용을 지불할 의향이 있는 고객 시장 추정치(Mobile Experts)",
+      "name": "Via Satellite",
+      "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/"
+     },
+     {
+      "value": "500만 명",
+      "what": "docomo Starlink Direct 출시 약 2개월 만의 접속자 수(무료 제공)",
+      "name": "Telecoms.com",
+      "url": "https://www.telecoms.com/satellite/docomo-hits-5-million-starlink-d2d-customers"
+     },
+     {
+      "value": "110억 달러 이상",
+      "what": "SpaceX가 D2D용 위성·이동통신 주파수를 EchoStar에서 사들이는 금액",
+      "name": "Via Satellite",
+      "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/"
+     }
+    ],
+    "queries": [
+     "Starlink direct to cell commercial launch operator 2026",
+     "satellite direct to device service launch mobile operator November 2026",
+     "위성 직접통신 D2D 국내 도입 과기정통부 2026",
+     "Banglalink Starlink direct to cell Bangladesh launch",
+     "Docomo Starlink direct satellite service launch price",
+     "direct to cell satellite texting low usage delay criticism 2026",
+     "D2D spectrum dispute regulator EchoStar SpaceX FCC objection 2026",
+     "스타링크 다이렉트 투 셀 한국 통신사 위성 직접통신 주파수",
+     "Tim Farrar carriers few will pay direct-to-device",
+     "Telstra OR Optus OR \"One NZ\" OR Rogers satellite direct to cell data launch December 2026",
+     "위성 D2D 휴대폰 직접통신 SKT KT LG유플러스 상용화 계획 12월",
+     "launches Starlink direct to cell service customers November 2026 operator Africa OR Latin America OR Europe"
+    ]
+   },
+   "next": {
+    "question": "과기정통부가 국내 D2D(위성-휴대폰 직접통신)용 주파수 이용이나 스타링크 Direct to Cell의 국내 허가를 언제 어떤 방식으로 결정할지, 그리고 국내 가입자에게 해외 D2D를 로밍형 부가상품으로 제공할 수 있는지 확인이 필요합니다."
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "해외 통신사 6곳 이상이 상용 출시했지만, 국내는 상용 출시·주파수 결정이 확인되지 않았습니다"
+    }
+   ],
    "fit": "기존 사업",
    "biz": [
     "위성통신"
+   ]
+  },
+  {
+   "id": "network-scam-blocking",
+   "name": "통신사·국제 음성 도매사업자가 AI로 사기 전화·문자를 착신 전에 망에서 걸러 내는 기능을 기본·부가 서비스로 넣는다",
+   "target": "국제전화",
+   "fit": "기존 사업",
+   "biz": [
+    "국제통신",
+    "알뜰폰"
+   ],
+   "signals": [
+    "2026-12-14-51",
+    "2026-12-09-55",
+    "2026-12-07-51"
+   ],
+   "why": "국내에서는 이통 3사가 AI 보이스피싱 탐지를 기본 제공하고, 정부가 해외 발신 번호 변작기를 금지하는 등 국제 착신 경로를 겨냥한 규제가 강화되고 있습니다. 하지만 국제전화·국제 A2P SMS 착신 도매 단계나 알뜰폰에서 AI 망 차단을 기본·부가 서비스로 판매하는 흐름은 이번 조사에서 확인하지 못했습니다.",
+   "created": "2026-12-14",
+   "verdict": "더 지켜봄",
+   "reason": "O2(주 300만 건 차단, 무료), Bouygues(월 2유로 유료), SKT(연 11억 건), Optus(월 500만 건) 등 망 단 상용 사례는 3곳을 넘습니다. 그러나 모두 소매 이동통신사 사례이고, 국제 음성·SMS 도매 사업자나 알뜰폰이 이를 상품화한 사례는 확인하지 못했습니다. 미국에서는 차단 규모가 커져도 피해액이 8~35% 늘었다는 반론도 있습니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "최근 90일 동안 영국 O2(무료 기본 제공)와 프랑스 Bouygues Telecom(월 2유로 유료 부가서비스)이 AI로 사기 전화를 착신 전에 망에서 차단하는 서비스를 상용화했으며, 국내에서도 SKT·KT·LGU+가 AI 보이스피싱 차단을 기본 서비스로 확대하고 있습니다. 다만 국내 사례는 단말·앱 기반 탐지와 금융 연계가 중심이고, 국제 음성·SMS 도매 사업자가 망 단 AI 차단을 상품화했다는 최근 사례는 확인하지 못했습니다. 미국에서는 대규모 차단에도 사기 피해액이 계속 늘고 정상 통화 오차단 불만이 제기되는 등 효과에 대한 반론도 있습니다.",
+    "cases": [
+     {
+      "who": "Virgin Media O2 (영국)",
+      "what": "Hiya 기술 기반 AI 사기 전화 차단을 가을 시범 운영 뒤 전 고객에게 무료로 자동 적용했습니다. 벨이 울리기 전 망에서 실시간으로 막으며, 주당 약 300만 건 차단을 예상하고 있습니다.",
+      "date": "2026-10-30",
+      "country": "영국",
+      "name": "Virgin Media O2 News",
+      "url": "https://news.virginmediao2.co.uk/o2-upgrades-ai-scam-defences-to-block-3-million-fraudulent-calls-a-week/"
+     },
+     {
+      "who": "Bouygues Telecom (프랑스)",
+      "what": "Hiya와 함께 앱 설치 없이 망에 내장된 실시간 사기·스팸 전화 탐지 서비스 'Anti-Spam'을 출시했습니다. 개인 회선당 월 2유로(10월 5일부터), 법인 회선당 월 1유로(10월 12일부터)의 유료 부가서비스입니다.",
+      "date": "2026-09-28",
+      "country": "프랑스",
+      "name": "TelecomTV",
+      "url": "https://www.telecomtv.com/content/security/bouygues-telecom-becomes-first-mobile-operator-in-france-to-launch-app-free-nuisance-call-protection-56346/amp/"
+     },
+     {
+      "who": "영국 이동통신사·정부 (VMO2, BT EE, VodafoneThree, Tesco Mobile, TalkTalk, Sky, 내무부)",
+      "what": "통신사기 부문 헌장에 따라 지난 1년간 사기 전화·문자 10억 건 이상을 차단했다고 밝히고, AI 탐지 차단·의심 문자 검증 강화·해외 사기 거점 추적 강화를 공동으로 발표했습니다.",
+      "date": "2026-11-30",
+      "country": "영국",
+      "name": "FF News",
+      "url": "https://ffnews.com/news/home-office-and-mobile-networks-dial-up-the-fight-against-fraud-7d23cdd6"
+     },
+     {
+      "who": "KT",
+      "what": "AI 스팸 문자 차단과 보이스피싱 탐지 등 고객 보호 서비스를 '안심365' 브랜드로 묶고, 대화 맥락·말 속도·어조를 함께 분석하는 '보이스피싱 탐지 3.0'을 내놓았습니다. 분석은 단말(온디바이스)에서 이뤄지며, 망 단 차단 여부는 기사에서 확인되지 않습니다.",
+      "date": "2026-11-04",
+      "country": "한국",
+      "name": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026110410215247057"
+     },
+     {
+      "who": "LG유플러스·우리은행",
+      "what": "AI 통화앱 익시오가 보이스피싱 의심 통화를 감지하면 우리은행에 위험 정보를 넘겨 이상거래탐지를 강화하는 '익시오 보이스피싱 금융안심' 서비스를 내놓았습니다. 앱 기반 탐지·금융 연계 방식이며 망 차단 방식은 아닙니다.",
+      "date": "2026-10-06",
+      "country": "한국",
+      "name": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026100611064494289"
+     },
+     {
+      "who": "SK텔레콤",
+      "what": "통화 패턴 분석 AI로 신고되지 않은 보이스피싱 의심 번호를 미리 찾아 차단하는 등, 2025년 한 해 통신사기 시도 약 11억 건(전년 대비 35% 증가)을 선제 차단했다고 밝혔습니다. 이 가운데 음성 스팸·보이스피싱 차단은 2억5천만 건입니다(90일 범위 밖 자료).",
+      "date": "2026-01-13",
+      "country": "한국",
+      "name": "바이라인네트워크",
+      "url": "https://byline.network/2026/01/13-583/"
+     },
+     {
+      "who": "과학기술정보통신부",
+      "what": "해외 발신 전화를 국내 번호로 속이는 변작기(심박스 등)의 제조·수입·판매·대여를 금지하고 위반 시 3년 이하 징역에 처하는 개정안이 국무회의를 통과했습니다. 통신 계약 때 가입제한서비스도 기본 제공하도록 했습니다(규제, 90일 범위 밖).",
+      "date": "2026-05-12",
+      "country": "한국",
+      "name": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20260512_0003626599"
+     }
+    ],
+    "counter": [
+     {
+      "what": "미국 3대 통신사가 수십억 건 규모로 차단·표시하고 있지만, 2026년 상반기 전화 사기 피해자의 평균 손실은 8%, 문자 사기 손실은 약 35% 늘었습니다. 사기 조직의 번호 교체와 소규모 사업자의 인증 공백으로 효과가 제한되고, 기업들은 과잉 차단에 불만을 제기하고 있습니다.",
+      "name": "Fierce Network",
+      "url": "https://www.fierce-network.com/wireless/analysis-scammers-are-winning-robocall-war-fighting-isnt-over"
+     },
+     {
+      "what": "통신사 단 차단·스팸 표시 시스템이 정상 기업 전화를 사기와 제대로 구분하지 못해 기업 발신 통화가 스팸 위험으로 표시되는 사례가 늘고 있다고 지적합니다. 다만 근거 수치가 없고 공급사가 쓴 글입니다.",
+      "name": "ISE Magazine",
+      "url": "https://isemag.com/industry-trends-and-research/news/55353356/understanding-carrier-level-call-blocking-and-spam-labels"
+     }
+    ],
+    "size": [
+     {
+      "value": "약 11억 건/년",
+      "what": "SK텔레콤이 2025년 한 해 선제 차단한 통신사기 시도(음성 2.5억 건, 문자 8.5억 건)",
+      "name": "바이라인네트워크",
+      "url": "https://byline.network/2026/01/13-583/"
+     },
+     {
+      "value": "10억 건 이상/년",
+      "what": "영국 통신사들이 통신사기 헌장에 따라 지난 1년간 차단한 사기 전화·문자",
+      "name": "FF News",
+      "url": "https://ffnews.com/news/home-office-and-mobile-networks-dial-up-the-fight-against-fraud-7d23cdd6"
+     },
+     {
+      "value": "136억 건",
+      "what": "Verizon이 2026년 10월까지 차단하거나 스팸으로 표시한 통화",
+      "name": "Fierce Network",
+      "url": "https://www.fierce-network.com/wireless/analysis-scammers-are-winning-robocall-war-fighting-isnt-over"
+     }
+    ],
+    "queries": [
+     "AI scam call blocking network operator launch 2026",
+     "AI 보이스피싱 차단 통신사 출시 2026",
+     "international call fraud blocking wholesale carrier 2026 SMS firewall launch",
+     "scam call blocking network operator November 2026",
+     "국제전화 발신번호 변작 차단 과기정통부 2026",
+     "EE Scam Guard launch",
+     "Hiya network-level scam call blocking operator deploys 2026",
+     "LG유플러스 SK텔레콤 보이스피싱 망 차단 AI 2026년 10월 11월",
+     "Telstra Singtel Optus scam calls blocked network AI 2026",
+     "call blocking legitimate calls false positives complaints carriers 2026",
+     "보이스피싱 차단 서비스 효과 미미 오탐 2026",
+     "통신사 AI 스팸 문자 보이스피싱 망 차단 건수 2026년 12월"
+    ]
+   },
+   "next": {
+    "question": "국내 국제 착신 도매 사업자에게 해외 발신 사기 전화·문자를 망에서 걸러 내라는 의무나 수요(이통사·알뜰폰의 구매 의향, 과기정통부 가이드라인)가 실제로 생기고 있습니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "검증 전",
+     "note": "새 가설"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "이통사 망 단 사기 차단 상용 사례는 여럿이지만, 국제 음성·문자 도매나 알뜰폰에서 상품화한 사례는 확인하지 못했습니다"
+    }
+   ]
+  },
+  {
+   "id": "a2p-sms-shift",
+   "name": "국제 A2P 인증·알림 문자는 RCS·대화형 메시지와 통신망 번호확인 API로 옮겨 가기 시작한다",
+   "target": "국제전화",
+   "fit": "기존 사업",
+   "biz": [
+    "국제통신"
+   ],
+   "signals": [
+    "2026-12-04-51",
+    "2026-12-10-51"
+   ],
+   "why": "국내에서는 통신 3사가 2026년 1월 아이폰 RCS 기업 메시지를 상용화했고 RCS 이용자는 약 4,200만 명입니다. 다만 해외 기업이 한국으로 보내는 국제 A2P 인증 문자가 RCS나 망 기반 번호확인 API로 옮겨 가고 있는지는 확인하지 못했습니다.",
+   "created": "2026-12-14",
+   "verdict": "더 지켜봄",
+   "reason": "90일 안에 실제 상용화가 확인된 통신사는 Jio 한 곳이고, 미국 Aduna 추가 API(4분기 목표)와 이탈리아 4사(2027년 순차 제공)는 아직 발표 단계입니다. 반면 SMS는 트래픽의 약 62%를 차지하고 A2P SMS 시장도 연 3.7% 성장이 전망되어, 대체보다는 병행에 가깝습니다.",
+   "checked": "2026-12-14",
+   "market": {
+    "period": "2026.09.16 ~ 2026.12.14",
+    "summary": "인도 Jio가 아이폰 대상 RCS 비즈메시지를 상용화하면서 OTP 전용 요금을 따로 두었고, 미국 Aduna·이탈리아 4사 등은 SMS 인증을 대신하는 망 기반 번호확인 API를 내놓거나 발표했습니다. 다만 90일 안에 새로 상용화된 곳은 Jio 정도이고 나머지는 발표 단계이거나 기간 밖의 사례입니다. SMS는 여전히 기업 메시지 트래픽의 약 62%를 차지하고 인증 용도 SMS 시장도 연 7%대로 성장한다는 전망이 있어, 전환이 시작은 됐지만 SMS를 대체하는 수준은 아닌 것으로 보입니다.",
+    "cases": [
+     {
+      "who": "Reliance Jio (인도)",
+      "what": "2026년 9월 인도 통신사 가운데 처음으로 아이폰 사용자 대상 RCS 비즈메시지를 상용화했고, 마케팅·거래·인증(OTP) 용도별 요금제를 새로 만들었습니다. OTP용 RCS 요금은 WhatsApp 인증 메시지와 비슷한 수준으로 정했습니다.",
+      "date": "2026-09-14",
+      "country": "인도",
+      "name": "Mobile Ecosystem Forum",
+      "url": "https://mobileecosystemforum.com/2026/09/14/jio-bring-rcs-business-messaging-to-iphones-in-india/"
+     },
+     {
+      "who": "TIM·WINDTRE·Fastweb+Vodafone·iliad (이탈리아)",
+      "what": "(발표) 2026년 11월 이탈리아 주요 통신 4사가 모두 GSMA Open Gateway 협력에 참여해 Number Verification·SIM Swap·KYC Match API를 공동 제공하기로 했습니다. 각 망에서는 2027년에 걸쳐 순차적으로 제공되며, 상용 범위와 일정은 아직 정해지지 않았습니다.",
+      "date": "2026-11-16",
+      "country": "이탈리아",
+      "name": "GSMA Open Gateway",
+      "url": "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-open-gateway-italy-market-launch/"
+     },
+     {
+      "who": "Aduna, AT&T·T-Mobile·Verizon (미국)",
+      "what": "(발표) 2026년 10월 미국 3대 통신사와 함께 KYC·Device Swap·착신전환 탐지 API를 추가로 공개했습니다. 출시 목표는 4분기이며 고객사나 이용량은 밝히지 않았습니다.",
+      "date": "2026-10-20",
+      "country": "미국",
+      "name": "UNI India (PR Newswire)",
+      "url": "https://www.uniindia.com/prnewswire/aduna-and-major-us-carriers-expand-network-api-portfolio-to-help-businesses-combat-fraud-302914123/220370"
+     },
+     {
+      "who": "Aduna, AT&T·T-Mobile·Verizon (미국)",
+      "what": "2026년 7월 SMS 일회용 코드를 대신하는 망 기반 인증을 3사 공통의 단일 API로 출시했습니다. 요금, 정식 제공 여부, 기업 고객은 공개되지 않았습니다(90일 기간 이전 사례).",
+      "date": "2026-07-09",
+      "country": "미국",
+      "name": "SDxCentral",
+      "url": "https://www.sdxcentral.com/news/att-t-mobile-us-and-verizon-ditch-sms-for-network-based-authentication/"
+     },
+     {
+      "who": "SK텔레콤·KT·LG유플러스 (한국)",
+      "what": "2025년 9월 베타로 시작한 아이폰 RCS 기업 메시지를 2026년 1월 정식 상용 서비스로 바꿨습니다. 국내 RCS 이용자는 약 4,200만 명이며, 알뜰폰과 로밍 상태에서도 받을 수 있습니다(90일 기간 이전 사례).",
+      "date": "2026-01-23",
+      "country": "한국",
+      "name": "비즈워치",
+      "url": "https://news.bizwatch.co.kr/article/mobile/2026/01/23/0019"
+     },
+     {
+      "who": "Infobip (CPaaS)",
+      "what": "2026년 8월 통신사가 기업에 SIM 기반 번호확인을 판매할 수 있도록 돕는 Number Verification 솔루션을 내놓았습니다. 브라질 Vivo 담당자가 지지 의견을 냈지만, 실제 도입 통신사나 매출은 공개되지 않았습니다.",
+      "date": "2026-08-25",
+      "country": "글로벌",
+      "name": "Infobip",
+      "url": "https://www.infobip.com/news/infobip-launches-sim-based-number-verification"
+     }
+    ],
+    "counter": [
+     {
+      "what": "SMS는 Infobip 플랫폼 전체 트래픽의 약 62%로 여전히 가장 큰 채널입니다. RCS 트래픽은 3배 늘었지만 출발점이 낮습니다(2026년 3월 보고서).",
+      "name": "Infobip",
+      "url": "https://www.infobip.com/news/infobips-20-year-analysis-of-3.8-trillion-messages"
+     },
+     {
+      "what": "A2P SMS 시장은 2026~2031년 연 3.7%씩 성장하고, 그중 인증·보안 용도가 연 7.35%로 가장 빠르게 늘 것으로 전망됩니다. RCS·OTT가 성장률을 깎는 효과는 약 0.4%p로 제한적이며, SMS는 계속 인증의 중심 채널로 남는다고 봅니다.",
+      "name": "Mordor Intelligence",
+      "url": "https://www.mordorintelligence.com/industry-reports/a2p-sms-market"
+     },
+     {
+      "what": "STL Partners는 2030년 네트워크 API 시장 전망을 340억 달러에서 310억 달러로 낮췄고, 2026년 150억 달러 달성 시점도 2028년 무렵으로 늦췄습니다. 통신사의 API 출시와 협력이 예상보다 느리다는 평가입니다(2025년 8월 기사).",
+      "name": "Fierce Network",
+      "url": "https://www.fierce-network.com/wireless/where-oh-where-network-api-revenue"
+     },
+     {
+      "what": "GSMA는 RCS 메시지 가운데 기업용 RCS가 차지하는 비중이 아직 작다고 봤습니다. 도입 증가율은 2026년 25%, 2027년 38%로 전망했습니다(2026년 10월).",
+      "name": "GSMA",
+      "url": "https://www.gsma.com/newsroom/all-documents/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
+     }
+    ],
+    "size": [
+     {
+      "value": "542.2억 달러(2026년)",
+      "what": "세계 A2P SMS 시장 규모로, 2031년에는 650.5억 달러에 이를 것으로 전망됩니다(연평균 3.71%).",
+      "name": "Mordor Intelligence",
+      "url": "https://www.mordorintelligence.com/industry-reports/a2p-sms-market"
+     },
+     {
+      "value": "하루 약 32억 건",
+      "what": "2026년 초 기준 전 세계 RCS 수신 메시지 수(개인용 포함)로, 이 중 기업용 비중은 작습니다.",
+      "name": "GSMA",
+      "url": "https://www.gsma.com/newsroom/all-documents/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
+     },
+     {
+      "value": "1,250억 건(2026년) → 4,850억 건(2030년)",
+      "what": "Juniper Research가 추정한 세계 RCS 기업 메시지 발송량입니다.",
+      "name": "Infobip (Juniper Research 인용)",
+      "url": "https://www.infobip.com/news/infobip-launches-rcs-businessos"
+     }
+    ],
+    "queries": [
+     "Number Verification API commercial launch operator November 2026",
+     "RCS Business Messaging launch operator 2026 OTP",
+     "A2P SMS market growth 2026 report",
+     "Aduna network API launch bank SIM Swap commercial 2026",
+     "RCS 비즈메시지 인증 문자 2026",
+     "SMS OTP still dominant artificially inflated traffic 2026",
+     "네트워크 API 번호인증 상용화 통신사 2026",
+     "operator launches Number Verification SIM Swap API commercially December 2026",
+     "network API adoption slow monetisation 2026 telcos Open Gateway revenue",
+     "Number Verify silent authentication live operator October 2026 replaces SMS OTP",
+     "Apple RCS business messaging iOS launch brands 2026",
+     "국제문자 인증 SMS 감소 RCS 알림톡 전환 2026",
+     "Airtel Vodafone Idea RCS business messaging launch November 2026",
+     "통신3사 RCS 아이폰 비즈메시지 2026년 11월",
+     "Vonage Sinch Twilio silent network authentication operator launch October 2026",
+     "\"Open Gateway\" Number Verification launch November 2026"
+    ]
+   },
+   "next": {
+    "question": "해외 기업이 한국 이용자에게 보내는 국제 A2P 인증 문자 물량이 최근 1년 사이 줄었는지, 그리고 국내 통신 3사가 해외 CPaaS에 Number Verification·SIM Swap API를 상용으로 열었는지 확인할 수 있습니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "verdict": "검증 전",
+     "note": "새 가설"
+    },
+    {
+     "date": "2026-12-14",
+     "verdict": "더 지켜봄",
+     "note": "최근 90일 실제 상용화는 Jio 1곳이고 나머지는 발표 단계이며, SMS가 여전히 트래픽 약 62%를 차지합니다"
+    }
    ]
   }
  ],
@@ -283,11 +1416,16 @@
   "2026-12-01-53",
   "2026-12-02-54",
   "2026-12-03-54",
-  "2026-12-04-51",
   "2026-12-04-55",
   "2026-12-11-51",
-  "2026-12-14-51",
-  "2026-12-14-55"
+  "2026-12-14-55",
+  "2026-12-07-53",
+  "2026-12-07-55",
+  "2026-12-09-51",
+  "2026-12-09-53",
+  "2026-12-09-54",
+  "2026-12-10-53",
+  "2026-12-10-55"
  ],
  "changes": [
   {
@@ -306,6 +1444,86 @@
      "kind": "판정 변경",
      "id": "travel-esim-channels",
      "text": "검증 전 → 추진 검토(샘플 검증). 최근 90일 항공·은행·메신저 4곳 실제 출시 확인. 우리는 미보유 분야라 기존 사업(알뜰폰·스마트카드) 영향 위주로 정리"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "kind": "새 근거",
+     "id": "travel-esim-channels",
+     "text": "우리 리포트 분석 1건(2026-12-08-51)을 사례로 연결했습니다."
+    },
+    {
+     "kind": "새 근거",
+     "id": "satellite-resale-redundancy",
+     "text": "우리 리포트 분석 1건(2026-12-08-52)을 사례로 연결했습니다."
+    },
+    {
+     "kind": "새 근거",
+     "id": "mvno-cross-industry",
+     "text": "우리 리포트 분석 1건(2026-12-08-53)을 사례로 연결했습니다."
+    },
+    {
+     "kind": "새 근거",
+     "id": "satellite-d2d",
+     "text": "우리 리포트 분석 2건(2026-12-09-52, 2026-12-10-52)을 사례로 연결했습니다."
+    },
+    {
+     "kind": "새 가설",
+     "id": "network-scam-blocking",
+     "text": "통신사·국제 음성 도매사업자가 AI로 사기 전화·문자를 착신 전에 망에서 걸러 내는 기능을 기본·부가 서비스로 넣는다 (연결 분석 3건)"
+    },
+    {
+     "kind": "새 가설",
+     "id": "a2p-sms-shift",
+     "text": "국제 A2P 인증·알림 문자는 RCS·대화형 메시지와 통신망 번호확인 API로 옮겨 가기 시작한다 (연결 분석 2건)"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "satellite-resale-redundancy",
+     "text": "검증 전 → 더 지켜봄. 최근 90일 실제 도입 3곳·계약 2건을 확인했지만, 스타링크의 재판매 도매가 인상(해상 요금 약 53%↑)이 수익성 부담입니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "mvno-cross-industry",
+     "text": "검증 전 → 추진 검토. 최근 90일 이종 업종 결합 요금제 실제 출시 4곳(Lidl·Klarna·Revolut·BBVA), 국내 은행 결합 요금제도 확인. 다만 가입자 유지 효과 수치는 없습니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "inbound-benefit-bundle",
+     "text": "검증 전 → 더 지켜봄. 외국인 결합 카드 상용 사례 3곳은 확인했으나 단품보다 잘 팔린다는 비교 자료가 없고, 2027년 1월 해외카드 직접 탑승 도입이 반대 흐름입니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "5g-sa-quality-tier",
+     "text": "검증 전 → 더 지켜봄. 소매 품질 등급은 3곳 이상 상용화됐지만, 알뜰폰이 품질 등급·슬라이스를 도매로 사는 사례는 0건입니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "satellite-d2d",
+     "text": "검증 전 → 더 지켜봄. 해외 통신사 6곳 이상이 상용 출시했지만, 국내는 상용 출시·주파수 결정이 확인되지 않았습니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "ip-character-transit-card",
+     "text": "검증 전 → 더 지켜봄. 최근 90일 3개 사업자가 판매를 시작했지만, 높은 부가가치를 보여 주는 수치는 기간 밖 1건뿐이고 대만에선 재고 할인 판매가 있었습니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "embedded-connectivity",
+     "text": "검증 전 → 추진 검토. 최근 90일 비통신 플랫폼의 회선 실제 판매 4곳(Klarna·Revolut·iFood·하나은행×토스모바일), 국내에선 경쟁자·판매 채널 양쪽으로 나타납니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "network-scam-blocking",
+     "text": "첫 판정 더 지켜봄. 이통사 망 단 사기 차단 상용 사례는 여럿이지만, 국제 음성·문자 도매나 알뜰폰에서 상품화한 사례는 확인하지 못했습니다"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "a2p-sms-shift",
+     "text": "첫 판정 더 지켜봄. 최근 90일 실제 상용화는 Jio 1곳이고 나머지는 발표 단계이며, SMS가 여전히 트래픽 약 62%를 차지합니다"
     }
    ]
   }
