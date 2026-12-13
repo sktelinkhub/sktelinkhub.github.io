@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-14",
+ "issue": 11,
+ "range": "2026.12.11 ~ 12.14",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "fraud",
+   "headline": "英 BT·EE, AI로 사기 전화 '울리기 전 차단'…주 130만 건",
+   "score": 4,
+   "market": [
+    "영국 BT그룹과 자회사 EE가 12월 11일 사기 의심 전화를 고객 휴대폰이 울리기 전에 자동으로 차단하도록 스팸 방지 서비스를 고도화했다고 밝혔습니다. 그동안은 의심 전화에 표시만 붙여 고객이 판단하게 했지만, 이제는 EE Scam Guard·BT Mobile Scam Threat Protect·Digital Voice Enhanced Call Protect에서 네트워크가 먼저 걸러 내며, 매주 약 130만 건(하루 약 18만5천 건)의 사기 전화를 막고 있다고 설명했습니다.",
+    "실시간 판별은 AI 음성 보안 업체 Hiya의 기술로 BT·EE 망에서 이뤄지고, 인터넷 쪽에서는 영국 국가사이버보안센터(NCSC) 위협 정보와 자체 데이터를 결합해 올해 1~11월 악성 사이트 접속 시도 48억9천만 건을 차단했습니다(전년의 약 5배). 연말 쇼핑철 피싱이 늘고 AI 기반 사기가 정교해지면서, 통신사가 '표시'에서 '선제 차단'으로 책임 범위를 넓히고 이를 요금제 부가 혜택으로 묶어 파는 흐름입니다."
+   ],
+   "implications": [
+    "사기 방어가 단말 앱의 표시 기능에서 통신망 단계의 자동 차단으로 옮겨 가면서, 착신 통신사가 해외 발신 구간을 포함한 음성 트래픽 품질에 더 엄격해질 가능성이 큽니다. 국제전화 도매 경로를 운영하는 사업자에게는 발신번호 신뢰도와 트래픽 정화 능력이 거래 조건이 되는 방향입니다.",
+    "BT·EE는 차단 기술을 Hiya·CUJO·Norton 등 전문 업체와 제휴해 조달하고 자사 상품 이름으로 묶어 제공합니다. 자체 개발 대신 '제휴 결합형 보호 상품'으로 빠르게 차별화하는 방식은 알뜰폰·국제전화 부가서비스 설계에도 참고가 됩니다.",
+    "SK텔링크는 국제전화 착발신 구간에서 발신번호 변조·대량 사기 호를 걸러 내는 보안 기능을 국내 통신사·CPaaS 제휴사에 함께 제공할 수 있는지, 그리고 알뜰폰 고객용 스팸·사기 차단 부가서비스를 제휴로 붙일 수 있는지 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Globe Telecom·e&",
+     "what": "필리핀 Globe Telecom은 2026년 7월 e& 도매 부문을 국제 음성 우선 파트너로 정하고, 해외 통신사가 Globe 망으로 들어오는 국제 착신 구간에 음성 방화벽·AI 사기 탐지·SIM박스 탐지·실시간 트래픽 모니터링을 함께 적용했습니다.",
+     "name": "Telecom Review Asia",
+     "url": "https://www.telecomreviewasia.com/news/industry-news/29893-globe-taps-e-to-strengthen-international-voice-services/"
+    },
+    {
+     "who": "The Hashgraph Group",
+     "what": "스위스 The Hashgraph Group은 12월 9일 통신사가 기업 발신자에게 디지털 신원을 발급하고 통화마다 망에서 검증하는 'Verified Caller ID'를 공개했습니다. 유럽 통신사 한 곳과 개념 검증을 마쳤고, 사칭·딥페이크 사기를 최대 90% 줄일 수 있다는 것은 회사 측 예상치입니다.",
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/the-hashgraph-group-unveils-deepfake-proof-caller-verification-as-ai-voice-cloning-pushes-telecom-fraud-to-crisis-point-302961572.html"
+    }
+   ],
+   "opportunity": "국제 착신 구간 사기 차단 기능 결합 검토",
+   "opp_detail": {
+    "target": "국제전화(국제 음성 착발신 도매)·알뜰폰 부가서비스",
+    "partner": "Hiya 같은 AI 음성 보안 업체, 음성 방화벽·SIM박스 탐지 솔루션 업체, 국내 통신사",
+    "model": "국제 착신 경로에 사기 호 차단·발신번호 검증 기능을 얹어 경로 품질을 차별화하고, 알뜰폰에는 제휴 보안 솔루션을 월정액 부가서비스로 결합하는 구조",
+    "next": "현재 국제 착신 트래픽 중 이상 호(단시간 대량 호·변조 의심 번호) 비율을 집계해 차단 기능 도입 효과를 추정합니다."
+   },
+   "players": [
+    {
+     "name": "BT",
+     "role": "주체",
+     "country": "영국"
+    },
+    {
+     "name": "EE",
+     "role": "주체",
+     "country": "영국"
+    },
+    {
+     "name": "Hiya",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Globe Telecom",
+     "role": "사례",
+     "country": "필리핀"
+    },
+    {
+     "name": "e&",
+     "role": "사례",
+     "country": "UAE"
+    },
+    {
+     "name": "The Hashgraph Group",
+     "role": "사례",
+     "country": "스위스"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EE Newsroom",
+     "url": "https://newsroom.ee.co.uk/from-scam-calls-to-fake-websites-bt-and-ee-strengthen-protection-against-fraud"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Infobip, RCS 비즈니스 메시지 누적 200억 건 돌파",
+     "name": "Business Wire(Via TT)",
+     "url": "https://via.tt.se/pressmeddelande/4685059/infobip-surpasses-20-billion-rcs-business-messages-as-traffic-accelerates?publisherId=259167",
+     "note": "첫 100억 건에 7년, 다음 100억 건에 약 1년이 걸려 RCS 기업 메시징이 빠르게 커지고 있음을 보여 줌."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "d2d_ntn",
+   "headline": "AT&T·AST SpaceMobile, 지상망↔위성 VoLTE 통화 끊김 없이 전환",
+   "score": 4,
+   "market": [
+    "미국 AT&T와 AST SpaceMobile이 일반 AT&T 스마트폰으로 지상 이동통신망과 저궤도 위성 사이를 오가는 VoLTE 통화를 끊김 없이 이어 가는 시험에 성공했다고 12월 10일(현지시간) 발표했습니다. 텍사스 미들랜드 인근에서 댈러스 시내의 휴대폰으로 건 통화가 지상망에서 AST의 BlueBird 위성으로 넘어갔다가 다시 지상망으로 돌아왔고, 통화는 몇 분간 유지됐습니다.",
+    "그동안 위성 직접통신(D2D)은 문자·데이터 위주였거나 지상망과 별도 연결로 다뤄졌는데, 이번에는 같은 SIM·같은 번호로 망 간 핸드오버까지 보여 줬다는 점이 다릅니다. AT&T는 공공안전망 FirstNet에도 위성 연결을 붙일 계획이라고 했지만 상용 출시 일정은 밝히지 않았습니다. 같은 주 멕시코 규제기관이 스타링크의 휴대폰 직접통신 시험(14개 주, 2년)을 허가하는 등 D2D가 시험에서 상용 준비 단계로 넘어가는 흐름입니다."
+   ],
+   "implications": [
+    "위성이 지상망의 '연장 커버리지'로 통화 중에도 자연스럽게 이어지면, 위성 연결은 별도 단말·별도 요금제 상품에서 일반 요금제에 포함되는 기본 기능으로 바뀔 수 있습니다. 위성 단말 재판매 중심 사업은 가치 제안을 다시 정리해야 합니다.",
+    "D2D 경쟁이 스타링크(멕시코 시험)와 AST SpaceMobile(AT&T·Rakuten) 진영으로 나뉘며 통신사별 제휴가 굳어지고 있습니다. 국내에서도 어느 위성 진영이 어떤 통신사와 손잡는지가 재판매 사업자의 협상 위치를 좌우할 수 있습니다.",
+    "SK텔링크는 스타링크 망 재판매에서 해상·재난·원격지 B2B 고객의 '휴대폰 직접 연결' 수요를 미리 파악하고, 향후 D2D 상품을 재판매 구성에 넣을 수 있는지 스타링크 측 정책을 점검할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Starlink",
+     "what": "멕시코 통신규제위원회(CRT)는 스타링크에 14개 주에서 2년간 휴대폰 직접통신 시험을 허가했습니다. 1910~1915/1990~1995MHz 대역을 쓰며, 2단계에서는 멕시코 통신사와 상업 계약을 맺으면 주별 최대 1,000대의 일반 가입자 단말로 시험을 넓힐 수 있습니다.",
+     "name": "TeleSemana",
+     "url": "https://www.telesemana.com/blog/2026/12/10/mexico-autorizo-a-starlink-a-probar-conexion-satelital-directa-a-celulares-en-14-estados/"
+    },
+    {
+     "who": "Rakuten",
+     "what": "일본 Rakuten Mobile은 AST SpaceMobile과 공동 투자형 제휴로 위성-지상망 통합을 추진하며 가까운 시일 내 D2D 상용 서비스를 목표로 하고 있습니다. 다만 위성 수가 적어 초기에는 위성 통과당 4~6분 정도만 연결된다고 밝혔습니다(2026년 11월).",
+     "name": "Light Reading",
+     "url": "https://lightreading.com/satellite/at-t-rakuten-tout-integration-with-starlink-rival-ast-spacemobile-for-d2d-services"
+    }
+   ],
+   "opportunity": "스타링크 재판매에 D2D 수요 선제 파악",
+   "opp_detail": {
+    "target": "위성(스타링크 망 재판매)",
+    "partner": "Starlink, 해운·재난안전·건설 등 원격지 B2B 고객, 국내 이동통신사",
+    "model": "기존 단말형 재판매에 향후 휴대폰 직접 연결(D2D) 옵션을 묶은 B2B 연결 패키지를 구성하고, 지상망 사업자와의 결합 판매 가능성을 함께 협의하는 구조",
+    "next": "현재 스타링크 재판매 고객 중 휴대폰 직접 연결이 필요한 업무(선원 통신·재난 현장 등) 수요를 설문으로 파악합니다."
+   },
+   "players": [
+    {
+     "name": "AT&T",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "AST SpaceMobile",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Rakuten",
+     "role": "사례",
+     "country": "일본"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AT&T",
+     "url": "https://about.att.com/blogs/2026/ast-volte-call.html"
+    },
+    {
+     "name": "TelecomTV",
+     "url": "https://www.telecomtv.com/content/at-t/at-t-and-ast-spacemobile-complete-industry-first-56861/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "topic": "cross_industry",
+   "headline": "美 FaithTalk 출범…요금 10%를 고객이 고른 교회에 기부",
+   "score": 3,
+   "market": [
+    "미국 테네시주의 신규 MVNO FaithTalk가 12월 10일(현지시간) 매달 고객 요금의 10%를 고객이 고른 교회·선교단체에 기부하는 휴대폰 서비스를 전국에 출시했습니다. 요금제는 세금 포함 월 10~50달러(1~50GB) 5종이며, 기부금은 FaithTalk 몫에서 내므로 고객 요금은 늘지 않고, 교회는 전용 링크·QR코드로 신도 가입을 모으고 매월 기부 내역을 확인할 수 있습니다.",
+    "업계 매체는 AT&T 망을 쓰는 것으로 보고 있으며, 비슷한 시기 UCLA와 손잡고 수익 일부를 대학에 돌려주는 Bruins Mobile 등 '공동체 수익 공유형' MVNO가 잇따르고 있습니다. 대형 통신사 할인 경쟁 속에서 가격 대신 소속감과 유통 채널(교회·대학·방송사 팬층)을 무기로 가입자를 모으는 방식입니다."
+   ],
+   "implications": [
+    "교회·대학·방송사처럼 충성도 높은 공동체가 MVNO의 유통 채널이 되고, 수익 일부를 그 공동체에 돌려주는 구조가 마케팅비를 대신합니다. 가입자 획득 비용을 낮추는 대안 채널 모델로 볼 수 있습니다.",
+    "다만 매체는 소용량 요금제의 실제 기부액이 작고 저가 무제한 요금제 대비 가격 경쟁력이 약하다고 지적했습니다. 공동체 제휴형 모델은 요금 경쟁력이 받쳐 줘야 오래 갈 수 있습니다.",
+    "SK텔링크 알뜰폰은 동호회·종교단체·대학·지역 공동체와 수익 공유형 전용 요금제를 시험해 볼 수 있으며, 가입 링크·QR 기반 유통과 기부·적립 정산 화면을 함께 설계할 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "MobileX·UCLA",
+     "what": "MobileX가 Verizon 망으로 운영하는 'Bruins Mobile'은 UCLA 제휴 브랜드로, 회선별 수익 일부를 UCLA에 돌려주며 월 3.88달러부터 요금제를 제공합니다(2026년 12월 업계 보도).",
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/the-mvno-boom-continues-with-a-new-wave-of-wireless-brand-launches/"
+    },
+    {
+     "who": "TVNZ·Prvidr",
+     "what": "뉴질랜드 공영방송 TVNZ는 12월 3일 Prvidr NZ가 One NZ 망으로 운영하는 'TVNZ+mobile'을 발표했습니다. 모든 요금제에서 TVNZ+ 시청 데이터를 차감하지 않으며, 2027년 상반기 출시 예정입니다.",
+     "name": "1News",
+     "url": "https://www.1news.co.nz/2026/12/03/tvnz-unveils-mobile-data-move-data-free-streaming-of-tvnz-content/"
+    }
+   ],
+   "opportunity": "공동체 수익공유형 알뜰폰 요금제 시험",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "종교단체·대학·동호회·지역 공동체, 팬층을 가진 방송·콘텐츠 사업자",
+    "model": "제휴 공동체 전용 요금제를 만들고 가입 회선 수익의 일정 비율을 공동체에 정산(기부·적립)하는 수익 공유형 유통 구조",
+    "next": "충성 회원이 많은 제휴 후보 공동체 2~3곳을 골라 예상 가입 규모와 정산 비율별 수익성을 비교합니다."
+   },
+   "players": [
+    {
+     "name": "FaithTalk",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "AT&T",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "MobileX",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "UCLA",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "TVNZ",
+     "role": "사례",
+     "country": "뉴질랜드"
+    },
+    {
+     "name": "Prvidr",
+     "role": "사례",
+     "country": "뉴질랜드"
+    },
+    {
+     "name": "One NZ",
+     "role": "사례",
+     "country": "뉴질랜드"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance(보도자료)",
+     "url": "https://finance.yahoo.com/small-business/articles/faithtalk-launches-wireless-gives-10-150000299.html"
+    },
+    {
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/faithtalk-launches-with-plans-starting-at-10-gives-10-of-every-bill-to-ministry/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "digital_identity",
+   "headline": "EU, 기업용 디지털 지갑 'Business Wallet' 합의…인증·전자서명 한곳에",
+   "score": 3,
+   "market": [
+    "EU 이사회와 유럽의회가 12월 11일 기업과 자영업자가 온라인에서 신원을 증명하고 검증된 기업 정보를 주고받는 'European Business Wallet' 규정에 잠정 합의했습니다. 지갑 하나로 공식 증명서 보관·선택 제출, 법적 효력이 있는 전자서명·타임스탬프, 안전한 전자문서 송달, 직원별 권한 위임·회수까지 처리하며, 데이터를 기계가 읽는 형식으로 옮길 수 있게 해 지갑 제공자를 바꿀 수 있도록 했습니다.",
+    "이 지갑은 개인용 EU 디지털 신원(EUDI) 체계를 바탕으로 하고, 제공자는 EU 공통 보안·기능·신뢰성 요건과 사이버보안 규정을 지켜야 합니다. 이사회·의회의 공식 채택 절차가 남아 있어 시행 일정은 아직 나오지 않았습니다. 개인 신원에 이어 기업 신원까지 디지털 지갑으로 표준화되면서, 신원 검증·전자서명·발신자 인증 같은 '신뢰 서비스' 시장이 제도적으로 열리고 있습니다."
+   ],
+   "implications": [
+    "기업 신원이 표준 디지털 지갑으로 정리되면, 통신사가 이를 바탕으로 기업 발신번호·메시지 발신자를 검증하는 서비스(브랜드 인증 문자·발신자 인증 통화)가 쉬워집니다. 기업 메시징·국제 SMS의 신뢰도 경쟁 기준이 바뀔 수 있습니다.",
+    "지갑 제공자 교체가 가능하도록 데이터 이동성을 의무화한 점은, 신원·인증 서비스가 특정 플랫폼에 묶이지 않고 여러 사업자가 경쟁하는 시장이 된다는 뜻입니다.",
+    "SK텔링크는 국제 SMS·CPaaS 제휴에서 기업 발신자 인증 수요가 커질 가능성에 주목하고, SIM O/S 역량이 SIM 기반 인증 기능과 어떻게 연결될 수 있는지 중장기 관점에서 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "The Hashgraph Group",
+     "what": "통신사가 검증한 기업에 디지털 신원을 발급하고 통화마다 망에서 확인하는 'Verified Caller ID'를 12월 9일 공개했으며, EU 디지털 신원 지갑과의 호환을 내세웠습니다.",
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/the-hashgraph-group-unveils-deepfake-proof-caller-verification-as-ai-voice-cloning-pushes-telecom-fraud-to-crisis-point-302961572.html"
+    },
+    {
+     "who": "Glide.id·AT&T·T-Mobile·Verizon",
+     "what": "미국 3대 통신사는 2026년 8월 Glide.id와 함께 SIM·eSIM 안의 암호 키로 사용자를 인증해 SMS 일회용 비밀번호를 대체하는 'MagicalAuth'를 공개 베타로 내놓았습니다.",
+     "name": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/att/us-operators-launch-sim-based-security"
+    }
+   ],
+   "opportunity": "기업 발신자 인증 수요 대응 검토",
+   "opp_detail": {
+    "target": "국제전화(국제 SMS·CPaaS 제휴)·Smart Card(SIM O/S)",
+    "partner": "디지털 신원·신뢰 서비스 업체, CPaaS 사업자, 기업 메시징 고객사",
+    "model": "기업 디지털 신원과 연계한 발신자 인증 기능을 국제 SMS·CPaaS 제휴 상품에 결합하고, 장기적으로 SIM 기반 인증 기능을 SIM O/S에 반영하는 방안을 검토하는 구조",
+    "next": "EU Business Wallet 최종 채택 일정과 발신자 인증 관련 요건을 확인하고, 유럽향 국제 SMS 고객의 인증 요구를 조사합니다."
+   },
+   "players": [
+    {
+     "name": "EU",
+     "role": "주체",
+     "country": "유럽"
+    },
+    {
+     "name": "The Hashgraph Group",
+     "role": "사례",
+     "country": "스위스"
+    },
+    {
+     "name": "Glide.id",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "AT&T",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ID Tech",
+     "url": "https://idtechwire.com/eu-council-and-parliament-reach-provisional-deal-on-european-business-wallets/"
+    },
+    {
+     "name": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/2446348/eu-deal-paves-way-for-digital-business-wallets-to-transform-firms-official-dealings"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
