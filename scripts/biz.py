@@ -41,11 +41,16 @@ TOPICS = {
              "ai_ops": "AI·제로터치 운영", "travel_esim": "여행 eSIM"},
     "SMART_CARD": {"transit_ip_card": "캐릭터·IP 교통카드", "inbound_transit": "외국인·관광 교통카드 결합",
                    "open_loop_payment": "오픈루프·탭 결제", "esim_rsp": "eSIM·iSIM·RSP(SGP.32 등)", "sim_identity": "SIM 인증·Mobile ID",
-                   "eco_secure_sim": "특수 SIM(친환경·보안·PQC)", "mobile_wallet": "모바일 지갑·결제", "travel_esim": "여행 eSIM"},
+                   "eco_secure_sim": "특수 SIM(친환경·보안·PQC)", "mobile_wallet": "모바일 지갑·결제",
+                   "card_maker": "SIM·카드 제조사 동향(수주·공장·제품)", "card_os": "SIM/카드 O/S·보안칩·IoT SIM 공급",
+                   "afc_ticketing": "교통 요금징수(AFC)·티켓팅 사업", "payment_id_card": "결제·신분·출입 카드 신상품",
+                   "event_ticket": "공연·관람 티켓 디지털화", "travel_esim": "여행 eSIM"},
     "EMERGING_OPPORTUNITY": {"embedded_connectivity": "비통신 플랫폼·기기 내장 통신", "telco_finance": "통신+금융",
                              "satellite_vertical": "위성 신규 업종", "network_quality": "네트워크 품질 등급·슬라이싱",
                              "inbound_alliance": "방한객 혜택 연합", "digital_identity": "디지털 신원·여행증명",
-                             "anti_scam": "사기 방지 서비스", "ai_service": "AI 신규 서비스", "travel_esim": "여행 eSIM"},
+                             "anti_scam": "사기 방지 서비스", "ai_service": "AI 신규 서비스",
+                             "telco_nontelco": "해외 통신사의 비통신 신사업", "ai_telco_service": "AI로 바뀌는 통신 서비스",
+                             "adjacent_industry": "인접 산업(결제·모빌리티·여행·IoT) 새 사업 모델", "travel_esim": "여행 eSIM"},
 }
 TOPIC_RULES = {"global_capped": {"travel_esim": {"window": 5, "max": 1}},  # 사이트 전체, 이번 호 포함 최근 5개 호 안에 최대 1건(중요도 5 예외)
                "no_repeat": ["INTL_COMM"]}  # 직전 호와 같은 topic 연속 금지
