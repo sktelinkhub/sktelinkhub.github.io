@@ -1,10 +1,10 @@
-"""사업 인텔리전스(Business Intelligence) 페이지 빌드.
+"""Global Business Trend 페이지 빌드.
 
 data/biz/YYYY-MM-DD.json 을 읽어
   - biz/index.html            최신 호 + 지난 호 (biz/index.html?date=YYYY-MM-DD 로 특정 호를 연다; 호별 페이지는 만들지 않음)
   - biz/<부문>.html           부문별 모아보기
   - articles/YYYY/MM/YYYY-MM-DD-5N.html  분석 상세 (N = 부문 순서 1~5)
-를 만든다. 스키마는 README.md "사업 인텔리전스" 절 참고.
+를 만든다. 스키마는 README.md "Global Business Trend" 절 참고.
 """
 import glob
 import hashlib
@@ -251,7 +251,7 @@ def issue_carousel(biz, B):
 
 def dash_html(key, title):
     return f"""<section class="bz-dash" data-dash="{key}">
-<div class="bz-dash-top"><h2>{'사업 인텔리전스 현황판' if key == 'ALL' else E(title) + ' 현황판'}</h2>
+<div class="bz-dash-top"><h2>{'Global Business Trend 현황판' if key == 'ALL' else E(title) + ' 현황판'}</h2>
 <div class="bz-period" role="group" aria-label="기간"><button type="button" data-p="15">15일</button><button type="button" data-p="30" class="on">30일</button><button type="button" data-p="90">90일</button></div></div>
 <div class="ngrid bz-kpi"></div>
 <div class="bz-dgrid"><div class="bz-box"><h3 class="bz-ch-t"></h3><div class="bz-chart"></div></div><div class="bz-box"><h3 class="bz-li-t"></h3><ol class="bz-dlist"></ol></div></div>
@@ -274,8 +274,8 @@ DASH_JS = ""  # 호 넘기기·?date= 는 assets/site.js
 
 
 # ── 잠재 기회 보드 ─────────────────────────────────────────────
-# 상태·담당자·메모·우선순위·다음 확인일은 Notion "사업 인텔리전스 아카이브"에서 관리하고,
-# 사업 인텔리전스 작업이 매일 data/meta/opps.json 으로 내려받는다(사이트는 보기 전용).
+# 상태·담당자·메모·우선순위·다음 확인일은 Notion "Global Business Trend 아카이브"에서 관리하고,
+# Global Business Trend 작업이 매일 data/meta/opps.json 으로 내려받는다(사이트는 보기 전용).
 OPP_STATUS = ["검토 필요", "검토 중", "추진", "보류", "종료"]
 OPP_PRIO = {"상": 0, "중": 1, "하": 2}
 NOTION_BIZ_DB = "https://app.notion.com/p/4281d8490b5781cda000ea0d257ef97c"
@@ -556,10 +556,10 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
            "".join(sig_row(x, O, R) for x in sorted(un, key=lambda x: x["idate"], reverse=True)) + "</ul></details>") if un else ""
     upd = (f' <span class="op-upd">마지막 검증 {E(H["updated"])}</span>') if H.get("updated") else ""
     nopen = sum(len(groups.get(v) or []) for v in ("추진 검토", "더 지켜봄", "검증 전"))
-    out = B.head(f"기회 보드 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+    out = B.head(f"기회 보드 · Global Business Trend · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
-<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: 사업 인텔리전스 - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 - 추진 검토·더 지켜봄·기각, 판정 이유와 우리 사업에 미치는 영향."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
+<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: Global Business Trend - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 - 추진 검토·더 지켜봄·기각, 판정 이유와 우리 사업에 미치는 영향."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
 {"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
 {unh}
 </div>
@@ -596,7 +596,7 @@ def build_biz(B, issues_daily, arts):
         tabs = tab_bar(tabs_def, "../", slug, counts, len(players), nopen)
         rows = "".join(list_row(it, B, key == "ALL") for it in its)
         lead = issue_carousel(biz, B) if key == "ALL" and biz else ""
-        out = B.head(f"{'' if key == 'ALL' else title + ' · '}사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+        out = B.head(f"{'' if key == 'ALL' else title + ' · '}Global Business Trend · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tabs}
 {lead}
 {"" if key == "ALL" else LIST_TPL.format(rows=rows, ph=E(title), extra="", empty="" if its else "<p class=empty-msg>아직 분석이 없습니다.</p>")}
@@ -623,9 +623,9 @@ def build_biz(B, issues_daily, arts):
               + "".join(f'<option>{E(c)}</option>' for c in countries) + '</select></label>'
               '<label class="bz-size">정렬 <select data-sort aria-label="정렬"><option value="n">언급 많은 순</option>'
               '<option value="last">최근 언급 순</option><option value="name">이름순</option></select></label>')
-    out = B.head(f"사업자 · 사업 인텔리전스 · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+    out = B.head(f"사업자 · Global Business Trend · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "players", counts, len(players), nopen)}
-<div class="page-head bz-phead"><h1>사업자</h1><p>사업 인텔리전스에 등장한 사업자 {len(players)}곳 · 이름·국가·부문·관련 분석 제목으로 찾을 수 있습니다</p></div>
+<div class="page-head bz-phead"><h1>사업자</h1><p>Global Business Trend에 등장한 사업자 {len(players)}곳 · 이름·국가·부문·관련 분석 제목으로 찾을 수 있습니다</p></div>
 {LIST_TPL.format(rows="".join(prow), ph="사업자", extra=pextra, empty="" if players else "<p class=empty-msg>아직 등장한 사업자가 없습니다.</p>")}
 """ + LIST_JS + B.footer()
     B.write("biz/players.html", out)
@@ -643,7 +643,7 @@ def build_biz(B, issues_daily, arts):
                       f'{"<span class=bz-role>" + E(role) + "</span>" if role else ""}<span class="bz-star">{stars(h["score"])}</span></div>'
                       f'<h3><a class="t" href="{R2}{apath(h["id"])}">{E(h["headline"])}</a></h3><p>{E(what)}</p>'
                       f'{"<p class=bz-opp><b>잠재 기회</b>" + E(h["opportunity"]) + "</p>" if h["opportunity"] else ""}</div></li>')
-        out = B.head(f"{e['name']} · 사업자 · 사업 인텔리전스 · {B.SITE_NAME}", R2) + B.header(R2, L, "biz") + f"""
+        out = B.head(f"{e['name']} · 사업자 · Global Business Trend · {B.SITE_NAME}", R2) + B.header(R2, L, "biz") + f"""
 {tab_bar(tabs_def, R2, "players")}
 <div class="bz-phead"><h1>{E(e['name'])}</h1><p>{E(e['country'])}{" · " if e['country'] else ""}{E(" · ".join(secs))} · 언급 {len(e['hits'])}건</p></div>
 <section class="bz-list-wrap"><ul class="bz-list bz-tl">{"".join(tl)}</ul></section>
@@ -688,12 +688,12 @@ def build_biz(B, issues_daily, arts):
             pbox = ('<section class="side-box"><h2>이 분석에 등장한 사업자 <a href="' + R + 'biz/players.html">전체 ›</a></h2><ul class="bz-pside">' +
                     "".join(f'<li><a href="{R}biz/players/{pslug(x["name"])}.html">{E(x["name"])}</a><small>{E(x.get("role", ""))}'
                             f'{" · " + E(x["country"]) if x.get("country") else ""}</small></li>' for x in ps) + '</ul></section>') if ps else ""
-            out = B.head(f"{it['headline']} · 사업 인텔리전스 · {B.SITE_NAME}", R) + B.header(R, L, "biz") + f"""
+            out = B.head(f"{it['headline']} · Global Business Trend · {B.SITE_NAME}", R) + B.header(R, L, "biz") + f"""
 {tab_bar(tabs_def, R, it["slug"])}
 <header class="post-head">
-<span class="kick">사업 인텔리전스 · {E(it['theme'])} · 중요도 <span class="bz-star">{stars(it['score'])}</span></span>
+<span class="kick">Global Business Trend · {E(it['theme'])} · 중요도 <span class="bz-star">{stars(it['score'])}</span></span>
 <h1>{E(it['headline'])}</h1>
-<div class="post-meta"><span class="meta">{E(B.kdate(it['idate']))} · <a class="u" href="{R}biz/index.html?date={it['idate']}">이 호 전체 보기</a></span><div class="pm-act">{B.bm_btn({"id": it["id"], "title": it["headline"], "sec": "사업 인텔리전스 · " + it["theme"], "date": it["idate"]})}{B.share_bar(share_src, "icons")}</div></div>
+<div class="post-meta"><span class="meta">{E(B.kdate(it['idate']))} · <a class="u" href="{R}biz/index.html?date={it['idate']}">이 호 전체 보기</a></span><div class="pm-act">{B.bm_btn({"id": it["id"], "title": it["headline"], "sec": "Global Business Trend · " + it["theme"], "date": it["idate"]})}{B.share_bar(share_src, "icons")}</div></div>
 </header>
 <div class="post-grid">
 <div>
@@ -708,7 +708,7 @@ def build_biz(B, issues_daily, arts):
 </article>
 </div>
 <aside class="post-side" aria-label="함께 볼 분석">
-<section class="side-box"><h2>이 호의 사업 인텔리전스 <a href="{R}biz/index.html?date={it['idate']}">전체 ›</a></h2><ul>{others}</ul></section>
+<section class="side-box"><h2>이 호의 Global Business Trend <a href="{R}biz/index.html?date={it['idate']}">전체 ›</a></h2><ul>{others}</ul></section>
 {pbox}
 </aside>
 </div>
@@ -718,18 +718,18 @@ def build_biz(B, issues_daily, arts):
 
 
 def home_block(biz):
-    """홈 화면용 사업 인텔리전스 블록 (최신 호)."""
+    """홈 화면용 Global Business Trend 블록 (최신 호)."""
     if not biz:
         return ""
     d = biz[-1]
     rows = "".join(f'<li><a href="{apath(it["id"])}"><span class="bz-theme">{E(it["theme"])}</span>'
                    f'<span class="t">{E(it["headline"])}</span><span class="bz-star">{stars(it["score"])}</span></a></li>' for it in d["items"])
-    return (f'<div class="label"><h2>사업 인텔리전스</h2><span>{E(d["date"][5:].replace("-", "/"))} · <a href="biz/index.html">전체 보기 ›</a></span></div>'
+    return (f'<div class="label"><h2>Global Business Trend</h2><span>{E(d["date"][5:].replace("-", "/"))} · <a href="biz/index.html">전체 보기 ›</a></span></div>'
             f'<ul class="bz-home">{rows}</ul>')
 
 
 def search_entries(all_items, short):
     """검색 인덱스용(가벼운 필드만): m = 요약 한 줄 + 잠재 기회, p = 등장 사업자."""
-    return [{"id": it["id"], "t": it["headline"], "s": it["theme"], "y": "사업 인텔리전스", "d": short(it["idate"]), "r": "",
+    return [{"id": it["id"], "t": it["headline"], "s": it["theme"], "y": "Global Business Trend", "d": short(it["idate"]), "r": "",
              "m": (summary_of(it) + (" · 잠재 기회: " + it["opportunity"] if it["opportunity"] else ""))[:180],
              "p": " ".join(canon(x["name"]) for x in it["players"])} for it in all_items]

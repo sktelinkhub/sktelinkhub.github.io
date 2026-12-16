@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""사업 인텔리전스 세부 주제(topic) 빈도 점검.
+"""Global Business Trend 세부 주제(topic) 빈도 점검.
 
 python3 scripts/topic_check.py                 # 오늘(KST) 발행 기준 점검
 python3 scripts/topic_check.py --date 2026-12-10   # 특정 발행일 기준(그 날짜 파일이 있으면 제외하고 계산: 재실행용)

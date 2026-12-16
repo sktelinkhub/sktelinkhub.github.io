@@ -116,7 +116,7 @@ def head(title, R):
 def header(R, latest, current=None):
     nav = "".join(f'<a href="{R}sectors/{s}.html"{" aria-current=page" if current == n else ""}>{E(n)}</a>' for n, s in SECTORS)
     nav += f'<a href="{R}monthly/"{" aria-current=page" if current == "monthly" else ""}>월간 리뷰</a>'
-    nav += f'<a class="nav-biz" href="{R}biz/index.html"{" aria-current=page" if current == "biz" else ""}>사업 인텔리전스</a>'
+    nav += f'<a class="nav-biz" href="{R}biz/index.html"{" aria-current=page" if current == "biz" else ""}>Global Business Trend</a>'
     return f"""
 <div class="top"><span><b id="today"></b> <span class="latest">· <a class="u" href="{R}index.html">최신 호 보기</a></span></span><span class="top-r"><button type="button" class="top-theme" aria-label="화면 모드 바꾸기" title="화면 모드">화면 <b>자동</b></button><a class="top-bm" href="{R}bookmarks.html">북마크 <span class="bm-n"></span></a></span></div>
 <header class="mast">
@@ -472,7 +472,7 @@ def build_search(issues, arts, extra=()):
             "m": clip(a["summary"])} for a in arts] + list(extra)
     write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
     opts_s = "".join(f'<option>{E(n)}</option>' for n, _ in SECTORS)
-    opts_t = "".join(f'<option>{E(t)}</option>' for t in TYPES + ["사업 인텔리전스"])
+    opts_t = "".join(f'<option>{E(t)}</option>' for t in TYPES + ["Global Business Trend"])
     fld = "height:44px;border:1.5px solid var(--ink);padding:0 12px;font:16px 'Noto Sans KR',sans-serif;background:var(--bg);color:var(--ink)"
     out = head(f"검색 · {SITE_NAME}", "") + header("", L) + f"""
 <div class="page-head"><h1>기사 검색</h1><p>제목·핵심 요약·분야·유형·지역에서 찾습니다</p></div>

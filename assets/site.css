@@ -237,7 +237,7 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .like-btn:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.like-btn{transition:none}}
 
-/* 사업 인텔리전스 */
+/* Global Business Trend */
 .nav-biz{color:var(--slate)!important;font-weight:700}
 .bz-star{color:#c8102e;letter-spacing:1px;font-size:13px;white-space:nowrap}
 .bz-theme{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.5px;color:var(--slate);background:var(--panel);padding:3px 8px;margin-right:10px;white-space:nowrap}
@@ -282,7 +282,7 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .bz-oppbox dt{font-weight:700;color:#9a3412}
 .bz-oppbox dd{margin:0}
 @media(max-width:600px){.bz-oppbox dl{grid-template-columns:1fr}.bz-oppbox dd{margin-bottom:6px}}
-/* 사업 인텔리전스: 탭 · 도구줄 · 페이지 */
+/* Global Business Trend: 탭 · 도구줄 · 페이지 */
 .bz-tabs{display:flex;gap:0;border-bottom:2px solid var(--ink);margin:14px 0 0;overflow-x:auto;scrollbar-width:none}
 .bz-tabs::-webkit-scrollbar{display:none}
 .bz-tabs a{flex:none;padding:12px 20px 11px;font-weight:700;font-size:15px;color:var(--mute);border-bottom:4px solid transparent;margin-bottom:-2px;white-space:nowrap}
@@ -321,7 +321,7 @@ footer.site{margin-top:48px;border-top:3px solid var(--ink);padding:20px 0 44px;
 .bz-past li{padding:8px 0;border-bottom:1px solid var(--rule);display:flex;gap:10px;align-items:baseline}
 .bz-past small{color:var(--mute)}
 @media(max-width:600px){.bz-list>li{grid-template-columns:1fr;gap:4px}.bz-tabs a{padding:11px 14px 10px;font-size:14px}.bz-search{min-width:100%}}
-/* 사업 인텔리전스 현황판 */
+/* Global Business Trend 현황판 */
 .bz-dash{margin:28px 0 36px}
 .bz-dash-top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
 .bz-dash-top h2{font:700 20px/1.3 "Noto Serif KR",serif;margin:0}
@@ -428,7 +428,7 @@ a.pl:hover{color:var(--slate)}
  .mr-cal .wd{margin-bottom:4px}
  .mr-cal .wd{display:block;font:700 14px/1.4 "Noto Sans KR",sans-serif;color:var(--ink);margin-bottom:5px}
 }
-/* 사업 인텔리전스: 잠재 기회 보드 */
+/* Global Business Trend: 잠재 기회 보드 */
 .bz-tabs a.sep2{border-left:1px solid var(--rule)}
 .op-board{margin-top:22px}
 .op-head p{margin:0 0 14px;color:var(--mute);font-size:15px;line-height:1.7}
@@ -682,7 +682,7 @@ a.is-read:hover{opacity:.85}
 .hv-fit{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid;margin-right:6px}
 .hv-fit-own{color:#166534;border-color:#86efac;background:#f0fdf4}
 .hv-fit-new{color:#9a3412;border-color:#fdba74;background:#fff7ed}
-/* 월간 리뷰: 사업 인텔리전스(지난달 '추진 검토' 가설) */
+/* 월간 리뷰: Global Business Trend(지난달 '추진 검토' 가설) */
 .mr-biz{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
 .mr-biz li{border:1px solid var(--rule);border-top:3px solid #16a34a;padding:16px 18px}
 .mr-biz-meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--mute);align-items:center}

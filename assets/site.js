@@ -2,7 +2,7 @@
  * - 오늘 날짜·상단 바 최신 호(data/meta/site.json)
  * - 헤더 검색 미리보기, 검색 페이지, 분야 페이지 유형 필터
  * - 지난 호 보기: index.html?date=YYYY-MM-DD (data/YYYY-MM-DD.json 을 읽어 그린다)
- * - 사업 인텔리전스 호 넘기기·?date=, 목록 검색·필터·정렬·페이지 나눔
+ * - Global Business Trend 호 넘기기·?date=, 목록 검색·필터·정렬·페이지 나눔
  * - 기사: 공유, 카카오톡, 유용해요, 조회 기록, 관련·최신 소식
  * - 북마크(스크랩)와 읽음 표시: 브라우저 localStorage (서버 저장 없음)
  */
@@ -162,7 +162,7 @@
     });
   }
 
-  /* ---------- 사업 인텔리전스: 호 넘기기 + ?date= ---------- */
+  /* ---------- Global Business Trend: 호 넘기기 + ?date= ---------- */
   function bizIssues() {
     $$('[data-issues]').forEach(function (w) {
       var ps = $$('.bz-ipane', w), i = ps.length - 1, pv = $('[data-go="-1"]', w), nx = $('[data-go="1"]', w), dp = $('.bz-dpick', w), msg = $('.bz-dmsg', w);
@@ -188,7 +188,7 @@
     });
   }
 
-  /* ---------- 사업 인텔리전스 목록: 검색·필터·정렬·페이지 ---------- */
+  /* ---------- Global Business Trend 목록: 검색·필터·정렬·페이지 ---------- */
   function bizLists() {
     $$('[data-bzlist]').forEach(function (w) {
       var ul = $('.bz-list', w), rows = $$('.bz-list>li', w); if (!rows.length) { $('.bz-tool', w).hidden = true; return; }
@@ -272,7 +272,7 @@
     var rel = $('[data-related]'), lat = $('[data-latest]');
     if (!rel && !lat) return;
     index().then(function (D) {
-      var daily = D.filter(function (x) { return x.y !== '사업 인텔리전스' && x.id !== id; });
+      var daily = D.filter(function (x) { return x.y !== 'Global Business Trend' && x.id !== id; });
       if (rel) {
         var sec = rel.getAttribute('data-related'), r = daily.filter(function (x) { return x.s === sec; }).slice(0, 4);
         rel.innerHTML = r.map(function (x) { return '<li data-type="' + esc(x.y) + '"><span class="d">' + esc(x.d) + '</span><div><span class="kick s">' + (/-p\d$/.test(x.id) ? '<em class="pick">Pick</em>' : '') + esc([x.s, x.y, x.r].filter(Boolean).join(' · ')) + '</span><h3><a class="t" href="' + ROOT + esc(ap(x.id)) + '">' + esc(x.t) + '</a></h3><p>' + esc(x.m) + '</p></div></li>'; }).join('') || '<li><span></span><p>아직 다른 소식이 없습니다.</p></li>';

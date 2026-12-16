@@ -1,4 +1,4 @@
-"""월간 리뷰의 '사업 인텔리전스' 섹션(사용자 요청, 2026-12-16).
+"""월간 리뷰의 'Global Business Trend' 섹션(사용자 요청, 2026-12-16).
 
 대상 월(직전월)에 기회 가설 보드에서 '추진 검토' 판정을 받은 가설만 모아 보여 준다.
 데이터는 data/meta/hypotheses.json 의 history 에서 읽는다(대상 월 날짜에 verdict "추진 검토" 기록이 있는 가설).
@@ -44,7 +44,7 @@ def _counts(h):
 
 def site_html(year, month):
     ps = picks(year, month)
-    head = (f'<section id="biz"><div class="label"><h2>사업 인텔리전스</h2>'
+    head = (f'<section id="biz"><div class="label"><h2>Global Business Trend</h2>'
             f'<span>{year}년 {month}월 기회 가설 보드에서 \'추진 검토\'로 판정된 가설 · '
             f'<a href="../biz/opportunities.html">기회 가설 보드 ›</a></span></div>')
     if not ps:
@@ -73,7 +73,7 @@ def mail_block(year, month):
     ym = f"{year}-{month:02d}"
     out = (f'<tr><td style="height:34px;line-height:34px;font-size:1px">&nbsp;</td></tr>'
            f'<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse"><tr>'
-           f'<td style="{F}white-space:nowrap;font-size:12px;line-height:16px;letter-spacing:2.5px;color:#141414;font-weight:bold;padding-right:14px">BUSINESS INTELLIGENCE</td>'
+           f'<td style="{F}white-space:nowrap;font-size:12px;line-height:16px;letter-spacing:2.5px;color:#141414;font-weight:bold;padding-right:14px">GLOBAL BUSINESS TREND</td>'
            f'<td width="100%" style="width:100%"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #ebebeb;height:1px;line-height:1px;font-size:1px">&nbsp;</td></tr></table></td></tr></table></td></tr>'
            f'<tr><td style="{F}padding:8px 0 2px 0;font-size:13px;line-height:20px;color:#8c8c8c">{month}월 기회 가설 보드에서 \'추진 검토\'로 판정된 가설</td></tr>')
     if not ps:
@@ -93,13 +93,13 @@ def mail_block(year, month):
                 f'<tr><td style="{F}padding-top:5px;font-size:14px;line-height:22px;color:#6b6b6b">{E(h.get("reason", ""))}</td></tr>'
                 f'</table></td></tr>')
     out += (f'<tr><td style="{F}padding:4px 0 10px 0;font-size:13px;line-height:20px">'
-            f'<a href="{SITE}monthly/{ym}.html#biz" style="{F}color:#2e6f8e;text-decoration:none;font-weight:bold">사업 인텔리전스 섹션 전체 보기 →</a></td></tr>')
+            f'<a href="{SITE}monthly/{ym}.html#biz" style="{F}color:#2e6f8e;text-decoration:none;font-weight:bold">Global Business Trend 섹션 전체 보기 →</a></td></tr>')
     return out
 
 
 def text_block(year, month):
     ps = picks(year, month)
-    lines = [f"[사업 인텔리전스] {month}월 기회 가설 보드 '추진 검토' 판정"]
+    lines = [f"[Global Business Trend] {month}월 기회 가설 보드 '추진 검토' 판정"]
     if not ps:
         lines.append(f"- {month}월에 '추진 검토'로 판정된 기회 가설은 없습니다.")
     for d, h in ps:
