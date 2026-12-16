@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-17",
+ "issue": 14,
+ "range": "2026.12.16 ~ 12.17",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "a2p_rcs",
+   "headline": "통신사 RCS 개통에 따른 CPaaS의 A2P 채널 전환 경쟁",
+   "score": 3,
+   "market": [
+    "호주 통신사 Telstra가 자사 망 이용 고객의 RCS 메시지 지원을 시작했다고 현지 매체 EFTM이 12월 16일 보도했습니다. 11월 16일 안드로이드에서 먼저 확대한 뒤 아이폰 지원이 뒤따를 것으로 예고됐던 서비스이며, Telstra 망을 쓰는 MVNO인 Boost Mobile·ALDI Mobile·Everyday Mobile 고객도 대상입니다.",
+    "같은 시기 CPaaS 기업 Sinch는 호주에서 기업용 RCS 연결을 열었습니다. 브랜드 인증과 등록을 대신 처리하고, 상대 단말이나 망이 RCS를 지원하지 않으면 SMS로 자동 전환하는 방식입니다. 통신사가 망을 열면 CPaaS가 바로 기업 메시징 상품으로 바꾸는 흐름입니다. 다만 Optus와 TPG Telecom은 아직 RCS를 지원하지 않아 당분간 SMS를 함께 써야 하고, EFTM 보도는 개인 간 메시지 중심이어서 Telstra의 기업용 요금은 확인되지 않았습니다."
+   ],
+   "implications": [
+    "기업 메시징의 경쟁력이 발송 단가에서 '브랜드 인증, RCS 도달 확인, SMS 전환을 한 번에 처리하는 능력'으로 넓어지고 있습니다. 통신사마다 지원 시점이 다를수록 전환 기능을 가진 중개 사업자의 역할이 커집니다.",
+    "호스트 통신사가 RCS를 열자 같은 망의 MVNO 고객도 함께 대상이 됐습니다. 기업 고객에게는 MVNO 가입자까지 포함한 실제 도달 범위가 채널 선택 기준이 될 수 있습니다.",
+    "SK텔링크는 국제 SMS가 RCS로 곧바로 대체된다고 보기보다, CPaaS 제휴사의 RCS 발송이 실패했을 때 국제 SMS가 받쳐 주는 병행 구조를 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Sinch",
+     "what": "2026년 12월 호주에서 기업용 RCS 연결을 출시했습니다. RCS를 지원하지 않는 단말·망에는 SMS로 전환해 보내며, 현재 세계 27개 시장에서 RCS를 제공한다고 밝혔습니다.",
+     "name": "IT Brief Australia",
+     "url": "https://itbrief.com.au/story/sinch-launches-rcs-business-messaging-in-australia"
+    },
+    {
+     "who": "Vonage",
+     "what": "2026년 12월 고객센터 상담 화면에 양방향 RCS와 영상 상담을 넣었습니다. 고객이 웹사이트나 QR코드에서 RCS 대화를 시작하면 상담사나 AI 에이전트로 연결되고, RCS가 안 되면 SMS로 전환됩니다.",
+     "name": "CX Today",
+     "url": "https://cxtoday.com/in-brief/vonage-adds-rcs-messaging-and-live-video-to-its-contact-center-workspace"
+    },
+    {
+     "who": "Infobip",
+     "what": "기업용 RCS 누적 발송이 200억 건을 넘었다고 2026년 12월 10일 발표했습니다. 첫 100억 건에는 7년이 걸렸지만 다음 100억 건은 약 1년 만에 채웠습니다.",
+     "name": "Yahoo Finance(Business Wire)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/infobip-surpasses-20-billion-rcs-122700759.html"
+    }
+   ],
+   "opportunity": "RCS 실패 시 국제 SMS 전환 제휴 검토",
+   "opp_detail": {
+    "target": "국제통신(CPaaS 제휴·국제 SMS)",
+    "partner": "기업용 RCS를 제공하는 CPaaS 사업자, 해외 고객에게 알림을 보내는 국내 기업",
+    "model": "제휴 CPaaS의 RCS 발송에 국제 SMS를 대체 경로로 묶고, 전환 발송 건수에 따라 도매 수익을 받는 구조",
+    "next": "CPaaS 제휴사가 나라별로 RCS 미지원 번호를 어떤 경로로 SMS 전환하는지 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Telstra",
+     "role": "주체",
+     "country": "호주"
+    },
+    {
+     "name": "Boost Mobile",
+     "role": "제휴",
+     "country": "호주"
+    },
+    {
+     "name": "ALDI Mobile",
+     "role": "제휴",
+     "country": "호주"
+    },
+    {
+     "name": "Everyday Mobile",
+     "role": "제휴",
+     "country": "호주"
+    },
+    {
+     "name": "Sinch",
+     "role": "사례",
+     "country": "스웨덴"
+    },
+    {
+     "name": "Vonage",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Infobip",
+     "role": "사례",
+     "country": "크로아티아"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EFTM",
+     "url": "https://eftm.com/2026/12/rcs-messaging-finally-arrives-but-only-on-telstra-so-it-might-not-be-the-win-wed-hoped-for-285043"
+    },
+    {
+     "name": "Information Age(ACS)",
+     "url": "https://ia.acs.org.au/article/2026/optus--vodafone-users-miss-out-as-telstra-launches-rcs.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "d2d_ntn",
+   "headline": "D2D 통합 플랫폼을 통한 위성 Wholesale 주도권 확보",
+   "score": 3,
+   "market": [
+    "미국 Skylo가 12월 15일(현지시간) 무선 접속망부터 5G 코어, 여러 통신사의 위성 용량 공동 이용, 과금·정산, 감청·긴급경보 같은 규제 대응까지 묶은 D2D 통신 플랫폼 전체를 통신사·위성사·정부에 상용 공급한다고 발표했습니다. 20곳이 넘는 통신사가 이미 이 망을 쓰고 있으며 41개가 넘는 국가에서 허가를 받았다고 밝혔습니다.",
+    "Skylo는 위성도 주파수도 갖고 있지 않습니다. Viasat·EchoStar·Space42 등의 위성 용량을 빌려 통신사에 로밍과 비슷한 도매 방식으로 팝니다. D2D 경쟁이 위성 수를 넘어, 통신사가 손쉽게 붙일 수 있는 운영·정산 체계를 누가 먼저 표준처럼 깔아 두느냐로 넓어지고 있습니다. 다만 현재 서비스는 문자·IoT 위주의 저속 통신이고 5G 방식(NR NTN)은 실험실 단계이며, 위성사가 직접 판매에 나서면 Skylo가 불리해질 수 있다는 분석도 있습니다."
+   ],
+   "implications": [
+    "위성 도매 시장에서 자산을 갖지 않은 중개·운영 사업자도 자리를 잡을 수 있음을 보여 줍니다. 수익의 원천이 위성 보유보다 통신사 연동, 과금·정산, 국가별 인허가 처리로 옮겨 갈 수 있습니다.",
+    "국내에서는 KT SAT가 Skylo 위성 IoT의 판매권을 먼저 확보해 정부 승인을 준비하고 있습니다. 승인이 나면 해상·물류·원격 설비 고객을 두고 스타링크 재판매와 일부 겹칠 수 있습니다.",
+    "SK텔링크는 스타링크 재판매의 강점인 광대역을 지키면서, 저속 위성 IoT가 필요한 고객을 경쟁사에 내주지 않을 보완 방안을 살펴볼 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Vodafone·Skylo",
+     "what": "Vodafone의 IoT 사업부가 2026년 11월 Skylo 망으로 위성 NB-IoT 상용 서비스를 시작했습니다. 하나의 글로벌 SIM으로 지상망과 위성을 오가며, 영국·스페인·이탈리아·캐나다에서 먼저 시험했습니다.",
+     "name": "Skylo",
+     "url": "https://www.skylo.tech/newsroom/vodafone-iot-and-skylo-launch-commercial-satellite-connectivity-service"
+    },
+    {
+     "who": "KT SAT·Skylo",
+     "what": "KT SAT는 2026년 11월 Skylo 망을 이용한 위성 IoT의 국내 판매 계약을 맺었습니다. 선박 관제, 화물 추적, 원격 설비·환경 감시가 대상이며 과학기술정보통신부 승인이 필요합니다.",
+     "name": "Via Satellite",
+     "url": "https://satellitetoday.com/connectivity/2026/11/11/skylo-lands-distribution-in-south-korea-with-kt-sat-deal"
+    },
+    {
+     "who": "Viasat·Space42·Equatys",
+     "what": "Viasat과 Space42가 세운 Equatys는 100MHz가 넘는 위성 주파수를 바탕으로 D2D용 공유형 우주·지상 인프라를 준비합니다. Viasat은 12월 14일 이에 쓸 위성 본체 160기를 Rocket Lab에 5억9,100만 달러에 맡겼습니다.",
+     "name": "GlobeNewswire(Rocket Lab)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html"
+    }
+   ],
+   "opportunity": "스타링크 고객 대상 위성 IoT 보완 검토",
+   "opp_detail": {
+    "target": "위성통신(망 재판매)",
+    "partner": "위성 IoT·D2D 도매 사업자, 선박·물류·원격 설비 관제 기업",
+    "model": "스타링크 광대역 회선에 저속 위성 IoT를 더해 월 회선료와 관제 이용료를 받는 재판매 구조(현재 취급하지 않아 신규 제휴가 전제)",
+    "next": "KT SAT의 정부 승인 진행 상황과, 기존 스타링크 고객 중 저속 IoT 회선을 함께 쓰는 곳이 있는지 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Skylo",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Viasat",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "EchoStar",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Space42",
+     "role": "제휴",
+     "country": "UAE"
+    },
+    {
+     "name": "Vodafone",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "KT SAT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Equatys",
+     "role": "사례",
+     "country": "아일랜드"
+    },
+    {
+     "name": "Rocket Lab",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Light Reading",
+     "url": "https://www.lightreading.com/satellite/skylo-mobile-satellite-is-not-just-insurance-for-no-coverage"
+    },
+    {
+     "name": "Skylo 보도자료(Signal News Binghamton 게재)",
+     "url": "https://signalnewsbinghamton.com/press-releases/169546/skylo-announces-commercial-availability-of-its-full-d2d-telco-stack/"
+    },
+    {
+     "name": "Telecoms Tech News",
+     "url": "https://www.telecomstechnews.com/news/skylo-opens-full-direct-to-device-telco-stack-to-carriers/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "topic": "plan_pricing",
+   "headline": "장기 선납 요금제로 노리는 MVNO 가입자 락인 강화",
+   "score": 2,
+   "market": [
+    "미국 MVNO인 US Mobile이 18개월치 요금 299달러를 한 번에 받는 무제한 요금제 행사를 12월 17일(현지시간)부터 21일까지 연다고 BestMVNO가 12월 16일 보도했습니다. 월로 나누면 약 16.6달러이며, 다른 통신사에서 번호를 옮겨 오는 고객만 가입할 수 있습니다.",
+    "눈에 띄는 점은 할인 폭보다 묶는 방식입니다. Verizon·AT&T·T-Mobile 망을 함께 쓰는 부가상품을 18개월 67.5달러에 더할 수 있고, 최신 스마트폰을 싸게 주는 대신 12개월 동안 자사 회선에 잠급니다. 18개월 뒤에는 연 390달러로 갱신됩니다. 약정 대신 선납으로 이용 기간을 확보하고 부가상품과 단말로 매출을 더하는 구조입니다. 다만 갱신 때 요금이 크게 올라, 실제로 얼마나 남는지는 공개되지 않았습니다."
+   ],
+   "implications": [
+    "무약정이 강점이던 선불 시장에서 '한 번에 오래 내면 싸게'가 새로운 락인 수단이 되고 있습니다. 사업자는 현금을 먼저 확보하고 매달 이탈할 기회를 줄이지만, 갱신 시점에 해지가 몰릴 위험도 안게 됩니다.",
+    "통신사 계열 선불 브랜드인 Cricket까지 같은 가격으로 맞서고 있어, 가격만으로는 차이가 오래가지 않습니다. 복수 망, 해외 로밍 데이터, 단말 할인처럼 통신사가 똑같이 따라 하기 어려운 묶음이 관건입니다.",
+    "SK텔링크는 알뜰폰에서 할인 종료 시점의 해지를 줄이는 방법으로 6개월·12개월 선납 상품이 맞는지 검토할 수 있습니다. 중도 해지 환불 기준과 선수금 처리 방식은 먼저 따져 봐야 합니다."
+   ],
+   "cases": [
+    {
+     "who": "Cricket·Mint Mobile",
+     "what": "AT&T의 선불 브랜드 Cricket은 2026년 12월 무제한 요금제 1년치를 300달러에서 180달러로 낮춰 Mint Mobile의 신규 가입가와 맞췄습니다. 두 곳 모두 1년치를 먼저 내야 합니다.",
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/cricket-wireless-drops-annual-unlimited-plan-to-15-month-matching-mint-mobile/"
+    },
+    {
+     "who": "Wyncell",
+     "what": "2026년 12월 소개된 eSIM 중심의 미국 신규 사업자로, 요금제를 3·6·12개월 단위로만 팝니다. 오래 낼수록 월 요금이 내려가며, 판매점에는 건당 최대 60달러를 줍니다.",
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/the-mvno-boom-continues-with-a-new-wave-of-wireless-brand-launches/"
+    }
+   ],
+   "opportunity": "알뜰폰 선납형 요금제 도입 검토",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "단말 유통사, 선납 결제·할부를 제공하는 카드사·간편결제사",
+    "model": "6개월·12개월 요금을 먼저 받고 월 환산 요금을 낮추는 상품으로, 해지율을 줄이고 국제전화 같은 부가상품을 묶어 ARPU를 보완하는 구조",
+    "next": "최근 할인 종료 고객의 해지 시점을 분석해 선납 기간별 손익을 계산합니다."
+   },
+   "players": [
+    {
+     "name": "US Mobile",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "AT&T",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Cricket",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Mint Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Wyncell",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/us-mobile/us-mobile-brings-back-black-friday-2026-deals/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Rabona Mobile, FreeCast와 자체 브랜드 스트리밍 서비스 준비",
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/rabona-mobile-partners-with-freecast-to-launch-streaming-entertainment-service/",
+     "note": "축구 팬 대상 MVNO가 플랫폼을 빌려 콘텐츠를 더하는 사례로, 요금과 출시일은 미공개."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "topic": "sim_identity",
+   "headline": "IC칩 신원확인으로 강화되는 SIM 재발급 사기 방어",
+   "score": 4,
+   "market": [
+    "일본 Rakuten의 이동통신 자회사 Rakuten Mobile이 12월 16일부터 온라인 SIM 재발급의 본인확인을 일회용 비밀번호(OTP)에서 신분증 IC칩 판독과 얼굴 인증으로 바꿨습니다. 실물 SIM과 eSIM의 재발급, 두 방식 사이의 전환까지 모두 대상입니다.",
+    "고객이 스마트폰을 마이넘버카드나 운전면허증에 대면 칩 정보를 읽어 확인합니다. 빼낸 비밀번호로 남의 번호를 새 SIM에 옮기는 '심 스와핑'을 막으려는 조치입니다. 미국에서도 SIM 변경 전에 안전한 본인확인과 즉시 통지를 의무화한 규칙의 준수 기한이 12월 17일이며, MVNO와 선불 사업자도 적용받습니다. SIM은 한 번 파는 부품에서, 발급·교체 때마다 신원을 확인해야 하는 인증 매체로 무게가 옮겨 가고 있습니다."
+   ],
+   "implications": [
+    "규제 강도가 높아지면서 SIM 교체 절차 자체가 통신사의 보안 경쟁력이 되고 있습니다. 본인확인이 까다로워지면 재발급이 줄거나 실물 신분증·칩 판독과 결합한 새 발급 방식이 필요해질 수 있습니다.",
+    "MVNO도 예외가 아닙니다. 온라인 개통·재발급 비중이 큰 사업자일수록 고객 불편을 줄이면서 확인 강도를 높이는 설계가 비용과 이탈률을 좌우합니다.",
+    "SK텔링크는 SIM 제작·SIM O/S 사업과 알뜰폰을 함께 운영하므로, 재발급 본인확인 절차 점검과 SIM O/S 차원의 교체 이력 확인 기능 수요를 같이 살펴볼 수 있습니다. 신원확인 솔루션은 미보유 분야여서 외부 제휴가 전제입니다."
+   ],
+   "cases": [
+    {
+     "who": "미국 통신사·MVNO",
+     "what": "미국 연방통신위원회(FCC) 규칙에 따라 선불·후불 통신사와 MVNO는 2026년 12월 17일까지 SIM 변경 전 본인확인, 고객 즉시 통지, 무료 계정 잠금을 갖춰야 합니다. 번호이동 사기 방지 규칙의 기한은 12월 18일입니다.",
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/fcc-sim-swap-port-out-fraud-compliance-deadlines/"
+    },
+    {
+     "who": "남아공 통신사",
+     "what": "남아공 통신 규제기관 ICASA는 2026년 10월 말, 통신사가 SIM 개통과 교체 때마다 내무부 지문·얼굴 정보로 가입자를 확인하게 하는 규칙안을 냈습니다. 교체 확인을 거르면 위반 건당 100만 랜드의 과징금이 제시됐으며 아직 확정 전입니다.",
+     "name": "SA Tech News",
+     "url": "https://www.satechnews.co.za/article/radar-icasa-biometric-sim-checks-five-numbers-comments-9-december-2026"
+    }
+   ],
+   "opportunity": "SIM 재발급 본인확인·O/S 기능 점검",
+   "opp_detail": {
+    "target": "Smart Card(통신 SIM 제작·SIM O/S), 알뜰폰",
+    "partner": "모바일 신분증·얼굴 인증 솔루션 기업, SIM을 공급받는 통신사",
+    "model": "SIM 납품에 발급·교체 이력 확인 같은 O/S 기능을 더하고, 본인확인은 전문 기업과 제휴해 제공하는 구조",
+    "next": "당사 알뜰폰의 SIM·eSIM 재발급 본인확인 단계를 일본·미국 기준과 비교해 빈틈을 정리합니다."
+   },
+   "players": [
+    {
+     "name": "Rakuten",
+     "role": "주체",
+     "country": "일본"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ID Tech",
+     "url": "https://idtechwire.com/rakuten-mobile-scraps-one-time-passwords-for-sim-reissuance-in-japan/"
+    },
+    {
+     "name": "Jetstream Blog",
+     "url": "https://jetstream.blog/2026/12/14/rakuten-mobile-sim-reissue-identity-verification-change-20261216/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "인도, 메신저 계정과 가입 SIM 연결을 1월부터 의무화",
+     "name": "ID Tech",
+     "url": "https://idtechwire.com/india-spells-out-january-sim-checks-for-messaging-apps/",
+     "note": "신규 계정은 가입 번호의 SIM과 연결해야 해, SIM이 통신 밖 서비스의 인증 수단으로도 쓰임."
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "telco_finance",
+   "headline": "모바일머니·국제 카드망 결합을 통한 통신사 금융 수익원 확대",
+   "score": 3,
+   "market": [
+    "에티오피아 통신사 Ethio Telecom이 12월 15일 Mastercard·Dashen Bank와 함께 자사 모바일머니 Telebirr에서 쓰는 가상 선불 Mastercard를 공개했다고 Ecofin Agency가 12월 16일 보도했습니다. 이용자는 앱에서 카드를 만들어 해외 쇼핑, 디지털 구독, 여행 경비를 결제할 수 있습니다.",
+    "외국인 방문객이 Telebirr Remit 앱으로 현지 가게에서 현금 없이 결제하는 'Mastercard Pay Local'도 함께 내놓았습니다. 그동안 해외에서 돈을 받는 송금 중심이던 서비스를 해외 결제와 방문객 결제까지 넓힌 것입니다. 통신사가 가입자와 앱을 쥐고 은행·국제 카드망과 손잡아, 통신 요금 밖에서 금융 매출을 만드는 구조입니다. 수수료와 이용 한도, 이용자 목표는 보도에서 확인되지 않았습니다."
+   ],
+   "implications": [
+    "통신사의 금융 진출이 송금에서 국경을 넘는 결제로 넓어지고 있습니다. 직접 인허가를 다 갖추기보다 카드망·은행과 역할을 나누는 방식이 진입 시간을 줄입니다.",
+    "송금·해외 결제·방문객 결제의 고객은 국제전화와 로밍을 쓰는 이주민·여행객과 겹칩니다. 통신과 금융을 함께 파는 사업자가 늘면 국제전화만 파는 사업자는 고객 접점에서 밀릴 수 있습니다.",
+    "금융은 SK텔링크의 미보유 분야입니다. 직접 진출보다 국내 체류 외국인 대상 국제전화·알뜰폰에 송금·결제 기업의 혜택을 연결하는 제휴 가능성을 먼저 검토하는 것이 현실적입니다."
+   ],
+   "cases": [
+    {
+     "who": "Africell",
+     "what": "아프리카 통신사 Africell은 은행·대출·보험·단말 할부를 묶은 디지털 지갑 'Wazzam'을 감비아와 시에라리온부터 시작해 2027년 말까지 기존 4개 시장에 내놓을 계획입니다.",
+     "name": "Beinsure",
+     "url": "https://beinsure.com/news/africell-to-launch-wazzam-fintech-wallet-for-banking-insurance/"
+    },
+    {
+     "who": "MTN·Ant International",
+     "what": "MTN은 2026년 6월 Ant International과 손잡고 모바일머니 MoMo를 여러 미니앱이 들어가는 슈퍼앱으로 바꾸기로 했으며, 3분기 나이지리아를 첫 출시 시장으로 잡았습니다.",
+     "name": "Ecofin Agency",
+     "url": "https://www.ecofinagency.com/news-digital/1106-56384-mtn-taps-ant-international-to-build-momo-super-app-across-africa"
+    }
+   ],
+   "opportunity": "외국인 대상 통신·송금 제휴 검토",
+   "opp_detail": {
+    "target": "국제전화, 알뜰폰(금융은 미보유 분야로 제휴 검토)",
+    "partner": "해외송금 핀테크, 외국인 고객을 둔 은행·카드사",
+    "model": "제휴사 앱에서 국제전화·알뜰폰을 소개하고 송금 실적에 따라 통화 혜택을 주며, 가입 건수에 따라 제휴 수수료를 주고받는 구조",
+    "next": "국제전화·알뜰폰 외국인 고객의 주요 국적과 송금 수요가 겹치는 나라를 추려 봅니다."
+   },
+   "players": [
+    {
+     "name": "Ethio Telecom",
+     "role": "주체",
+     "country": "에티오피아"
+    },
+    {
+     "name": "Mastercard",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Dashen Bank",
+     "role": "제휴",
+     "country": "에티오피아"
+    },
+    {
+     "name": "Africell",
+     "role": "사례",
+     "country": "아프리카"
+    },
+    {
+     "name": "MTN",
+     "role": "사례",
+     "country": "남아공"
+    },
+    {
+     "name": "Ant International",
+     "role": "사례",
+     "country": "싱가포르"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ecofin Agency",
+     "url": "https://www.ecofinagency.com/news-digital/1612-61915-ethio-telecom-introduces-virtual-mastercard-for-international-purchases"
+    },
+    {
+     "name": "bne IntelliNews",
+     "url": "https://www.intellinews.com/ethiopias-ethio-telecom-launches-international-digital-payments-with-mastercard/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
