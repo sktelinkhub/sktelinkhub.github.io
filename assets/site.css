@@ -682,3 +682,14 @@ a.is-read:hover{opacity:.85}
 .hv-fit{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid;margin-right:6px}
 .hv-fit-own{color:#166534;border-color:#86efac;background:#f0fdf4}
 .hv-fit-new{color:#9a3412;border-color:#fdba74;background:#fff7ed}
+/* 월간 리뷰: 사업 인텔리전스(지난달 '추진 검토' 가설) */
+.mr-biz{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.mr-biz li{border:1px solid var(--rule);border-top:3px solid #16a34a;padding:16px 18px}
+.mr-biz-meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--mute);align-items:center}
+.mr-biz-v{color:#166534;background:#f0fdf4;border:1px solid #86efac;padding:1px 7px;font-weight:700}
+.mr-biz h3{font-size:18px;line-height:1.45;margin:10px 0 8px}
+.mr-biz h3 a{color:var(--ink)}
+.mr-biz p{font-size:15px;line-height:1.65;margin:6px 0}
+.mr-biz p b{color:var(--sub);margin-right:4px}
+.mr-biz-cnt{font-size:13px!important;color:var(--mute)}
+.mr-biz-none{color:var(--mute)}

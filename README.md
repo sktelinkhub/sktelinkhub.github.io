@@ -22,7 +22,8 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
   - `search-index.json`: 가벼운 필드만(id, t 제목, s 분야, y 유형, d 날짜, r 지역, m 요약 한 줄, p 사업자). 본문은 넣지 않는다.
   - `data/meta/site.json`: 빌드가 latest·issues·biz 키를 갱신(hit_url·kakao_key 설정은 유지). 상단 바 "최신 제N호"는 site.js가 이 파일로 그리므로 기사 페이지는 새 호가 나와도 다시 쓰이지 않는다.
   - `monthly/index.html` 월간 리뷰 목록 (`monthly/YYYY-MM.html`은 월간 작업이 직접 작성, 스타일은 `assets/site.css` 사용)
-    - 월간 페이지 구성: 이달의 핵심 5가지(#core) → Insight Report ①②(#insight-1, #insight-2) → 다음 달 주목할 일정 달력(#next) → 참고 출처(#sources). 분야별 리뷰·규제 동향 섹션은 두지 않는다.
+    - 월간 페이지 구성: 이달의 핵심 5가지(#core) → Insight Report ①②(#insight-1, #insight-2) → 다음 달 주목할 일정 달력(#next) → 사업 인텔리전스(#biz) → 참고 출처(#sources). 분야별 리뷰·규제 동향 섹션은 두지 않는다.
+    - 사업 인텔리전스 섹션(#biz, 2026년 12월호부터): 대상 월에 기회 가설 보드에서 '추진 검토'로 판정된 가설만 정리한다. `scripts/monthly_biz.py`의 `site_html(year, month)`(페이지), `mail_block(year, month)`(메일 `{{BIZ_BLOCK}}` 자리), `text_block(year, month)`(메일 text)로 만든다. 해당 가설이 없으면 "없습니다" 안내가 들어간다.
     - 다음 달 일정 달력은 `scripts/monthly_cal.py`의 `cal_html(year, month, events, more)`로 만든다. events = {일: [(짧은 일정명, 출처 URL), ...]}, more = [("12월 초"·"연말"처럼 날짜 미정 표기, 일정명, 출처 URL, 출처 도메인), ...]. 스타일은 site.css의 `.mr-cal`(모바일에서는 일정 있는 날만 목록으로 표시).
 - `assets/site.css` 공통 스타일, `assets/theme.js` 화면 모드·글자 크기 설정을 그리기 전에 적용(head에서 defer 없이), `assets/site.js` 공통 스크립트(화면 모드 토글·맨 위로·글자 크기·제목+링크 복사, 페이지에 인라인 스크립트를 넣지 않는다: 검색·필터·지난 호·공유·유용해요·조회·북마크·읽음 표시), `assets/sktelink-logo.png` CI
 
