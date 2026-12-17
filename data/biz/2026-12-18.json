@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-18",
+ "issue": 15,
+ "range": "2026.12.17 ~ 12.18",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "fraud",
+   "headline": "착신 차단 의무화 추진에 따른 국제 음성 신뢰도 경쟁",
+   "score": 3,
+   "market": [
+    "미국 연방통신위원회(FCC)가 12월 17일(현지시간) 회의에서, 전화를 최종 연결하는 통신사에 불법일 가능성이 매우 높은 통화를 의무적으로 막게 하는 규칙안을 채택해 의견 수렴에 들어갔습니다. 통신사의 합리적인 분석을 근거로 판단하며, 과거 불법 통화를 많이 내보낸 사업자에게서 온 통화인지도 함께 봅니다.",
+    "눈에 띄는 대목은 중계 구간입니다. 지금은 불량 사업자로 확정되면 바로 다음 통신사만 트래픽을 끊지만, 제안대로면 뒤에 있는 모든 통신사가 끊어야 합니다. 공개 초안에는 발신 인증이 없는 통화에 'No Caller ID'를 표시하는 방안도 담겼습니다. 영국과 말레이시아에서도 해외발 통화를 걸러 내는 조치가 이어져, 어느 경로로 들어온 통화인지가 연결 여부를 가르는 기준이 되고 있습니다. 다만 아직 제안 단계라 지금 바뀌는 의무는 없으며, 시행에는 최종 명령이 필요합니다."
+   ],
+   "implications": [
+    "국제 음성 도매의 경쟁 기준이 분당 단가에서 발신자 확인과 깨끗한 트래픽 이력으로 넓어지고 있습니다. 한 중계사의 평판이 나빠지면 그 경로를 쓰는 정상 통화까지 막힐 수 있습니다.",
+    "차단이 강해질수록 정상 통화가 잘못 막히는 문제도 커집니다. 막힌 통화를 빨리 찾아 풀어 주는 대응 능력이 도매 거래의 서비스 품질 항목이 될 수 있습니다.",
+    "SK텔링크는 미국행 국제전화에서 어떤 중계사를 거치는지, 발신 인증 정보가 끝까지 전달되는지를 점검하고 중계사 선정 기준에 차단 이력을 넣는 방안을 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Maxis",
+     "what": "말레이시아 통신사 Maxis는 2026년 1월부터 음성과 문자를 함께 보는 AI 방화벽을 운영합니다. 해외에서 들어오면서 국내 통화로 위장한 트래픽을 걸러 내고, 다른 통신사와 발신번호를 서로 확인합니다.",
+     "name": "Lowyat.NET",
+     "url": "https://www.lowyat.net/2026/383984/maxis-ai-powered-network-firewall-voice-sms/"
+    },
+    {
+     "who": "BT",
+     "what": "영국 규제기관 Ofcom은 2025년 1월부터 영국 유선번호로 위장한 해외발 통화의 차단을 요구했습니다. 먼저 자율 시행한 BT는 첫 달에 하루 최대 100만 건을 막았다고 밝혔습니다.",
+     "name": "Ofcom",
+     "url": "https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/new-blocking-requirements-to-protect-consumers-from-scam-calls-from-abroad"
+    },
+    {
+     "who": "영국 통신사",
+     "what": "Ofcom은 영국 휴대폰 번호(+447)를 달고 해외에서 들어오는 통화는 진위를 확인할 수 없다고 보고, 번호를 숨겨 표시하도록 발신번호 지침을 고쳤습니다.",
+     "name": "Ofcom",
+     "url": "https://www.ofcom.org.uk/phones-and-broadband/scam-calls-and-messages/consultation-tackling-scam-calls-from-abroad"
+    }
+   ],
+   "opportunity": "국제전화 중계 경로·발신 인증 점검",
+   "opp_detail": {
+    "target": "국제전화",
+    "partner": "발신 인증과 사기 차단 기능을 갖춘 국제 음성 도매사업자",
+    "model": "차단 이력과 인증 전달 여부로 중계사를 등급화하고, 기업 고객에게는 오차단 대응을 포함한 품질 보장형 국제전화 상품으로 제안하는 구조",
+    "next": "미국행 통화의 중계사별 연결 성공률과 발신 인증 전달 여부를 비교해 위험 경로를 추립니다."
+   },
+   "players": [
+    {
+     "name": "Maxis",
+     "role": "사례",
+     "country": "말레이시아"
+    },
+    {
+     "name": "BT",
+     "role": "사례",
+     "country": "영국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "GSM Global News",
+     "url": "https://gsmglobalnews.com/article/d20261217-rt1005-fccrobocall1.html"
+    },
+    {
+     "name": "SellDirect",
+     "url": "https://selldirect.org/articles/fcc-draft-robocall-blocking-proposal-caller-redress-no-caller-id/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "satellite_iot",
+   "headline": "현지 파트너 주파수 확보로 앞당기는 위성 IoT 신흥시장 선점",
+   "score": 3,
+   "market": [
+    "중국 지리(Geely) 계열 저궤도(LEO) 위성 사업자 Geespace가 현지 파트너 Bansat을 통해 콜롬비아에서 위성 IoT 주파수 사용 승인을 받아 상용 서비스의 길을 열었다고 Developing Telecoms가 12월 16일 보도했습니다. TelecomLead에 따르면 허가 기간은 20년이며, Geespace가 남미에서 얻은 첫 시장 진입 승인입니다.",
+    "Geespace는 직접 면허를 따는 대신 나라마다 현지 회사를 앞세웁니다. 콜롬비아에서는 Bansat이 10월 주파수 허가를 받았고, 사우디아라비아·말레이시아·오만 등에도 같은 방식의 파트너를 두었습니다. 노리는 곳은 전력, 광산, 물류, 농업처럼 통신망이 닿지 않는 현장입니다. 현재 위성은 64기이며, 휴대폰 직접 연결용 264기를 더 올릴 계획입니다. 콜롬비아 서비스의 요금과 첫 고객은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "위성 IoT의 승부가 위성 성능뿐 아니라 나라별 주파수와 허가를 누가 먼저 쥐느냐로 옮겨 가고 있습니다. 허가를 가진 현지 사업자의 협상력이 커집니다.",
+    "저속 IoT는 회선당 요금이 낮아 단독 판매로는 수익이 작을 수 있습니다. 전력 검침이나 자산 추적처럼 업종 솔루션과 묶는 사업자가 유리해 보입니다.",
+    "SK텔링크의 위성 사업은 스타링크 광대역 재판매입니다. 위성 IoT는 현재 다루지 않으므로, 해상·플랜트 고객의 저속 센서 수요가 광대역과 겹치는지 보완할 영역인지 먼저 구분해 볼 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Iridium·Vodafone·Deutsche Telekom",
+     "what": "Iridium은 2026년 11월 표준 방식(NB-IoT) 위성 IoT 서비스 'NTN Direct'를 상용화했습니다. Vodafone과 Deutsche Telekom이 출시 전에 계약했고, 가축용 가상 울타리 업체 Nofence가 대표 고객입니다.",
+     "name": "Telecoms.com",
+     "url": "https://www.telecoms.com/satellite/iridium-touting-for-customers-as-d2d-and-nb-iot-offer-goes-live"
+    },
+    {
+     "who": "Deutsche Telekom",
+     "what": "2026년 9월 IoT 로밍 대상 위성 사업자에 Iridium을 더했습니다. 이미 Skylo·Sateliot·OQ Technology와 연결돼 있어, 고객은 글로벌 IoT SIM 하나로 지상망과 여러 위성을 오갑니다.",
+     "name": "IoT M2M Council",
+     "url": "https://iotm2mcouncil.org/iot-library/news/iot-newsdesk/deutsche-telekom-expands-multi-orbit-iot-roaming/"
+    }
+   ],
+   "opportunity": "위성 고객의 저속 IoT 수요 구분 조사",
+   "opp_detail": {
+    "target": "위성통신(망 재판매)",
+    "partner": "위성 IoT 사업자, 설비 원격 감시·자산 추적 솔루션 기업",
+    "model": "기존 광대역 재판매 고객에게 저속 위성 IoT를 보조 회선으로 소개하고 회선료를 나누는 제휴형 구조(현재 취급하지 않아 신규 제휴와 국내 허가 확인이 전제)",
+    "next": "해상·플랜트 고객의 센서·관제 회선 현황을 조사해 광대역으로 충분한 곳과 저속 IoT가 필요한 곳을 나눕니다."
+   },
+   "players": [
+    {
+     "name": "Geespace",
+     "role": "주체",
+     "country": "중국"
+    },
+    {
+     "name": "Bansat",
+     "role": "제휴",
+     "country": "콜롬비아"
+    },
+    {
+     "name": "Iridium",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Vodafone",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Deutsche Telekom",
+     "role": "사례",
+     "country": "독일"
+    },
+    {
+     "name": "Nofence",
+     "role": "사례",
+     "country": "노르웨이"
+    },
+    {
+     "name": "Skylo",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Sateliot",
+     "role": "사례",
+     "country": "스페인"
+    },
+    {
+     "name": "OQ Technology",
+     "role": "사례",
+     "country": "룩셈부르크"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21292-geespace-and-bansat-get-spectrum-to-launch-satellite-iot-in-colombia.html"
+    },
+    {
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/news/telecom-news-mds-telecom-geespace-bansat-ooredoo-kuwait-129152"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "topic": "plan_pricing",
+   "headline": "소매 MVNO 신규 모집 축소로 커지는 수익 구조 전환 압력",
+   "score": 2,
+   "market": [
+    "영국 드러그스토어 Superdrug의 MVNO인 Superdrug Mobile이 새 SIM 판매와 개통을 중단했다고 ISPreview가 12월 17일 보도했습니다. 12월 13일 무렵 시작된 것으로 보이며, 기존 고객은 그대로 쓸 수 있고 개통하지 않은 SIM은 환불해 줍니다.",
+    "회사는 이유를 밝히지 않아 일시 중단인지 사업 정리인지는 알 수 없습니다. ISPreview는 모회사 A.S. Watson의 상장 준비나 보안 문제를 추측으로만 언급했습니다. 다만 다른 시장에서도 소비자 대상 MVNO의 성장세가 약해진 모습이 보입니다. 미국에서는 소매 사업을 접고 플랫폼 판매로 돌아선 곳이 나왔고, 국내 알뜰폰은 가입자 순증이 크게 줄었습니다."
+   ],
+   "implications": [
+    "매장과 회원을 가진 유통사라도 통신이 부가 사업에 머물면 우선순위에서 밀릴 수 있습니다. 제휴 브랜드의 이름값보다 이용 기간과 부가 매출이 사업 지속을 좌우합니다.",
+    "소매 가입자를 늘리는 대신 전산과 운영 경험을 다른 사업자에게 파는 길도 있습니다. 다만 이 모델은 플랫폼을 사 줄 케이블·유통 사업자가 충분해야 성립합니다.",
+    "SK텔링크는 알뜰폰에서 신규 가입 목표만 보기보다 기존 고객 유지와 국제전화 같은 부가 매출을 함께 보는 지표를 검토할 수 있습니다. 모집을 줄인 제휴 브랜드의 고객을 넘겨받는 협력도 살펴볼 만합니다."
+   ],
+   "cases": [
+    {
+     "who": "Reach Mobile",
+     "what": "미국 Reach Mobile은 2026년 8월 18일 소비자 서비스를 끝냈습니다. 지금은 Slate Mobile이라는 이름으로 케이블 사업자에게 이동통신 플랫폼을 팝니다.",
+     "name": "BestCellular",
+     "url": "https://bestcellular.com/carriers-that-shut-down/#gtc-wireless"
+    },
+    {
+     "who": "국내 알뜰폰 업계",
+     "what": "2026년 9월 말 알뜰폰 회선은 약 1,053만 개로 1년 전보다 2.3% 늘었지만, 1~9월 순증은 20만 7,878개로 74.3% 줄었습니다. KT '냅냅' 같은 통신사 온라인 브랜드와의 경쟁에 보안 비용까지 겹쳤습니다.",
+     "name": "디지털투데이",
+     "url": "https://www.digitaltoday.co.kr/en/view/140334/mvno-industry-faces-double-whammy-of-price-competition-and-security-costs"
+    }
+   ],
+   "opportunity": "알뜰폰 유지율·부가 매출 중심 점검",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "알뜰폰 브랜드를 축소하려는 유통·제휴사, 부가서비스 공급사",
+    "model": "모집을 줄이는 제휴 브랜드의 고객을 이전받거나 공동 운영하고, 국제전화 등 부가상품을 더해 가입자당 매출을 높이는 구조",
+    "next": "최근 1년 가입 경로별 유지 기간과 부가 매출을 비교해 수익이 남는 채널을 가려냅니다."
+   },
+   "players": [
+    {
+     "name": "Superdrug Mobile",
+     "role": "주체",
+     "country": "영국"
+    },
+    {
+     "name": "A.S. Watson",
+     "role": "주체",
+     "country": "홍콩"
+    },
+    {
+     "name": "Reach Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "KT",
+     "role": "사례",
+     "country": "한국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ISPreview UK",
+     "url": "https://www.ispreview.co.uk/index.php/2026/12/superdrug-mobile-suspends-new-uk-sim-purchases-and-activations.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "topic": "esim_rsp",
+   "headline": "SGP.32 원격 관리를 통한 IoT eSIM 반복 수익 확대",
+   "score": 3,
+   "market": [
+    "여러 통신사 회선을 묶어 파는 IoT 통신 기업 POND IoT가 원격으로 통신사를 바꿀 수 있는 IoT용 eSIM 국제 표준 SGP.32를 지원한다고 IoT Now가 12월 16일 보도했습니다. 기업은 이미 설치한 기기의 SIM을 갈아 끼우지 않고도 통신사 정보(프로파일)를 내려받아 전환할 수 있습니다.",
+    "POND IoT는 전환 기능을 기기가 아닌 eSIM 안에 넣었습니다. 연결이 끊기면 미리 정한 예비 회선으로 자동 전환하고, 시험과 승인을 거치면 다른 회사가 만든 SGP.32 eSIM도 자사 관리 도구로 옮겨 받습니다. 처음 SIM을 납품한 회사와 이후 관리 매출을 가져가는 회사가 달라질 수 있다는 뜻입니다. 요금과 실제 고객은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "SIM 사업의 매출이 카드 판매에서 설치 후 프로파일 관리로 옮겨 갈 수 있습니다. 카드만 납품하면 단가 경쟁에 남고, 관리 도구를 가진 쪽이 매달 들어오는 매출을 얻습니다.",
+    "표준 덕분에 eSIM 공급사를 바꾸기 쉬워지면 고객을 묶어 두는 힘은 약해집니다. 대신 호환성 시험, 공장 단계의 초기 정보 탑재, 장애 때 전환 품질이 차별점이 됩니다.",
+    "SK텔링크는 SIM 제작과 SIM O/S를 하고 있으나 SGP.32 관리 플랫폼은 확인된 보유 역량이 아닙니다. O/S 쪽에서 표준이 요구하는 기능을 먼저 확인하고, 관리 플랫폼은 외부 제휴로 검토하는 순서가 현실적입니다."
+   ],
+   "cases": [
+    {
+     "who": "Telefónica·Thales",
+     "what": "2026년 7월 Telefónica의 기술 자회사가 Thales의 SGP.32 기술을 IoT 관리 플랫폼 Kite에 넣었습니다. 기업 고객은 나라마다 쓸 통신사를 고르고 회선을 한곳에서 관리합니다.",
+     "name": "Alertify",
+     "url": "https://alertify.eu/telefonica-sgp-32-esim/"
+    },
+    {
+     "who": "floLIVE·Kigen",
+     "what": "2026년 2월 floLIVE는 Kigen과 손잡고 SGP.32 운영 지원을 시작했습니다. 공장에서 초기 회선 정보를 미리 넣어 출하하고, 기기가 켜지면 현지 회선을 원격으로 내려받습니다.",
+     "name": "floLIVE",
+     "url": "https://flolive.net/blog/flolive-launches-gsma-sgp-32-operational-support-with-kigen/"
+    }
+   ],
+   "opportunity": "SIM O/S의 SGP.32 대응 범위 점검",
+   "opp_detail": {
+    "target": "Smart Card(통신 SIM 제작·SIM O/S)",
+    "partner": "SGP.32 관리 플랫폼 기업, IoT 모듈·단말 제조사",
+    "model": "IoT용 SIM에 표준 대응 O/S를 얹어 납품하고, 원격 관리는 플랫폼 기업과 제휴해 회선당 관리료를 나누는 구조(관리 플랫폼은 신규 제휴가 전제)",
+    "next": "현재 SIM O/S와 SGP.32 요구 기능의 차이를 표로 정리하고 국내 IoT 고객의 도입 시점을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "POND IoT",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Telefónica",
+     "role": "사례",
+     "country": "스페인"
+    },
+    {
+     "name": "Thales",
+     "role": "사례",
+     "country": "프랑스"
+    },
+    {
+     "name": "floLIVE",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "Kigen",
+     "role": "사례",
+     "country": "영국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "IoT Now",
+     "url": "https://iot-now.com/2026/12/16/159846-pond-iot-sgp32-support-global-iot-deployments"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "adjacent_industry",
+   "headline": "현지 결제 관행 수용으로 넓히는 글로벌 여행 플랫폼 매출",
+   "score": 2,
+   "market": [
+    "브라질 결제 기업 EBANX가 12월 17일 여행 예약 플랫폼 Booking.com과 손잡고 브라질 여행자에게 할부 결제를 제공한다고 발표했습니다. 환불과 취소, 정산 주기처럼 여행 상품에 필요한 처리도 EBANX가 맡습니다.",
+    "브라질에서는 온라인 카드 결제액의 47%가 할부로 이뤄집니다. 글로벌 플랫폼이 자기 방식을 고집하지 않고 현지 사람이 쓰던 결제 습관을 받아들여 구매를 늘리는 전략입니다. 반대 방향도 있습니다. 여행자가 자국 지갑을 해외 가게에서 그대로 쓰게 하는 연동을 아시아 결제 기업과 아프리카 통신사가 잇달아 내놓고 있습니다. 결제의 기준이 '가게가 받는 수단'에서 '손님이 쓰던 수단'으로 바뀌는 모습입니다. EBANX는 적용 시점과 수수료를 공개하지 않았습니다."
+   ],
+   "implications": [
+    "해외 손님을 잡는 방법이 할인보다 익숙한 결제 수단을 지원하는 쪽으로 넓어지고 있습니다. 나라별 결제 연결을 대신해 주는 중개 기업이 플랫폼과 가게 사이에서 수수료를 얻습니다.",
+    "방한 외국인이 자국 지갑으로 바로 결제하는 환경이 되면 충전식 선불 교통카드의 편의 장점은 줄 수 있습니다. 실물 카드는 기념품이나 할인 자격처럼 결제 밖의 쓰임이 중요해집니다.",
+    "결제 중개는 SK텔링크의 미보유 분야입니다. 직접 진출보다 교통카드 제작 사업에 줄 영향을 살피고, 외국인 대상 국제전화·알뜰폰의 요금 납부에 자국 결제 수단을 받는 방안을 검토하는 편이 맞습니다."
+   ],
+   "cases": [
+    {
+     "who": "Safaricom·TerraPay·MTN",
+     "what": "케냐 통신사 Safaricom은 12월 17일 M-PESA로 우간다·르완다·탄자니아·두바이 가게에서 결제하는 서비스를 내놓았습니다. TerraPay가 지갑을 서로 이어 주고 MTN 등이 참여하며, 참여 가게는 5,200곳입니다.",
+     "name": "TechTrendsKE",
+     "url": "https://techtrendske.co.ke/2026/12/17/safaricom-lipa-kama-kawaida/"
+    },
+    {
+     "who": "Ant International",
+     "what": "2026년 11월 Alipay+를 브라질 즉시결제망 Pix에 연결했다고 보도됐습니다. 해외 여행자가 쓰던 전자지갑으로 브라질 가게의 QR을 찍어 결제할 수 있습니다.",
+     "name": "Fintech News Singapore",
+     "url": "https://fintechnews.sg/141905/payments/alipay-plus-pix-brazil-cross-border-qr/"
+    }
+   ],
+   "opportunity": "외국인 고객 자국 결제 수단 수용 검토",
+   "opp_detail": {
+    "target": "국제전화, 알뜰폰, Smart Card(결제 중개는 미보유 분야로 제휴 검토)",
+    "partner": "해외 전자지갑을 국내에 연결하는 결제대행사",
+    "model": "외국인 고객이 자국 지갑으로 국제전화·알뜰폰 요금을 내게 하고 결제대행사에 수수료를 주는 구조로, 가입과 납부의 문턱을 낮춰 이용 기간을 늘리는 방식",
+    "next": "외국인 고객의 국적별 납부 실패율과 현재 받는 결제 수단을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "EBANX",
+     "role": "주체",
+     "country": "브라질"
+    },
+    {
+     "name": "Booking.com",
+     "role": "제휴",
+     "country": "네덜란드"
+    },
+    {
+     "name": "Safaricom",
+     "role": "사례",
+     "country": "케냐"
+    },
+    {
+     "name": "TerraPay",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "MTN",
+     "role": "사례",
+     "country": "남아공"
+    },
+    {
+     "name": "Ant International",
+     "role": "사례",
+     "country": "싱가포르"
+    }
+   ],
+   "sources": [
+    {
+     "name": "GlobeNewswire(EBANX)",
+     "url": "https://globenewswire.com/news-release/2026/12/17/3423479/0/en/ebanx-partners-with-booking-com-to-expand-payment-access-for-brazilian-travelers.html"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
