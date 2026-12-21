@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-22",
+ "issue": 17,
+ "range": "2026.12.21 ~ 12.22",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "ipx_signaling",
+   "headline": "양자내성암호(PQC) 적용을 통한 5G 로밍 시그널링 신뢰 확보",
+   "score": 3,
+   "market": [
+    "Ericsson과 Telefónica 독일 법인이 12월 21일, 통신사 간 5G 로밍 신호를 주고받는 구간에 양자내성암호(PQC)를 적용한 개념검증(PoC)을 마쳤다고 발표했습니다.",
+    "시험은 11월 17일 Telefónica 독일 연구실에서 Ericsson의 SEPP(사업자 간 5G 로밍 신호를 보호하는 보안 게이트웨이)로 진행했습니다. PQC를 넣은 SEPP끼리는 물론 기존 암호를 쓰는 SEPP와도 연결돼, 상대 통신사가 아직 준비되지 않아도 소프트웨어로 단계적으로 바꿀 수 있음을 보여 줬습니다. 지금 신호를 가로채 저장했다가 양자컴퓨터가 나온 뒤 해독하는 공격에 대비하려는 목적입니다. 5G SA 로밍이 상용화되고 SIM에서도 원격 PQC 전환 시연이 나오면서, 사업자 간 연동 구간의 보안이 거래 신뢰의 요소로 떠오르고 있습니다. 다만 이번 결과는 같은 제조사 장비로만 진행한 연구실 시험이며, 상용 일정과 가격은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "5G 로밍 보안은 한 통신사만 바꿔서는 완성되지 않습니다. 기존 암호와 함께 쓸 수 있는 방식이 먼저 검증된 만큼, 여러 통신사를 이어 주는 IPX·로밍 허브 사업자가 전환을 대신 처리하는 역할을 노릴 수 있습니다.",
+    "PQC 전환은 로밍 신호와 SIM 양쪽에서 함께 진행되고 있습니다. 통신사가 장비나 카드를 한꺼번에 교체하기보다 원격·소프트웨어 방식으로 바꾸려 한다는 점이 공통됩니다.",
+    "SK텔링크는 로밍 허브를 운영하지 않으므로 직접 사업보다 영향 점검이 우선입니다. 통신 SIM 제작·SIM O/S 사업에서 고객사가 PQC 지원을 요구할 시점과, 국제통신 상대 사업자의 보안 연동 조건이 바뀔지를 살펴볼 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Thales",
+     "what": "2026년 3월 이미 쓰고 있는 5G SIM·eSIM에 PQC 알고리즘을 원격으로 내려받아 설치하는 시연을 공개했습니다. 카드나 단말을 바꾸지 않고 서비스 중단도 없는 방식입니다.",
+     "name": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/03/02/thales-remote-post-quantum-5g-sim-upgrade/"
+    },
+    {
+     "who": "T-Mobile·Reliance Jio",
+     "what": "2026년 9월 미국–인도 간 상용 5G SA 로밍을 연결했다고 밝혔으며, Syniverse의 SEPP·중개 플랫폼이 두 망의 보안 연동을 맡았습니다. 연동 보안을 중개 사업자가 대신 제공하는 사례입니다.",
+     "name": "T-Mobile Newsroom",
+     "url": "https://www.t-mobile.com/news/network/t-mobile-and-jio-achieve-worlds-first-5g-standalone-roaming"
+    }
+   ],
+   "opportunity": "SIM O/S의 PQC 요구 시점 점검",
+   "opp_detail": {
+    "target": "Smart Card(통신 SIM 제작·SIM O/S), 국제통신",
+    "partner": "통신사·알뜰폰 등 SIM 고객사, PQC를 지원하는 보안칩·SIM O/S 기술 업체",
+    "model": "고객사의 PQC 전환 계획에 맞춰 SIM 사양과 O/S 업데이트 지원을 제작·관리 계약에 넣는 방식을 검토합니다. PQC 지원 역량이 있다고 전제하지 않고, 필요한 기술은 제휴로 확보하는 방향입니다.",
+    "next": "주요 SIM 고객사에 PQC 도입 계획과 예상 시점을 묻고, 현재 SIM O/S에서 원격 암호 교체가 가능한지 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Ericsson",
+     "role": "주체",
+     "country": "스웨덴"
+    },
+    {
+     "name": "Telefónica",
+     "role": "주체",
+     "country": "스페인"
+    },
+    {
+     "name": "Thales",
+     "role": "사례",
+     "country": "프랑스"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Reliance Jio",
+     "role": "사례",
+     "country": "인도"
+    },
+    {
+     "name": "Syniverse",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ericsson",
+     "url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming"
+    },
+    {
+     "name": "TelecomTV",
+     "url": "https://www.telecomtv.com/content/ai/what-s-up-with-deutsche-telekom-euro-m-a-telef-nica-56918/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "d2d_ntn",
+   "headline": "통신사 주파수 공유로 강화되는 D2D 위성 도매 주도권",
+   "score": 4,
+   "market": [
+    "미국 AT&T·T-Mobile·Verizon의 합작사가 12월 21일 AST SpaceMobile을 첫 D2D(휴대폰 직접 연결) 위성 파트너로 선정했다고 발표했습니다.",
+    "합작사는 세 통신사의 지상 주파수 일부를 모아 AST 위성에 쓰고, 미국에서 이 서비스를 원하는 이동통신사는 합작사에서 도매로 사서 자기 고객에게 팔 수 있습니다. 고객은 쓰던 휴대폰을 그대로 사용합니다. 세 회사의 지상망은 이미 미국 인구의 99% 이상을 덮고 있어, 외딴 도로·국립공원·바다·재난 지역의 빈틈을 메우는 용도입니다. 통신사마다 위성 사업자와 따로 제휴하던 방식에서, 통신사들이 주파수를 모아 위성을 함께 조달하는 방식이 더해진 것입니다. 다만 아직 원칙적 합의 단계로 본계약이 남아 있습니다. 비독점이어서 각 통신사의 기존 위성 제휴는 유지되며, 현재 13기인 위성의 추가 발사와 규제 승인을 거쳐 2027년 상용화하는 것이 AST의 목표입니다."
+   ],
+   "implications": [
+    "D2D의 도매 창구를 위성 사업자가 아니라 통신사 연합이 쥐는 구조가 나왔습니다. 주파수와 고객을 가진 통신사가 위성 사업자를 골라 쓰면서 조달 조건을 정하는 데 유리해질 수 있습니다.",
+    "위성 사업자의 판매 방식은 자체 서비스, 통신사별 제휴, 공용 인프라, 통신사 연합 도매로 갈리고 있습니다. 비독점 계약이 기본이 되면 통신사가 위성망 여러 개를 함께 쓰는 구성도 늘어날 수 있습니다.",
+    "SK텔링크의 위성 사업은 스타링크 망 재판매입니다. D2D가 통신사 기본 서비스로 들어가면 간단한 비상 연락 수요는 옮겨 갈 수 있으므로, 전용 단말이 필요한 선박·원격 사업장의 대용량 회선 수요와 나눠 볼 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Space42·Viasat·Equatys",
+     "what": "2026년 12월 합작사 Equatys를 세워 위성 160기 구축을 최대 26억 달러에 맡겼습니다. 통신사가 주파수와 고객 관계를 유지한 채 위성망을 함께 빌려 쓰는 모델로, 2029년 말 상용화가 목표입니다.",
+     "name": "Light Reading",
+     "url": "https://lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029"
+    },
+    {
+     "who": "Airtel Africa·Starlink",
+     "what": "Airtel Africa는 2025년 12월 SpaceX와 계약해 2026년부터 아프리카 14개국에서 Starlink D2D를 단계적으로 제공하기로 했습니다. 통신 그룹이 위성 사업자 한 곳과 직접 제휴한 방식입니다.",
+     "name": "Ecofin Agency",
+     "url": "https://www.ecofinagency.com/news-digital/1712-51483-airtel-africa-partners-with-spacex-to-roll-out-starlink-direct-to-cell"
+    }
+   ],
+   "opportunity": "D2D 확산이 스타링크 재판매에 줄 영향 점검",
+   "opp_detail": {
+    "target": "위성(스타링크 망 재판매)",
+    "partner": "국내 이동통신사, 선박·원격 사업장을 둔 기업 고객",
+    "model": "D2D는 휴대폰 비상 연락용, 스타링크는 현장 대용량 회선용으로 역할을 나눠 기업 고객에게 제안하는 방식을 검토합니다. D2D는 현재 우리 사업이 아니므로 제휴 가능성만 살피며, 수익은 기존 재판매 회선에서 나옵니다.",
+    "next": "현재 스타링크 고객을 비상 연락용과 상시 대용량용으로 나눠, D2D로 대체될 수 있는 회선 비중을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "AT&T",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "T-Mobile",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Verizon",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "AST SpaceMobile",
+     "role": "제휴",
+     "country": "미국"
+    },
+    {
+     "name": "Space42",
+     "role": "사례",
+     "country": "아랍에미리트"
+    },
+    {
+     "name": "Viasat",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Equatys",
+     "role": "사례",
+     "country": "아일랜드"
+    },
+    {
+     "name": "Airtel Africa",
+     "role": "사례",
+     "country": "아프리카"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Verizon",
+     "url": "https://www.verizon.com/about/news/att-tmobile-verizon-jv-selects-ast-spacemobile-satellite-partner"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/how-ast-spacemobile-won-att-t-mobile-and-verizon-as-partners"
+    }
+   ],
+   "refs": [],
+   "follows": [
+    "2026-12-14-52"
+   ]
+  }
+ ]
+}
