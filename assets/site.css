@@ -713,5 +713,12 @@ a.is-read:hover{opacity:.85}
 .hv-rel-risk b{color:#b91c1c}
 .hv-fit-risk{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
 .hv-kind{margin-top:26px}
+.hv-tabs{display:flex;gap:0;margin:28px 0 6px;border-bottom:2px solid var(--ink)}
+.hv-tab{appearance:none;background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:10px 22px 10px 2px;margin-right:22px;font:inherit;font-size:22px;font-weight:700;color:var(--mute);cursor:pointer}
+.hv-tab span{font-size:15px;font-weight:400;margin-left:2px}
+.hv-tab.on{color:var(--ink);border-bottom-color:var(--slate)}
+.hv-tab-risk.on{border-bottom-color:var(--red);color:var(--red)}
+.hv-tab:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+@media(max-width:640px){.hv-tab{font-size:18px;padding:8px 14px 8px 2px;margin-right:12px}}
 .hv-kind-h{font-size:22px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
 .hv-kind-h span{font-size:15px;color:var(--mute);font-weight:400}

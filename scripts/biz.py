@@ -545,11 +545,11 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
     out = B.head(f'{h["name"]} · 기회·위협 보드 · {B.SITE_NAME}', R) + B.header(R, L, "biz") + f"""
 {tab_bar(tabs_def, R, "opps", counts, nplayers, nopen)}
 <div class="th-board hr-page">
-<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회·위협 보드</a></p>
+<p class="hr-crumb"><a href="{R}biz/opportunities.html{"#threat" if is_threat(h) else ""}">← 기회·위협 보드</a></p>
 <div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{_chg_badge(h)}{chk}</div>
 <h1 class="hr-title">{E(h["name"])}</h1>
 {"".join(secs)}
-<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회·위협 보드로 돌아가기</a></p>
+<p class="hr-crumb"><a href="{R}biz/opportunities.html{"#threat" if is_threat(h) else ""}">← 기회·위협 보드로 돌아가기</a></p>
 </div>
 """ + B.footer()
     B.write(hyp_url(h["id"]), out)
@@ -574,7 +574,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
             "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
             "검증 전": "새로 만들어져 다음 검증(월·목)에서 판정될 가설",
             "기각": "시장 조사에서 근거가 부족하거나 후퇴 사례가 더 많은 가설"}
-    def block(lst, order, title, empty):
+    def block(lst, order, key, empty):
         groups = {}
         for h in lst:
             groups.setdefault(h.get("verdict") or "검증 전", []).append(h)
@@ -589,11 +589,19 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
             else:
                 out.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(g)}</span></h2>{grid(g)}</section>')
         body = "".join(out) or f'<p class="empty-msg">{empty}</p>'
-        return f'<div class="hv-kind"><h2 class="hv-kind-h">{title} <span>{len(lst)}</span></h2>{body}</div>', groups
-    opp_html, og = block([h for h in hs if not is_threat(h)], OPP_ORDER, "기회 가설", "아직 기회 가설이 없습니다.")
-    thr_html, tg = block([h for h in hs if is_threat(h)], THREAT_ORDER, "위협 가설",
+        hid = ' hidden' if key == "threat" else ''
+        return f'<div class="hv-pane" id="pane-{key}" role="tabpanel" aria-labelledby="tab-{key}"{hid}>{body}</div>', groups
+    opps_l = [h for h in hs if not is_threat(h)]
+    thr_l = [h for h in hs if is_threat(h)]
+    opp_html, og = block(opps_l, OPP_ORDER, "opp", "아직 기회 가설이 없습니다.")
+    thr_html, tg = block(thr_l, THREAT_ORDER, "threat",
                          "아직 위협 가설이 없습니다. 매일 위협 시그널이 쌓이면 월·목 검증에서 만들어집니다.")
-    secs = [opp_html, thr_html]
+    # 기회/위협 상단 탭 (사용자 요청, 2026-12-22). 주소 #threat 로 위협 탭을 바로 연다.
+    tabs = ('<div class="hv-tabs" role="tablist">'
+            f'<button type="button" class="hv-tab on" id="tab-opp" role="tab" aria-selected="true" data-k="opp">기회 가설 <span>{len(opps_l)}</span></button>'
+            f'<button type="button" class="hv-tab hv-tab-risk" id="tab-threat" role="tab" aria-selected="false" data-k="threat">위협 가설 <span>{len(thr_l)}</span></button></div>')
+    tabjs = """<script>(function(){var b=document.querySelectorAll('.hv-tab');function show(k,push){b.forEach(function(t){var on=t.dataset.k===k;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);document.getElementById('pane-'+t.dataset.k).hidden=!on;});if(push)history.replaceState(null,'',k==='threat'?'#threat':location.pathname+location.search);}b.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.k,true);});});if(location.hash==='#threat')show('threat');window.addEventListener('hashchange',function(){show(location.hash==='#threat'?'threat':'opp');});})();</script>"""
+    secs = [tabs, opp_html, thr_html, tabjs]
     groups = og
     un = [byid[i] for i in H.get("unassigned", []) if i in byid]
     seen = {i for h in hs for i in h.get("signals", [])} | set(H.get("unassigned", []))
