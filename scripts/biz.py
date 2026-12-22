@@ -613,7 +613,7 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     out = B.head(f"기회·위협 보드 · Global Business Trend · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
-<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: Global Business Trend - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 - 추진 검토·더 지켜봄·기각, 판정 이유와 우리 사업에 미치는 영향."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
+<div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 대비할 위협으로. 1단계 매일: Global Business Trend - 사업 분야 움직임과 신사업·위협 시그널 분석. 2단계 기회·위협 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 - 우리 사업 영향. 기회는 추진 검토·더 지켜봄·기각, 위협은 현실화 중·더 지켜봄·기각."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
 {"".join(secs)}
 {unh}
 </div>
