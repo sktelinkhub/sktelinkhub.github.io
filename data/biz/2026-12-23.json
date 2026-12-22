@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-23",
+ "issue": 18,
+ "range": "2026.12.22 ~ 12.23",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "a2p_rcs",
+   "headline": "기존 SMSC 확장을 통한 5G SA 메시징 전환 비용 절감",
+   "score": 2,
+   "market": [
+    "슬로베니아 1위 이동통신사 Telekom Slovenije가 12월 22일 5G SA(단독모드)망에서 SMS를 제공하기 위해 Openmind Networks의 5G SMS 기능(SMSF) 모듈을 도입한다고 발표했습니다.",
+    "새 메시징 플랫폼을 들이지 않고, 이미 쓰고 있는 Openmind SMSC(Traffic Control 6000)에 모듈을 붙이는 방식입니다. 기존 SMS 연동 방식과 운영 절차를 그대로 두고, 문자는 IMS가 아닌 5G 제어 신호 구간(SMS over NAS)으로 전달됩니다. 3GPP·ETSI 표준에 따라 5G 과금과 감청 연동도 지원하며, 일반 소비자와 SMS가 여전히 필요한 사물인터넷(M2M) 기기를 대상으로 합니다. Telekom Slovenije의 이동전화 점유율은 36.5%(2026년 2분기, AKOS)이고 5G는 인구의 99%를 덮고 있습니다. 통신사들이 5G SA로 옮겨 가면서 문자 서비스도 새 코어망으로 옮겨야 하는데, 기존 SMSC의 라우팅·필터링·과금을 그대로 살리는 쪽을 택한 사례입니다. 다만 계약 금액, 개통 시점, 기업 문자(A2P) 적용 여부는 공개되지 않았습니다."
+   ],
+   "implications": [
+    "5G SA 전환이 로밍에 이어 문자 서비스까지 넓어지고 있습니다. 통신사가 SMSC를 새로 바꾸기보다 기존 장비에 기능을 덧붙이는 방식을 고르면서, 문자 라우팅·필터링·과금 체계는 5G 시대에도 그대로 이어질 가능성이 큽니다.",
+    "SMS는 인증 문자와 IoT 기기 때문에 5G SA에서도 계속 필요한 서비스로 다뤄지고 있습니다. 국제 SMS를 주고받는 사업자 입장에서는 상대 통신사의 SA 전환이 착신 경로와 필터링 정책에 변화를 줄지 지켜볼 필요가 있습니다.",
+    "SK텔링크 국제 SMS 사업은 해외 통신사 SMSC와 연동되어 있습니다. 주요 착신 상대 통신사의 5G SA 문자 전환 계획을 파악해 두면 연동 조건 변경에 미리 대비할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Openmind Networks",
+     "what": "2026년 4월 9일 기존 OpenCore SMSC에 붙여 쓰는 5G SMSF 모듈을 정식 출시했습니다. 중동 Tier-1 통신사들과 현장 시험을 거쳤으며, 라우팅·필터링·과금 연동을 유지한 채 5G 가입자를 지금 플랫폼에서 서비스할 수 있다고 밝혔습니다.",
+     "name": "Openmind Networks",
+     "url": "https://www.openmindnetworks.com/press-release/openmind-networks-announces-general-availability-of-5g-smsf-for-opencore-smsc/"
+    },
+    {
+     "who": "Telenity",
+     "what": "5G SA 코어에서 SMSC 옆에 두는 SMSF 제품을 공급하며, 기존 2G·3G·4G망과 5G 사이의 SMS 연동과 SMS over NAS를 지원한다고 소개하고 있습니다. 고객사와 도입 시점은 공개하지 않았습니다.",
+     "name": "Telenity",
+     "url": "https://www.telenity.com/telenity-smsf/"
+    }
+   ],
+   "opportunity": "착신 상대사 5G SA 문자 전환 점검",
+   "opp_detail": {
+    "target": "국제전화(국제 SMS)",
+    "partner": "국제 SMS를 착신하는 해외 이동통신사, SMS 허브·CPaaS 제휴사",
+    "model": "기존 국제 SMS 도매·제휴 구조를 유지하면서, 상대 통신사의 5G SA 전환에 따른 연동 방식·필터링 조건 변화를 계약과 운영에 반영합니다. 수익은 기존 착신 단가에서 나옵니다.",
+    "next": "주요 착신 상대 통신사의 5G SA 문자 전환 계획과 시점을 제휴사를 통해 확인합니다."
+   },
+   "players": [
+    {"name": "Telekom Slovenije", "role": "주체", "country": "슬로베니아"},
+    {"name": "Openmind Networks", "role": "제휴", "country": "아일랜드"},
+    {"name": "Telenity", "role": "사례", "country": "미국"}
+   ],
+   "sources": [
+    {"name": "MENAFN(EIN Presswire)", "url": "https://menafn.com/1112152782/Telekom-Slovenije-Selects-Openmind-Networks-To-Bring-5G-Standalone-SMS-To-Its-Network"}
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "topic": "mvne_platform",
+   "headline": "MNO 공용 고객 앱 제공으로 노리는 MVNO 회선 유치 경쟁",
+   "score": 3,
+   "market": [
+    "LG유플러스가 자사망을 쓰는 알뜰폰 통합 플랫폼 '알닷'의 전용 앱 '마이알닷'을 2027년 1월 출시한다고 파이낸셜뉴스가 12월 22일 단독 보도했습니다.",
+    "앱에서는 25곳 이상 파트너 알뜰폰의 요금제 1천여 개를 비교하고 5분 안에 비대면으로 개통할 수 있습니다. 데이터·통화·문자 사용량 위젯, 청구서 푸시 알림, 로밍·부가서비스·인터넷 상품 스토어, 요금 조회·납부와 분실 신고·분실폰 찾기(알닷케어)도 들어갑니다. 대상은 자체 고객 앱이나 고객센터를 갖추기 어려운 중소 알뜰폰 사업자입니다. 알닷은 2024년 5월 문을 열어 2026년 8월 누적 가입자 60만 명을 넘었고, LG유플러스망 알뜰폰 회선은 2026년 9월 455만여 개로 전체의 43.25%입니다. 모회선 통신사가 개통·고객관리를 공용 플랫폼으로 묶어 중소 알뜰폰을 자기 망으로 끌어들이는 흐름입니다. 다만 출시일은 특정되지 않았고, 참여 사업자 명단과 비용 분담 방식, AI 기능 여부는 기사에 없습니다."
+   ],
+   "implications": [
+    "모회선 통신사의 경쟁 수단이 도매대가에서 개통·고객관리 도구로 넓어지고 있습니다. 중소 알뜰폰은 자체 앱·고객센터 비용을 줄일 수 있지만, 고객 접점이 모회선 통신사 브랜드 쪽으로 옮겨 갈 수 있습니다.",
+    "해외에서도 MVNE 플랫폼 사업자가 개통·청구·고객지원을 묶어 브랜드 MVNO에 공급하는 모델이 커지고 있어, 알뜰폰의 차별화는 운영 도구가 아니라 상품·결합 혜택에서 갈릴 가능성이 큽니다.",
+    "SK텔링크 알뜰폰은 자체 앱·고객 접점을 유지할지, 모회선 공용 플랫폼과 어떻게 관계를 맺을지 판단이 필요합니다. 셀프 개통·사용량 조회 같은 기본 기능의 수준이 비교 기준이 될 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Gigs",
+     "what": "2026년 12월 16일 연간 반복 매출 1억 달러를 넘었다고 밝혔습니다. Revolut·Nubank·Klarna 등 브랜드에 개통·본인확인·청구·고객지원·규제 대응을 플랫폼으로 공급하며, AI 기반 고객지원 체계를 만들 인력을 영입했습니다.",
+     "name": "Fortune(보도자료)",
+     "url": "https://fortune.com/press-releases/gigs-passes-100-million-arr-leadership-hires-2026-12-16/"
+    },
+    {
+     "who": "T-Mobile·LotusFlare",
+     "what": "T-Mobile이 MVNO 출시를 지원하는 YNOW 사업에 LotusFlare가 5개월 만에 만든 MVNE 플랫폼을 쓰고 있습니다. 상품 목록·청구·SIM 재고·셀프서비스 앱·고객지원·결제를 한 번에 제공합니다.",
+     "name": "LotusFlare",
+     "url": "https://lotusflare.com/customers/t-mobile-ynow-mvne-case-study/"
+    },
+    {
+     "who": "LG유플러스",
+     "what": "2025년 11월 '알닷 2.0'에서 온라인 요금제 변경·해지, 알닷케어 셀프서비스, 선불 유심·eSIM 셀프 개통을 추가했습니다.",
+     "name": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2025111209110566015"
+    }
+   ],
+   "opportunity": "모회선 공용 앱 대비 자체 고객 접점 점검",
+   "opp_detail": {
+    "target": "알뜰폰",
+    "partner": "모회선 통신사, MVNE·고객관리 플랫폼 기업",
+    "model": "자체 앱의 셀프 개통·사용량 조회·청구 기능을 공용 플랫폼 수준과 비교하고, 부족한 기능은 외부 플랫폼 제휴로 보완하는 방식을 검토합니다. 수익은 가입자 유지에 따른 회선 매출에서 나옵니다.",
+    "next": "마이알닷 기능 목록과 당사 앱·고객센터 기능을 항목별로 비교해 차이를 정리합니다."
+   },
+   "players": [
+    {"name": "LG유플러스", "role": "주체", "country": "한국"},
+    {"name": "Gigs", "role": "사례", "country": "미국"},
+    {"name": "T-Mobile", "role": "사례", "country": "미국"},
+    {"name": "LotusFlare", "role": "사례", "country": "미국"}
+   ],
+   "sources": [
+    {"name": "파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612202355053499"}
+   ],
+   "refs": [
+    {"title": "은행 알뜰폰 2라운드, 금융·생활 결합 서비스로 경쟁", "name": "파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612221822094121", "note": "우리WON모바일은 2027년 상반기 금융 고객 전용·가족·대학생 요금제를, 리브모바일은 시니어 안심 서비스 결합을 검토합니다."}
+   ],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "topic": "payment_id_card",
+   "headline": "결제 단말의 모바일 ID 검증 통합에 따른 대면 인증 수요 변화",
+   "score": 3,
+   "market": [
+    "본인인증 기업 Authsignal이 12월 21일(미국 시간) 모바일 운전면허증·전자여권 같은 디지털 신분증 확인과 얼굴 대조, 결제를 한 대에서 처리하는 휴대형 'Identity Terminal'을 공개했다고 Biometric Update가 보도했습니다.",
+    "단말은 NFC·블루투스·QR로 신분증을 받고, 모바일 운전면허 국제 표준(ISO/IEC 18013-5·18013-7)과 OpenID4VP를 지원합니다. 생년월일이나 주소를 보여 주지 않고 성인 여부만 확인하는 선택적 공개가 가능하며, 서명·발급기관·폐기 여부 검증은 Authsignal 서버에서 이뤄집니다. Wi-Fi·4G로 연결되고 POS와 연동해 결제 전에 신분 확인 결과를 받을 수 있습니다. 첫 시장은 숙박·외식업으로, 업계 소프트웨어 기업 Bustle이 계산 단계에 나이 확인을 넣고 있습니다. 같은 기사에 따르면 뉴질랜드에서도 NEC의 디지털 신분증 Kiwi Access를 결제 단말에서 확인하는 시연이 있었고, 결제처리사 Cuscal Paymark는 2027년 3월부터 결제망에 디지털 나이 확인을 넣을 계획입니다. 다만 Authsignal 단말은 조기 이용 단계로 출시일과 가격은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "대면 신분 확인이 실물 카드를 눈으로 보는 방식에서 휴대폰을 단말에 대는 방식으로 옮겨 가고, 그 기능이 결제 단말 안으로 들어가고 있습니다. 신분 확인이 결제 인프라의 부가 기능이 되는 흐름입니다.",
+    "실물 신분증은 위변조 방지 소재로 고도화되는 반면 확인 수단은 모바일로 바뀌고 있어, 카드 제조 수요는 '발급량'보다 '보안 사양'으로 무게가 옮겨 갈 수 있습니다.",
+    "SK텔링크 스마트카드 사업(SIM·교통카드 제작, O/S)은 NFC·보안칩 역량과 맞닿아 있습니다. 교통·결제 단말에 신분 확인이 붙는 흐름이 국내 교통카드 O/S 요구 사항에 언제 반영될지 지켜볼 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "IDEMIA",
+     "what": "2026년 5월 캘리포니아 모바일 운전면허증이 Samsung Wallet에도 들어가 DMV 앱·Apple Wallet·Google Wallet과 함께 네 가지 지갑에서 쓰이게 됐습니다. IDEMIA가 발급 인프라를 맡았고, 활성 모바일 신분증은 170만 건입니다.",
+     "name": "Mobile ID World",
+     "url": "https://mobileidworld.com/california-brings-mobile-drivers-license-to-samsung-wallet-expanding-smartphone-credential-options/"
+    },
+    {
+     "who": "NEC·Verifone·Cuscal Paymark",
+     "what": "뉴질랜드에서 NEC와 Verifone이 디지털 신분증 Kiwi Access를 결제 단말에서 확인하는 시연을 했고, NEC는 이미 쓰이는 호환 단말이 8만 대 이상이라고 밝혔습니다. Cuscal Paymark는 2027년 3월부터 디지털 나이 확인을 도입할 계획입니다.",
+     "name": "Biometric Update",
+     "url": "https://www.biometricupdate.com/202612/authsignal-introduces-digital-id-verification-terminal-for-in-person-transactions"
+    }
+   ],
+   "opportunity": "교통·결제 단말 ID 연동 요구 점검",
+   "opp_detail": {
+    "target": "Smart Card(교통카드 제작·O/S 관리)",
+    "partner": "교통·결제 단말 제조사, 모바일 신분증 발급·검증 기업",
+    "model": "교통카드 O/S와 단말 연동 경험을 바탕으로, 단말에 신분 확인 기능이 붙을 때 필요한 카드·O/S 사양 변화를 제휴사와 함께 검토합니다. 신분 검증 역량은 현재 없으므로 제휴 확보가 전제입니다.",
+    "next": "국내 모바일 신분증의 결제·교통 단말 연동 계획과 표준 진행 상황을 확인합니다."
+   },
+   "players": [
+    {"name": "Authsignal", "role": "주체", "country": "뉴질랜드"},
+    {"name": "Bustle", "role": "제휴", "country": "뉴질랜드"},
+    {"name": "iProov", "role": "제휴", "country": "영국"},
+    {"name": "IDEMIA", "role": "사례", "country": "프랑스"},
+    {"name": "NEC", "role": "사례", "country": "일본"},
+    {"name": "Verifone", "role": "사례", "country": "미국"},
+    {"name": "Cuscal Paymark", "role": "사례", "country": "호주"}
+   ],
+   "sources": [
+    {"name": "Biometric Update", "url": "https://www.biometricupdate.com/202612/authsignal-introduces-digital-id-verification-terminal-for-in-person-transactions"}
+   ],
+   "refs": [
+    {"title": "Nepal risks biometric passport disruption as payments to vendors stall", "name": "Biometric Update", "url": "https://www.biometricupdate.com/202612/nepal-risks-biometric-passport-disruption-as-payments-to-vendors-stall", "note": "독일 Veridos가 대금 미지급으로 네팔 전자여권 책자 공급을 멈췄다는 보도로, 해외 정부 카드 사업의 대금·소송 위험을 보여 줍니다."}
+   ],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "new_need",
+   "headline": "방한 3천만 조기 달성 정책으로 열리는 외국인 모바일 교통 시장",
+   "score": 4,
+   "market": [
+    "정부가 12월 7일 인천공항에서 대통령 주재 제12차 국가관광전략회의를 열고, 방한 외국인 3천만 명 목표 시점을 2030년에서 2028년으로 앞당기면서 외국인 교통·결제 대책을 내놨습니다.",
+    "2028년 방한객 3명 중 1명(1천만 명)은 지방 공항·항만으로 바로 들어오게 하는 것이 목표입니다. 교통카드 없이 휴대폰으로 대중교통을 타는 외국인 전용 '레일플러스(Rail+)'를 2027년 1월 도입하고, 비수도권 중소도시 3곳에서 해외 신용카드로 버스 요금을 내는 시범사업을 합니다. K-투어패스는 2026년 부산 시범 4만 장에서 2027년 5대 권역 18만 장으로 늘리고, 티머니GO와 코레일 앱을 연계합니다. 외국인 선불 전자지급수단 충전 한도는 50만 원에서 300만 원으로 올리며, 2027년에는 한국 전화번호 없이 여권이나 SNS 계정으로 온라인 서비스에 가입할 수 있도록 민간과 인증 체계를 개선합니다. 방한객은 11월 12일 2천만 명을 넘었고 1~10월 21.8% 늘었습니다. 다만 대부분 2027년 계획 단계이며 레일플러스 운영사, 시범 도시, K-투어패스 제조·운영사는 공개되지 않았습니다."
+   ],
+   "implications": [
+    "외국인 교통 수단이 실물 전용 카드, 모바일 전용 패스, 해외 카드 직접 결제(오픈루프)의 세 갈래로 동시에 넓어지고, 지방 분산 정책으로 수요가 수도권 밖으로 퍼집니다. 교통카드 사업자에게는 수량보다 발급·정산 방식의 다양화가 과제가 됩니다."
+   ],
+   "cases": [
+    {
+     "who": "하나카드·티머니",
+     "what": "2026년 9월 해외 발급 신용카드로 교통 단말을 태그하는 EMV 오픈루프 협약을 맺고, 2027년 1월 서울 시내버스부터 시작해 공항버스·철도로 넓히기로 했습니다. 월 약 50만 명 이용을 예상했습니다.",
+     "name": "메트로신문",
+     "url": "https://www.metroseoul.co.kr/article/20260922500183"
+    },
+    {
+     "who": "JCB",
+     "what": "2026년 10월 하노이 메트로와 MOU를 맺고 2027년 초 JCB 비접촉 카드로 개찰구를 통과하는 서비스를 준비하며, 일본·한국·대만 관광객 편의를 내세웠습니다.",
+     "name": "TNGlobal",
+     "url": "https://technode.global/2026/10/30/jcb-to-bring-contactless-tap-to-ride-to-vietnams-hanoi-metro-railway-in-early-2027/"
+    },
+    {
+     "who": "JR동일본",
+     "what": "2025년 3월 방일객 전용 앱 'Welcome Suica Mobile'을 내놔 입국 전후 앱에서 Suica를 발급·충전하게 했습니다. 발급 후 180일간 쓸 수 있고 신칸센 e티켓과 연동됩니다.",
+     "name": "Business Wire",
+     "url": "https://www.businesswire.com/news/home/20250310510899/en"
+    }
+   ],
+   "opportunity": "지역 관광 교통카드·모바일 패스 O/S 수요 검토",
+   "opp_detail": {
+    "target": "Smart Card(교통카드 제작·O/S 관리)",
+    "partner": "지자체·관광공사, 레일플러스·티머니 등 교통카드 사업자, 지역 관광권 운영 기관",
+    "model": "K-투어패스·지역 관광 교통카드의 제작과 O/S 관리를 공급하고, 모바일 패스가 늘면 발급·정산용 O/S 공급으로 넓히는 방식을 검토합니다. 수익은 카드 제작 단가와 O/S 관리 수수료에서 나옵니다.",
+    "next": "K-투어패스 카드 제조·운영 사업자 선정 방식과 레일플러스의 실물 카드 병행 여부를 확인합니다."
+   },
+   "lens": "행사·계절성",
+   "ideas": [
+    "(스마트카드) K-투어패스가 4만 장에서 18만 장으로 늘고 5대 권역별 관광 카드가 나오면, 지역 디자인 교통카드 제작과 O/S 관리 발주가 생길 수 있습니다. 오픈루프 확산으로 실물 수요가 줄 수 있으므로 관광 혜택을 묶은 카드와 모바일 패스용 O/S를 함께 준비하는 방향을 생각해 볼 수 있습니다.",
+    "(알뜰폰) 지방 공항 입국객을 겨냥해 선불 회선에 교통·관광 혜택을 묶는 상품을 검토할 수 있습니다. 다만 한국 번호 없는 가입이 허용되면 외국인의 국내 번호 수요가 줄 수 있어 수요 확인이 먼저입니다.",
+    "(국제 SMS) 번호 없는 가입 체계가 여권·해외 번호 기반으로 바뀌면, 해외 번호로 인증 문자를 보내는 국제 SMS 수요가 생길 수 있습니다."
+   ],
+   "checks": [
+    "레일플러스 외국인 모바일 교통의 운영 주체와 실물 카드 병행 여부, K-투어패스 카드 제조·운영 사업자 선정 시점",
+    "'한국 번호 없는 가입' 인증 개선의 구체 범위와 외국인 선불 유심·인증 문자 수요에 미치는 영향"
+   ],
+   "players": [
+    {"name": "하나카드", "role": "사례", "country": "한국"},
+    {"name": "티머니", "role": "사례", "country": "한국"},
+    {"name": "JCB", "role": "사례", "country": "일본"},
+    {"name": "JR동일본", "role": "사례", "country": "일본"}
+   ],
+   "sources": [
+    {"name": "뉴스서울", "url": "https://newsseoul.co.kr/news/view/1065609638080435"},
+    {"name": "헤럴드경제", "url": "https://www.heraldk.com/article/2026120623190277578"}
+   ],
+   "refs": [
+    {"title": "Stronger circular economy for a more resource-independent Europe", "name": "European Commission", "url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en", "note": "EU 순환경제법 제안(12/15)으로 전자폐기물 규정 강화와 공공조달의 리퍼 ICT 기기 우대가 추진됩니다. SIM·카드 직접 규정은 확인되지 않았습니다."}
+   ],
+   "follows": []
+  },
+  {
+   "key": "THREAT_SIGNAL",
+   "topic": "travel_esim",
+   "headline": "편의점 QR eSIM 판매 확산에 따른 관광객 실물 SIM 수요 감소",
+   "score": 3,
+   "market": [
+    "BGF리테일의 편의점 CU가 11월 16일부터 전국 점포에서 계산 후 영수증에 찍힌 QR코드로 바로 설치하는 '영수증 eSIM'을 데이터 로밍 업체 유심사와 함께 판매하기 시작했습니다.",
+    "배송이나 공항 수령 없이 출국 당일에도 현금·카드로 살 수 있습니다. 해외용은 일본·베트남·태국·중국·필리핀·대만·미국 7개국, 3~30일 49개 이용권으로 모두 데이터 무제한이며 6,900~63,000원입니다. 방한 외국인 관광객·국내 거주 외국인·유학생용 국내 eSIM도 함께 팝니다. 일본에서는 KDDI의 povo가 2025년 7월부터 로손 약 1만 4,600개 점포에서 방일객용 데이터 SIM을 팔고 있고, 사우디는 해외 순례객이 앱으로 eSIM을 원격 개통하게 했습니다. 관광객 회선의 판매 거점이 실물 카드 진열에서 QR·앱 개통으로 옮겨 가고 있습니다. 다만 CU 국내 eSIM의 사용 망·가격·판매량은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "관광객용 회선이 전국 24시간 유통망에서 실물 카드 없이 팔리기 시작하면서, 성수기마다 몰리던 실물 SIM 수요가 디지털 개통으로 빠질 수 있습니다. SIM 사업의 가치가 카드 물량에서 프로파일 발급·관리로 옮겨 가는 신호로 볼 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "KDDI·Lawson",
+     "what": "KDDI의 povo가 2025년 7월 1일부터 방일 외국인용 데이터 SIM 'povo2.0 Japan SIM'을 로손 약 1만 4,600개 점포에서 팔고 있습니다. 현금 결제 후 카드의 QR과 PIN으로 충전하며 eSIM은 최단 3분에 개통됩니다.",
+     "name": "povo",
+     "url": "https://povo.jp/en/news/newsrelease/20250626_02/"
+    },
+    {
+     "who": "사우디 통신우주기술위원회(CST)",
+     "what": "해외 순례객이 공항이나 매장에 가지 않고 통신사 앱과 정부 플랫폼 Absher의 생체인증으로 eSIM을 원격 개통할 수 있게 했습니다.",
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/saudi/international-hajj-pilgrims-can-now-activate-esims-remotely-in-saudi-arabia-1.500137120"
+    },
+    {
+     "who": "Telkom",
+     "what": "남아공 Telkom은 매달 실물 SIM 약 200만 개를 개통하면서 SIM과 포장재를 생분해 플라스틱으로 바꾸고 eSIM 가능 고객은 eSIM으로 유도한다고 2025년 6월 밝혔습니다. 다만 eSIM이 실물 SIM 수요에 준 영향은 아직 제한적이라고 했습니다.",
+     "name": "ITWeb",
+     "url": "https://www.itweb.co.za/article/shift-to-esims-gains-momentum-as-telcos-battle-plastic-waste/KPNG878Nm8jq4mwD"
+    }
+   ],
+   "opportunity": "SIM 물량에서 eSIM 프로파일 공급으로 전환",
+   "opp_detail": {},
+   "lens": "행사·계절성",
+   "impact": "외국인 관광객·체류자용 선불 회선은 편의점·공항에서 실물 유심으로 팔려 왔습니다. 이 수요가 계산대 QR eSIM으로 옮겨 가면 알뜰폰·통신사의 실물 SIM 주문 물량과 알뜰폰 외국인 선불 판매 기회가 함께 줄 수 있습니다.",
+   "affected": ["스마트카드", "알뜰폰"],
+   "ideas": [
+    "(스마트카드) SIM 사업을 실물 카드 납품에서 eSIM 프로파일 생성·원격 발급(RSP) 지원으로 넓혀, 알뜰폰·관광 채널의 eSIM 발급량도 매출로 잡는 방안을 검토할 수 있습니다. 관련 역량이 있는지는 먼저 확인해야 합니다.",
+    "(알뜰폰) 외국인 선불 상품을 편의점 QR eSIM 형태로 내고, 데이터 전용 eSIM에 없는 국내 번호·국제전화를 묶어 차별화하는 방향을 생각해 볼 수 있습니다.",
+    "(스마트카드) 남는 실물 SIM 수요는 하프사이즈·재생 소재 같은 친환경 사양으로 지키는 방안을 고객사와 논의할 수 있습니다."
+   ],
+   "checks": [
+    "CU 국내 eSIM(외국인용)의 사용 망과 공급 알뜰폰 사업자",
+    "당사 외국인 선불 실물 유심의 판매 채널 구성(편의점·공항 비중)과 최근 판매 추이"
+   ],
+   "players": [
+    {"name": "BGF리테일", "role": "주체", "country": "한국"},
+    {"name": "유심사", "role": "제휴", "country": "한국"},
+    {"name": "KDDI", "role": "사례", "country": "일본"},
+    {"name": "Lawson", "role": "사례", "country": "일본"},
+    {"name": "Telkom", "role": "사례", "country": "남아프리카공화국"}
+   ],
+   "sources": [
+    {"name": "디지털데일리", "url": "https://m.ddaily.co.kr/page/view/2026111209323811961"}
+   ],
+   "refs": [
+    {"title": "Christmas connections survey", "name": "Saily", "url": "https://saily.com/blog/christmas-connections-survey/", "note": "영국·호주 응답자는 연말 떨어져 지낼 가족과의 연락에 메신저 앱을 일반 전화·문자보다 더 많이 꼽았습니다(eSIM 업체 자체 조사)."}
+   ],
+   "follows": []
+  }
+ ]
+}
