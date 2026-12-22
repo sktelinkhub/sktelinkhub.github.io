@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""기회 가설 보드 점검 도우미 (data/meta/hypotheses.json).
+"""기회·위협 가설 보드 점검 도우미 (data/meta/hypotheses.json).
 
 python3 scripts/hyp_check.py            # 가설별 현황, 이번 검증 대상, 아직 연결되지 않은 분석
 python3 scripts/hyp_check.py --max 4    # 이번 검증 대상 수(기본 4)
@@ -41,7 +41,7 @@ def main():
             pr = 9
         else:
             pr = 2
-        rows.append(dict(id=h["id"], name=h["name"], verdict=v, checked=chk, age=age, signals=len(sig),
+        rows.append(dict(id=h["id"], kind=h.get("kind", "기회"), name=h["name"], verdict=v, checked=chk, age=age, signals=len(sig),
                          new_since_check=[x["id"] for x in new], cases=len((h.get("market") or {}).get("cases") or []), prio=pr))
     ordered = [r for r in sorted(rows, key=lambda r: (r["prio"], -len(r["new_since_check"]), -r["age"])) if r["prio"] < 9]
     fresh = [r for r in ordered if r["prio"] == 0]  # 검증 전 가설은 개수 제한 없이 모두 이번에 검증
@@ -58,7 +58,7 @@ def main():
         return
     print(f"[기회 가설 점검] 오늘 {today} · 마지막 검증 {res['last_check'] or '-'} · 가설 {len(rows)}개")
     for r in sorted(rows, key=lambda r: r["prio"]):
-        print(f"  - [{r['verdict']}] {r['id']}: 사례 {r['signals']}건(검증 뒤 새 사례 {len(r['new_since_check'])}건) · 시장 사례 {r['cases']}건 · "
+        print(f"  - ({r['kind']}) [{r['verdict']}] {r['id']}: 사례 {r['signals']}건(검증 뒤 새 사례 {len(r['new_since_check'])}건) · 시장 사례 {r['cases']}건 · "
               f"검증 {r['checked'] or '안 함'}  {r['name']}")
     print("\n■ 이번 검증 대상(순서대로): " + (", ".join(res["queue"]) or "없음"))
     print(f"\n■ 가설에 연결 보류(unassigned) {len(pending)}건")

@@ -1,0 +1,215 @@
+{
+ "updated": "2026-12-22",
+ "note": "Global Business Trend 신사업 시그널·위협 시그널이 쓰는 렌즈 11개(사용자 확정 2026-12-22). 모든 렌즈를 기회와 위협 두 방향으로 본다. 관찰 주제(watch)는 새 흐름이 보이면 추가한다.",
+ "lenses": [
+  {
+   "key": "policy",
+   "name": "제도",
+   "desc": "규제 예외·완화·샌드박스, 새 의무, 표준 변경, 공공 조달·공공안전 통신",
+   "watch": [
+    "망 중립성 특수서비스·우선전송",
+    "규제 샌드박스·실증특례(통신·카드·결제)",
+    "SIM 등록·본인확인 의무 강화",
+    "SIM 스와프·번호이동 사기 방지 의무",
+    "재난안전통신·공공안전 우선 통화",
+    "공공 조달(통신·카드·교통)",
+    "3GPP·GSMA 표준 변경(SGP.32 등)"
+   ],
+   "keywords": [
+    "regulatory sandbox telecom",
+    "new obligation operators",
+    "special service net neutrality",
+    "SIM registration rule",
+    "public safety priority access",
+    "규제특례 통신",
+    "의무화 통신사"
+   ]
+  },
+  {
+   "key": "tech",
+   "name": "기술 확산",
+   "desc": "AI 에이전트·생성형 AI·양자컴퓨팅 등 기술 확산이 만드는 새 필요",
+   "watch": [
+    "AI 에이전트의 본인 대리 인증·권한 위임",
+    "에이전트 결제(agentic payments) 승인·한도 검증",
+    "AI 보안(딥페이크 음성, 프롬프트 인젝션, 모델 보호)",
+    "AI 에이전트용 통신·번호·메시징",
+    "양자 내성 암호(PQC) 전환",
+    "온디바이스 AI·AI 단말"
+   ],
+   "keywords": [
+    "AI agent identity verification",
+    "agentic payments authentication",
+    "agent authorization delegation",
+    "AI voice deepfake fraud telecom",
+    "post-quantum SIM",
+    "AI 에이전트 인증",
+    "에이전트 결제"
+   ]
+  },
+  {
+   "key": "behavior",
+   "name": "이용 행태",
+   "desc": "사람들이 통신·결제·이동을 쓰는 방식의 변화",
+   "watch": [
+    "1인당 연결 기기 증가(워치·태블릿·차량)",
+    "eSIM·무(無)SIM 단말",
+    "음성·SMS → 메신저·RCS",
+    "외국인 체류·여행 증가",
+    "현금·실물카드 → 모바일 지갑"
+   ],
+   "keywords": [
+    "eSIM-only smartphone",
+    "multi-device plan",
+    "messaging replaces SMS",
+    "mobile wallet transit adoption",
+    "eSIM 전용 단말"
+   ]
+  },
+  {
+   "key": "industry",
+   "name": "산업 구조",
+   "desc": "누가 어떤 역할을 하는지가 바뀜(통신사 B2B 전환, 위성·지상망 융합, 플랫폼의 통신 내재화, 신규 진입자)",
+   "watch": [
+    "통신사의 B2B·기술 판매 전환",
+    "위성 D2D와 지상망 융합",
+    "빅테크·플랫폼의 통신·eSIM 진입",
+    "MVNE·도매 구조 변화",
+    "카드·SIM 제조사 통합·재편"
+   ],
+   "keywords": [
+    "telco B2B pivot",
+    "direct-to-device partnership",
+    "big tech eSIM launch",
+    "MVNO consolidation",
+    "SIM maker acquisition"
+   ]
+  },
+  {
+   "key": "incident",
+   "name": "사고·위협",
+   "desc": "보안 사고·장애·신종 사기가 만드는 방어 수요",
+   "watch": [
+    "유심 해킹·SIM 정보 유출",
+    "대규모 통신 장애·이중화",
+    "AI 보이스피싱·국제 발신 사기(AIT·플래시콜)",
+    "SIM 팜·스팸 문자",
+    "교통카드·결제 보안 사고"
+   ],
+   "keywords": [
+    "SIM data breach",
+    "telecom outage backup",
+    "AI voice phishing international",
+    "SIM farm crackdown",
+    "유심 해킹",
+    "통신 장애 이중화"
+   ]
+  },
+  {
+   "key": "infra",
+   "name": "인프라 전환",
+   "desc": "5G SA, 3G·LTE 종료, 데이터센터 확장 등 기반 인프라 교체",
+   "watch": [
+    "5G SA·네트워크 슬라이싱 상품화",
+    "3G·2G·LTE 종료와 단말·SIM 교체",
+    "VoNR·RCS 전환",
+    "데이터센터·AI 인프라 확장과 연결 수요"
+   ],
+   "keywords": [
+    "5G SA network slicing launch",
+    "3G shutdown SIM replacement",
+    "network sunset IoT",
+    "VoNR launch",
+    "5G SA 상용화"
+   ]
+  },
+  {
+   "key": "geo",
+   "name": "지정학·공급망",
+   "desc": "미중 갈등·관세·데이터 주권·해저케이블 사고 등 외부 충격",
+   "watch": [
+    "해저케이블 장애와 국제 우회 경로",
+    "데이터 주권·현지화 규제",
+    "SIM·보안칩 공급망(칩 원산지·제재)",
+    "관세·수출통제가 통신장비·카드 원가에 미치는 영향"
+   ],
+   "keywords": [
+    "subsea cable cut rerouting",
+    "data localization telecom",
+    "secure element supply chain",
+    "chip export control SIM",
+    "해저케이블 장애"
+   ]
+  },
+  {
+   "key": "demography",
+   "name": "인구·사회",
+   "desc": "고령화·외국인 증가·1인 가구 등 느리지만 확실한 수요 변화",
+   "watch": [
+    "외국인 근로자·유학생 통신·금융",
+    "고령층 안심·돌봄 회선",
+    "1인 가구·아동 보호 서비스",
+    "관광객 구성 변화"
+   ],
+   "keywords": [
+    "migrant worker mobile plan",
+    "senior care connectivity",
+    "foreign residents SIM Korea",
+    "외국인 근로자 알뜰폰",
+    "고령층 돌봄 통신"
+   ]
+  },
+  {
+   "key": "cost",
+   "name": "비용 곡선",
+   "desc": "무언가가 싸지면서 새로 열리는 시장(위성 발사비, AI 추론비, eSIM 원가 등)",
+   "watch": [
+    "위성 회선 단가 하락",
+    "AI 추론 비용 하락과 중소기업용 AI 통신 서비스",
+    "eSIM·IoT 모듈 원가 하락",
+    "센서·태그 원가 하락"
+   ],
+   "keywords": [
+    "satellite broadband price cut",
+    "AI inference cost small business",
+    "IoT module price drop",
+    "위성 인터넷 요금 인하"
+   ]
+  },
+  {
+   "key": "esg",
+   "name": "ESG·순환경제",
+   "desc": "전자폐기물·탄소 공시·친환경 조달 기준",
+   "watch": [
+    "재생 플라스틱·하프사이즈 SIM",
+    "친환경 교통·결제 카드",
+    "전자폐기물 규제",
+    "탄소 공시와 통신 장비"
+   ],
+   "keywords": [
+    "eco SIM recycled plastic",
+    "sustainable payment card",
+    "e-waste regulation telecom",
+    "친환경 유심"
+   ]
+  },
+  {
+   "key": "season",
+   "name": "행사·계절성",
+   "desc": "대형 국제행사·관광 성수기·재난 시즌처럼 미리 알 수 있는 수요 집중",
+   "watch": [
+    "대형 국제행사(스포츠·엑스포·정상회의)",
+    "관광 성수기·연휴",
+    "태풍·폭설 등 재난 시즌",
+    "대형 공연·축제"
+   ],
+   "keywords": [
+    "major event connectivity",
+    "tourist transit pass event",
+    "disaster season backup connectivity",
+    "국제행사 교통카드",
+    "축제 통신"
+   ]
+  }
+ ]
+}

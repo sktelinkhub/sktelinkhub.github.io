@@ -56,7 +56,7 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
 - 데이터: `data/biz/YYYY-MM-DD.json`
   ```
   {"date": "YYYY-MM-DD", "issue": N, "range": "YYYY.MM.DD ~ MM.DD",
-   "themes": [ {"key": "INTL_COMM|SATELLITE|MVNO|SMART_CARD|EMERGING_OPPORTUNITY",
+   "themes": [ {"key": "INTL_COMM|SATELLITE|MVNO|SMART_CARD|EMERGING_OPPORTUNITY|THREAT_SIGNAL",
                 "topic": "세부 주제 코드(scripts/biz.py TOPICS, 예: travel_esim, roaming, a2p_rcs)",
                 "headline": "핵심 헤드라인", "score": 1~5,
                 "market": ["시장 분석 문단", ...],          # 1~2문단, 첫 문장은 목록·메일 요약으로 쓰임
@@ -64,13 +64,18 @@ SK텔링크 팀을 위한 AI 소식 포털입니다. 평일 아침 Daily Letter,
                 "cases": [{"who": "사업자", "what": "무엇을 어떻게(도입·확대·결합)", "name": "매체", "url": "..."}],  # 2~3개
                 "opportunity": "잠재 기회 한 줄(30자 이내, 카드·메일용)",
                 "opp_detail": {"target": "대상 사업", "partner": "협력 대상", "model": "추진 방식", "next": "검토할 첫 단계"},
+                # 신사업·위협 시그널(EMERGING_OPPORTUNITY, THREAT_SIGNAL)만: 2026-12-22 사용자 요청
+                "lens": "렌즈 이름(data/meta/lenses.json, 예: 기술 확산)",
+                "ideas": ["우리 발상(신사업) 또는 방어·전환 방안(위협) 2~3개, 사실이 아닌 해석"],
+                "checks": ["확인할 것 1~2개"],
+                "impact": "(위협만) 우리 사업이 잠식되는 경로 1~2문장", "affected": ["(위협만) 위협받는 우리 사업"],
                 "players": [{"name": "사업자명(표기 통일)", "role": "주체|제휴|사례", "country": "국가"}],  # 사업자 탭·사업자 페이지
                 "sources": [{"name": "매체", "url": "..."}],  # 주요 분석 근거 원문
                 "refs": [{"title": "함께 볼 뉴스 제목", "name": "매체", "url": "...", "note": "한 줄"}],  # 최대 2
                 "follows": ["이전 Global Business Trend ID"] } ] }
   ```
   분석할 소식이 없는 부문은 themes에서 뺀다(페이지에 "없음"으로 표시).
-- ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널). 상세 페이지는 `articles/YYYY/MM/<ID>.html`.
+- ID: `YYYY-MM-DD-5N` (N = 부문 순서: 1 국제통신, 2 위성통신, 3 MVNO, 4 Smart Card, 5 신사업 시그널, 6 위협 시그널). 상세 페이지는 `articles/YYYY/MM/<ID>.html`.
 - 사업자: `biz/players.html`(목록), `biz/players/<slug>.html`(사업자별 타임라인). 사례의 사업자명은 자동 링크.
 - 기회 보드: `biz/opportunities.html` = 기회 가설 보드(추진 검토 → 더 지켜봄 → 검증 전 → 기각, 판정이 바뀐 가설은 카드에 표시), 가설별 상세 보고서 `biz/hypotheses/<id>.html`. 데이터 `data/meta/hypotheses.json`, 설계·판정 기준은 `docs/opportunity-hypotheses.md`, 점검은 `python3 scripts/hyp_check.py`. Global Business Trend 작업은 매일 새 분석을 가설 signals 에 연결하거나 unassigned 에 넣고(가설 생성·판정 변경은 하지 않음), 기회 가설 검증 작업(월·목 오전)이 시장 전체를 따로 조사해 판정한다.
   - 기사별 상태·담당자·메모·우선순위·다음 확인일은 Notion "Global Business Trend 아카이브"에서 관리하고, Global Business Trend 작업이 매일 `data/meta/opps.json`으로 내려받아 근거 시그널 옆에 표시한다: `{"updated", "items": {"기사ID": {"status", "owner", "memo", "priority", "next", "notion"}}}`.

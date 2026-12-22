@@ -693,3 +693,25 @@ a.is-read:hover{opacity:.85}
 .mr-biz p b{color:var(--sub);margin-right:4px}
 .mr-biz-cnt{font-size:13px!important;color:var(--mute)}
 .mr-biz-none{color:var(--mute)}
+/* 신사업·위협 시그널: 렌즈 · 사실/발상/확인할 것 (2026-12-22) */
+.bz-lens{font-size:12px;color:var(--slate);border:1px solid var(--line);padding:0 6px;margin-left:6px;white-space:nowrap}
+.bz-card-threat{border-top-color:#b91c1c!important}
+.bz-card-threat .bz-theme{color:#b91c1c}
+.lz-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:18px 0 6px}
+.lz-col{border:1px solid var(--rule);padding:14px 16px}
+.lz-col h3{font-size:15px;margin:0 0 8px}
+.lz-col h3 small{font-weight:400;color:var(--mute);font-size:12px;margin-left:6px}
+.lz-col ul{margin:0;padding-left:18px}
+.lz-col li,.lz-col p{font-size:15px;line-height:1.65;margin:4px 0}
+.lz-idea{border-top:3px solid #2e6f8e}
+.lz-check{border-top:3px solid #a3a3a3}
+.lz-threat{border-top:3px solid #b91c1c}
+.bz-aff{display:inline-block;font-size:12px;color:#b91c1c;border:1px solid #fca5a5;background:#fef2f2;padding:1px 7px;margin:0 4px 4px 0}
+.bz-oppbox-threat{border-color:#fca5a5}
+.hv-v.hv-risk{background:#b91c1c;color:#fff}
+.hv-card.hv-risk{border-top-color:#b91c1c}
+.hv-rel-risk b{color:#b91c1c}
+.hv-fit-risk{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
+.hv-kind{margin-top:26px}
+.hv-kind-h{font-size:22px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.hv-kind-h span{font-size:15px;color:var(--mute);font-weight:400}

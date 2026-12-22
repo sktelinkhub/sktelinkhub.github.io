@@ -24,7 +24,10 @@ BIZ_THEMES = [
     ("MVNO", "MVNO", "mvno"),
     ("SMART_CARD", "Smart Card", "smartcard"),
     ("EMERGING_OPPORTUNITY", "신사업 시그널", "emerging"),
+    ("THREAT_SIGNAL", "위협 시그널", "threat"),  # 2026-12-22 사용자 요청: 우리 사업을 잠식할 수 있는 변화
 ]
+# 신사업·위협 시그널은 렌즈(data/meta/lenses.json)로 변화를 찾고, 사실·발상(방어 방안)·확인할 것을 나눠 보여 준다.
+LENS_KEYS = ("EMERGING_OPPORTUNITY", "THREAT_SIGNAL")
 THEME = {k: (t, s, i) for i, (k, t, s) in enumerate(BIZ_THEMES, 1)}
 
 # 세부 주제(topic). 각 분석의 "topic" 필드에 아래 코드 중 하나를 쓴다(scripts/topic_check.py 가 빈도를 점검).
@@ -50,7 +53,13 @@ TOPICS = {
                              "inbound_alliance": "방한객 혜택 연합", "digital_identity": "디지털 신원·여행증명",
                              "anti_scam": "사기 방지 서비스", "ai_service": "AI 신규 서비스",
                              "telco_nontelco": "해외 통신사의 비통신 신사업", "ai_telco_service": "AI로 바뀌는 통신 서비스",
-                             "adjacent_industry": "인접 산업(결제·모빌리티·여행·IoT) 새 사업 모델", "travel_esim": "여행 eSIM"},
+                             "adjacent_industry": "인접 산업(결제·모빌리티·여행·IoT) 새 사업 모델",
+                             "agent_identity": "AI 에이전트 인증·결제 검증", "ai_security": "AI 보안",
+                             "public_safety": "공공안전·특수 통신", "new_need": "기술·산업 변화가 만드는 새 필요", "travel_esim": "여행 eSIM"},
+    "THREAT_SIGNAL": {"sim_demand": "SIM 물량 감소(eSIM·iSIM·무SIM)", "voice_sms_substitution": "국제전화·SMS 대체(메신저·RCS·AI)",
+                      "fraud_security": "사기·보안 사고", "wholesale_pressure": "도매가·정산·수익성 압박",
+                      "new_entrant": "신규 경쟁자 진입(빅테크·플랫폼·위성 D2D)", "regulation_burden": "규제 부담·의무 강화",
+                      "supply_chain": "공급망·지정학 리스크", "tech_shift": "기술 전환에 따른 수요 이탈", "travel_esim": "여행 eSIM"},
 }
 TOPIC_RULES = {"global_capped": {"travel_esim": {"window": 5, "max": 1}},  # 사이트 전체, 이번 호 포함 최근 5개 호 안에 최대 1건(중요도 5 예외)
                "no_repeat": ["INTL_COMM"]}  # 직전 호와 같은 topic 연속 금지
@@ -77,7 +86,9 @@ def load_biz(root):
                       implications=it.get("implications", []), cases=norm_cases(it.get("cases", "")), opportunity=it.get("opportunity", ""),
                       opp_detail=it.get("opp_detail", {}) or {},
                       players=[x for x in it.get("players", []) if isinstance(x, dict) and x.get("name")],
-                      sources=it.get("sources", []), refs=it.get("refs", []), follows=it.get("follows", []))
+                      sources=it.get("sources", []), refs=it.get("refs", []), follows=it.get("follows", []),
+                      lens=it.get("lens", ""), ideas=[x for x in (it.get("ideas") or []) if x], checks=[x for x in (it.get("checks") or []) if x],
+                      impact=it.get("impact", ""), affected=it.get("affected") or [])
             d["items"].append(it)
         d["items"].sort(key=lambda x: x["id"])
         issues.append(d)
@@ -104,9 +115,18 @@ def summary_of(it):
     return m.split(". ")[0].rstrip(".") + "." if m else ""
 
 
+def opp_label(it):
+    return "대응 방향" if it.get("key") == "THREAT_SIGNAL" else "잠재 기회"
+
+
+def lens_chip(it):
+    return f'<span class="bz-lens">렌즈 · {E(it["lens"])}</span>' if it.get("lens") else ""
+
+
 def theme_card(it, R):
-    opp = f'<p class="bz-opp"><b>잠재 기회</b>{E(it["opportunity"])}</p>' if it["opportunity"] else ""
-    return (f'<article class="bz-card"><div class="bz-top"><span class="bz-theme">{E(it["theme"])}</span>'
+    opp = f'<p class="bz-opp"><b>{opp_label(it)}</b>{E(it["opportunity"])}</p>' if it["opportunity"] else ""
+    thr = " bz-card-threat" if it.get("key") == "THREAT_SIGNAL" else ""
+    return (f'<article class="bz-card{thr}"><div class="bz-top"><span class="bz-theme">{E(it["theme"])}</span>{lens_chip(it)}'
             f'<span class="bz-star" aria-label="중요도 {it["score"]}점">{stars(it["score"])}</span></div>'
             f'<h3><a href="{R}{apath(it["id"])}">{E(it["headline"])}</a></h3>'
             f'<p class="bz-sum">{E(summary_of(it))}</p>{opp}</article>')
@@ -134,11 +154,11 @@ def issue_body(d, R, all_keys=True):
 
 
 def list_row(it, B, show_theme):
-    hay = " ".join([it["headline"], it["theme"], summary_of(it), it["opportunity"], case_text(it)] + it["implications"]
+    hay = " ".join([it["headline"], it["theme"], it.get("lens", ""), it.get("impact", ""), summary_of(it), it["opportunity"], case_text(it)] + it["implications"] + it.get("ideas", [])
                    + [str(v) for v in it["opp_detail"].values()]).lower()
-    opp = f'<p class="bz-opp"><b>잠재 기회</b>{E(it["opportunity"])}</p>' if it["opportunity"] else ""
+    opp = f'<p class="bz-opp"><b>{opp_label(it)}</b>{E(it["opportunity"])}</p>' if it["opportunity"] else ""
     return (f'<li data-q="{E(hay)}"><span class="d">{B.short(it["idate"])}</span><div>'
-            f'<div class="bz-meta">{"<span class=bz-theme>" + E(it["theme"]) + "</span>" if show_theme else ""}'
+            f'<div class="bz-meta">{"<span class=bz-theme>" + E(it["theme"]) + "</span>" if show_theme else ""}{lens_chip(it)}'
             f'<span class="bz-star" aria-label="중요도 {it["score"]}점">{stars(it["score"])}</span></div>'
             f'<h3><a class="t" href="../{apath(it["id"])}">{E(it["headline"])}</a></h3>'
             f'<p>{E(summary_of(it))}</p>{opp}</div></li>')
@@ -211,7 +231,7 @@ def tab_bar(tabs_def, R, active, counts=None, nplayers=None, nopen=None):
     h = "".join(f'<a href="{R}biz/{s2}.html"{" class=on aria-current=page" if s2 == active else ""}>{E(t2)}'
                 f'{"<span>" + str(counts[k2]) + "</span>" if counts else ""}</a>' for k2, t2, s2 in tabs_def)
     h += (f'<a class="sep{" on" if active == "opps" else ""}" href="{R}biz/opportunities.html"'
-          f'{" aria-current=page" if active == "opps" else ""}>기회 보드{"<span>" + str(nopen) + "</span>" if nopen is not None else ""}</a>')
+          f'{" aria-current=page" if active == "opps" else ""}>기회·위협 보드{"<span>" + str(nopen) + "</span>" if nopen is not None else ""}</a>')
     # 사업자 탭은 상단에서 뺐다(사업자 목록·페이지는 기사·사이드바 링크로 계속 접근)
     return f'<nav class="bz-tabs" aria-label="사업 부문">{h}</nav>'
 
@@ -273,7 +293,7 @@ def dash_payload(biz, all_items, root):
 DASH_JS = ""  # 호 넘기기·?date= 는 assets/site.js
 
 
-# ── 잠재 기회 보드 ─────────────────────────────────────────────
+# ── 잠재 기회·위협 보드 ─────────────────────────────────────────────
 # 상태·담당자·메모·우선순위·다음 확인일은 Notion "Global Business Trend 아카이브"에서 관리하고,
 # Global Business Trend 작업이 매일 data/meta/opps.json 으로 내려받는다(사이트는 보기 전용).
 OPP_STATUS = ["검토 필요", "검토 중", "추진", "보류", "종료"]
@@ -320,7 +340,14 @@ def opp_card(it, st, today, R):
 OPP_JS = ""  # assets/site.js
 
 
-HYP_VERDICTS = [("추진 검토", "go"), ("더 지켜봄", "watch"), ("검증 전", "new"), ("기각", "no")]
+HYP_VERDICTS = [("추진 검토", "go"), ("현실화 중", "risk"), ("더 지켜봄", "watch"), ("검증 전", "new"), ("기각", "no")]
+# 위협 가설(kind "위협", 2026-12-22 사용자 요청)은 '현실화 중 / 더 지켜봄 / 검증 전 / 기각'으로 판정한다.
+OPP_ORDER = ["추진 검토", "더 지켜봄", "검증 전", "기각"]
+THREAT_ORDER = ["현실화 중", "더 지켜봄", "검증 전", "기각"]
+
+
+def is_threat(h):
+    return h.get("kind") == "위협"
 HYP_TARGETS = ["로밍·eSIM", "국제전화", "위성", "알뜰폰", "Smart Card"]
 
 
@@ -415,8 +442,10 @@ def hyp_url(hid):
 
 
 def _rel_line(h):
-    """카드의 '우리 사업' 한 줄: 기존 사업 / 미보유 분야 + 관련 사업."""
+    """카드의 '우리 사업' 한 줄: 기존 사업 / 미보유 분야 + 관련 사업. 위협 가설은 '위협 대상'."""
     fit, biz = h.get("fit", ""), "·".join(h.get("biz") or [])
+    if is_threat(h):
+        return f'<p class="hv-rel hv-rel-risk"><b>위협 대상</b> {E(biz or "-")}</p>' if biz else ""
     if not fit:
         return ""
     txt = f"{fit} · {biz}" if fit == "기존 사업" else f"{fit} · 영향: {biz}"
@@ -424,7 +453,7 @@ def _rel_line(h):
 
 
 def hcard(h, sigs, O, R):
-    """기회 보드의 요약 카드. 상세는 가설별 보고서 페이지(biz/hypotheses/<id>.html)."""
+    """기회·위협 보드의 요약 카드. 상세는 가설별 보고서 페이지(biz/hypotheses/<id>.html)."""
     v, cls = _verdict(h)
     mk = h.get("market") or {}
     nx = h.get("next") or {}
@@ -437,7 +466,7 @@ def hcard(h, sigs, O, R):
         body = f'<p class="th-sum">{E(h.get("why") or h.get("impact"))}</p>'
     body += _rel_line(h)
     if mk:
-        foot = f'시장 검증: 실제 사례 {len(mk.get("cases") or [])} · 반대 근거 {len(mk.get("counter") or [])} · 규모 {len(mk.get("size") or [])}'
+        foot = (f'{"현실화 사례" if is_threat(h) else "시장 검증: 실제 사례"} {len(mk.get("cases") or [])} · 반대 근거 {len(mk.get("counter") or [])} · 규모 {len(mk.get("size") or [])}')
     else:
         foot = f'우리 리포트 사례 {len(sigs)}건'
     return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
@@ -466,6 +495,14 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
                     f'<p class="hv-reason"><b>판정 이유</b> {E(h["reason"])}</p></section>')
     fit = h.get("fit", "")
     rel = ""
+    if is_threat(h):
+        if h.get("biz"):
+            rel += f'<dt>위협 대상</dt><dd><span class="hv-fit hv-fit-risk">위협</span> {E("·".join(h["biz"]))}</dd>'
+        if h.get("impact"):
+            rel += f'<dt>잠식 경로</dt><dd>{E(h["impact"])}</dd>'
+        if h.get("defense"):
+            rel += f'<dt>방어·전환 방향</dt><dd>{E(h["defense"])}</dd>'
+        fit = ""
     if fit:
         rel += f'<dt>구분</dt><dd><span class="hv-fit hv-fit-{"own" if fit == "기존 사업" else "new"}">{E(fit)}</span> {E("·".join(h.get("biz") or []))}</dd>'
     if fit == "미보유 분야":
@@ -474,7 +511,7 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
     elif h.get("why"):
         rel += f'<dt>검증할 흐름 변화</dt><dd>{E(h["why"])}</dd>'
     if rel:
-        secs.append(f'<section class="hr-sec"><h2>우리 사업과의 관계</h2><dl class="hv-next">{rel}</dl></section>')
+        secs.append(f'<section class="hr-sec"><h2>{"우리 사업에 미치는 위협" if is_threat(h) else "우리 사업과의 관계"}</h2><dl class="hv-next">{rel}</dl></section>')
     if nx.get("question"):
         secs.append(f'<section class="hr-sec"><h2>다음 확인</h2><p>{E(nx["question"])}</p></section>')
     if mk:
@@ -482,12 +519,12 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
         body = (f'<p class="hr-period">조사 기간 {E(mk.get("period", ""))}</p>' if mk.get("period") else "")
         body += f'<p>{E(mk.get("summary", ""))}</p>' if mk.get("summary") else ""
         if cases:
-            body += (f'<h3>실제 사례 <span>{len(cases)}건 · 사업자 {len({c.get("who") for c in cases})}곳</span></h3><ul class="hr-cases">'
+            body += (f'<h3>{"현실화 사례" if is_threat(h) else "실제 사례"} <span>{len(cases)}건 · 사업자 {len({c.get("who") for c in cases})}곳</span></h3><ul class="hr-cases">'
                      + "".join(f'<li><span class="d">{dt(c.get("date", ""))}</span><div><b>{E(c.get("who", ""))}</b>'
                                + (f' <span class="hv-meta">{E(c.get("country", ""))}</span>' if c.get("country") else "")
                                + f'<p>{E(c.get("what", ""))}{src(c)}</p></div></li>' for c in cases) + "</ul>")
         if mk.get("counter"):
-            body += '<h3>반대 근거·리스크</h3><ul class="hv-ul hv-neg">' + "".join(f'<li>{E(c.get("what", ""))}{src(c)}</li>' for c in mk["counter"]) + "</ul>"
+            body += f'<h3>{"반대 근거(위협이 약할 수 있는 이유)" if is_threat(h) else "반대 근거·리스크"}</h3><ul class="hv-ul hv-neg">' + "".join(f'<li>{E(c.get("what", ""))}{src(c)}</li>' for c in mk["counter"]) + "</ul>"
         if mk.get("size"):
             body += '<h3>규모</h3><ul class="hv-ul">' + "".join(f'<li><b>{E(c.get("value", ""))}</b> {E(c.get("what", ""))}{src(c)}</li>' for c in mk["size"]) + "</ul>"
         if mk.get("queries"):
@@ -505,21 +542,21 @@ def hyp_page(B, h, sigs, O, L, tabs_def, counts, nplayers, nopen):
                 + (f'<p class="hv-meta">진행(Notion): {E(prog)}</p>' if prog else "")
                 + f'<ul class="hr-sgrid">{rows or "<li>없음</li>"}</ul></section>')
     chk = f'<span class="hv-chk">검증 {dt(h["checked"])}</span>' if h.get("checked") else ""
-    out = B.head(f'{h["name"]} · 기회 보드 · {B.SITE_NAME}', R) + B.header(R, L, "biz") + f"""
+    out = B.head(f'{h["name"]} · 기회·위협 보드 · {B.SITE_NAME}', R) + B.header(R, L, "biz") + f"""
 {tab_bar(tabs_def, R, "opps", counts, nplayers, nopen)}
 <div class="th-board hr-page">
-<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회 보드</a></p>
+<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회·위협 보드</a></p>
 <div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{_chg_badge(h)}{chk}</div>
 <h1 class="hr-title">{E(h["name"])}</h1>
 {"".join(secs)}
-<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회 보드로 돌아가기</a></p>
+<p class="hr-crumb"><a href="{R}biz/opportunities.html">← 기회·위협 보드로 돌아가기</a></p>
 </div>
 """ + B.footer()
     B.write(hyp_url(h["id"]), out)
 
 
 def build_opps(B, all_items, tabs_def, counts, nplayers, L):
-    """기회 보드 = 기회 가설 보드. data/meta/hypotheses.json(월·목 시장 검증, 매일 근거 연결)으로 그린다."""
+    """기회·위협 보드 = 기회 가설 보드. data/meta/hypotheses.json(월·목 시장 검증, 매일 근거 연결)으로 그린다."""
     import datetime as _dt
     O = load_opps(B.ROOT)
     H = load_hyps(B.ROOT)
@@ -527,40 +564,49 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     R = "../"
     today = _dt.date.today().isoformat()
     hs = H.get("hypotheses", [])
-    # 가설 카드
-    groups = {v: [] for v, _ in HYP_VERDICTS}
-    for h in hs:
-        groups.setdefault(h.get("verdict") or "검증 전", []).append(h)
     def sigs_of(h):
         return [byid[i] for i in h.get("signals", []) if i in byid]
     def grid(lst):
         lst = sorted(lst, key=lambda h: (-(len(h.get("market", {}).get("cases") or [])), -len(h.get("signals", []))))
         return '<div class="th-grid">' + "".join(hcard(h, sigs_of(h), O, R) for h in lst) + "</div>"
-    secs = []
     desc = {"추진 검토": "시장에서 여러 사업자의 실제 출시가 확인되고, 우리 사업과 연결 경로가 분명한 가설",
+            "현실화 중": "우리 사업을 잠식하는 흐름이 실제 사례로 확인되어 대응 준비가 필요한 위협",
             "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
             "검증 전": "새로 만들어져 다음 검증(월·목)에서 판정될 가설",
             "기각": "시장 조사에서 근거가 부족하거나 후퇴 사례가 더 많은 가설"}
-    for v, cls in HYP_VERDICTS:
-        lst = groups.get(v) or []
-        if not lst:
-            continue
-        if v == "기각":
-            secs.append(f'<details class="th-sec th-fold"><summary>기각 <span>{len(lst)}</span> <small>{desc[v]}</small></summary>{grid(lst)}</details>')
-        else:
-            secs.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(lst)}</span></h2>{grid(lst)}</section>')
+    def block(lst, order, title, empty):
+        groups = {}
+        for h in lst:
+            groups.setdefault(h.get("verdict") or "검증 전", []).append(h)
+        out = []
+        for v in order:
+            g = groups.get(v) or []
+            if not g:
+                continue
+            cls = dict(HYP_VERDICTS).get(v, "new")
+            if v == "기각":
+                out.append(f'<details class="th-sec th-fold"><summary>기각 <span>{len(g)}</span> <small>{desc[v]}</small></summary>{grid(g)}</details>')
+            else:
+                out.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(g)}</span></h2>{grid(g)}</section>')
+        body = "".join(out) or f'<p class="empty-msg">{empty}</p>'
+        return f'<div class="hv-kind"><h2 class="hv-kind-h">{title} <span>{len(lst)}</span></h2>{body}</div>', groups
+    opp_html, og = block([h for h in hs if not is_threat(h)], OPP_ORDER, "기회 가설", "아직 기회 가설이 없습니다.")
+    thr_html, tg = block([h for h in hs if is_threat(h)], THREAT_ORDER, "위협 가설",
+                         "아직 위협 가설이 없습니다. 매일 위협 시그널이 쌓이면 월·목 검증에서 만들어집니다.")
+    secs = [opp_html, thr_html]
+    groups = og
     un = [byid[i] for i in H.get("unassigned", []) if i in byid]
     seen = {i for h in hs for i in h.get("signals", [])} | set(H.get("unassigned", []))
     un += [it for it in all_items if it["id"] not in seen]
     unh = ('<details class="th-sec th-fold"><summary>아직 가설에 연결되지 않은 분석 <span>' + str(len(un)) + '</span></summary><ul class="th-list">' +
            "".join(sig_row(x, O, R) for x in sorted(un, key=lambda x: x["idate"], reverse=True)) + "</ul></details>") if un else ""
     upd = (f' <span class="op-upd">마지막 검증 {E(H["updated"])}</span>') if H.get("updated") else ""
-    nopen = sum(len(groups.get(v) or []) for v in ("추진 검토", "더 지켜봄", "검증 전"))
-    out = B.head(f"기회 보드 · Global Business Trend · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
+    nopen = sum(len(og.get(v) or []) for v in ("추진 검토", "더 지켜봄", "검증 전")) + sum(len(tg.get(v) or []) for v in ("현실화 중", "더 지켜봄", "검증 전"))
+    out = B.head(f"기회·위협 보드 · Global Business Trend · {B.SITE_NAME}", "../") + B.header("../", L, "biz") + f"""
 {tab_bar(tabs_def, "../", "opps", counts, nplayers, nopen)}
 <div class="th-board">
 <div class="hv-guide"><div class="hv-gimg"><img src="../assets/img/opp-guide.webp" width="1800" height="562" loading="lazy" alt="매일의 사업 뉴스를, 검증된 기회와 다음 액션으로. 1단계 매일: Global Business Trend - SK텔링크 사업 분야 관련 움직임 분석. 2단계 기회 가설 - 비슷한 사례를 모아 '~가 된다'는 가설로 정리. 3단계 월·목: 시장 검증 - 최근 90일 시장 전체 조사, 실제 사례·반대 근거·규모. 4단계 판정 - 추진 검토·더 지켜봄·기각, 판정 이유와 우리 사업에 미치는 영향."></div><p class="hv-swipe">옆으로 밀어서 보세요 →</p></div>
-{"".join(secs) or '<p class="empty-msg">아직 기회 가설이 없습니다.</p>'}
+{"".join(secs)}
 {unh}
 </div>
 """ + B.footer()
@@ -676,8 +722,23 @@ def build_biz(B, issues_daily, arts):
             cases = f'<h2 class="imp">사례</h2><ul class="bz-cases">{cases}</ul>' if cases else ""
             od = it["opp_detail"]
             rows = "".join(f'<dt>{lab}</dt><dd>{E(od[k])}</dd>' for k, lab in OPP_LABELS if od.get(k))
-            opp = (f'<div class="bz-oppbox"><b>SK텔링크 잠재 기회</b><p class="bz-opp-t">{E(it["opportunity"])}</p>'
+            thr = it["key"] == "THREAT_SIGNAL"
+            opp = (f'<div class="bz-oppbox{" bz-oppbox-threat" if thr else ""}"><b>{"SK텔링크 대응 방향" if thr else "SK텔링크 잠재 기회"}</b><p class="bz-opp-t">{E(it["opportunity"])}</p>'
                    f'{"<dl>" + rows + "</dl>" if rows else ""}</div>') if it["opportunity"] else ""
+            lensbox = ""
+            if it["key"] in LENS_KEYS:
+                parts = []
+                if thr and (it.get("impact") or it.get("affected")):
+                    aff = "".join(f'<span class="bz-aff">{E(a)}</span>' for a in it.get("affected", []))
+                    parts.append(f'<div class="lz-col lz-threat"><h3>우리 사업에 미치는 위협</h3>{"<p>" + aff + "</p>" if aff else ""}'
+                                 f'{"<p>" + E(it["impact"]) + "</p>" if it.get("impact") else ""}</div>')
+                if it.get("ideas"):
+                    parts.append(f'<div class="lz-col lz-idea"><h3>{"방어·전환 방안" if thr else "우리 발상"} <small>사실이 아닌 해석</small></h3>'
+                                 f'<ul>{"".join("<li>" + E(x) + "</li>" for x in it["ideas"])}</ul></div>')
+                if it.get("checks"):
+                    parts.append(f'<div class="lz-col lz-check"><h3>확인할 것</h3><ul>{"".join("<li>" + E(x) + "</li>" for x in it["checks"])}</ul></div>')
+                lensbox = f'<div class="lz-box">{"".join(parts)}</div>' if parts else ""
+            facts_h = "확인된 사실" if it["key"] in LENS_KEYS else "시장 분석"
             srcs = "".join(f'<li><a href="{E(s["url"])}">{E(s["name"])}</a></li>' for s in it["sources"])
             refs = "".join(f'<li><a href="{E(r["url"])}">{E(r["title"])}</a> <small>{E(r.get("name", ""))}</small>'
                            f'{"<p>" + E(r["note"]) + "</p>" if r.get("note") else ""}</li>' for r in it["refs"])
@@ -691,14 +752,16 @@ def build_biz(B, issues_daily, arts):
             out = B.head(f"{it['headline']} · Global Business Trend · {B.SITE_NAME}", R) + B.header(R, L, "biz") + f"""
 {tab_bar(tabs_def, R, it["slug"])}
 <header class="post-head">
-<span class="kick">Global Business Trend · {E(it['theme'])} · 중요도 <span class="bz-star">{stars(it['score'])}</span></span>
+<span class="kick">Global Business Trend · {E(it['theme'])}{" · 렌즈 " + E(it["lens"]) if it.get("lens") else ""} · 중요도 <span class="bz-star">{stars(it['score'])}</span></span>
 <h1>{E(it['headline'])}</h1>
 <div class="post-meta"><span class="meta">{E(B.kdate(it['idate']))} · <a class="u" href="{R}biz/index.html?date={it['idate']}">이 호 전체 보기</a></span><div class="pm-act">{B.bm_btn({"id": it["id"], "title": it["headline"], "sec": "Global Business Trend · " + it["theme"], "date": it["idate"]})}{B.share_bar(share_src, "icons")}</div></div>
 </header>
 <div class="post-grid">
 <div>
 <article class="post" data-aid="{it['id']}">
-<div class="prose"><h2 class="subt">시장 분석</h2>{market}{imp}{cases}</div>
+<div class="prose"><h2 class="subt">{facts_h}</h2>{market}{cases}</div>
+{lensbox}
+<div class="prose">{imp}</div>
 {opp}
 {B.like_html(it['id'])}
 {story}
