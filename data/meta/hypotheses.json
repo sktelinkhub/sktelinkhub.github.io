@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "next_check": "",
  "hypotheses": [
   {
@@ -13,111 +13,140 @@
     "2026-12-01-51",
     "2026-12-02-51",
     "2026-12-03-51",
-    "2026-12-08-51",
-    "2026-12-23-56"
+    "2026-12-08-51"
    ],
    "created": "2026-12-10",
    "verdict": "추진 검토",
-   "reason": "최근 90일 항공(Air New Zealand·Garuda Indonesia)·은행(ING)·편의점(CU) 4곳의 실제 판매 시작을 확인했습니다. 국내 조사에서도 2026년 상반기 해외여행 eSIM 이용률(36%)이 통신사 로밍(34%)을 앞질러 우리 기존 사업에 미치는 영향이 더 분명해졌습니다. 다만 비통신 채널의 판매량만 따로 비교한 자료는 없습니다.",
-   "checked": "2026-12-17",
+   "reason": "최근 90일 비통신 채널 실제 출시 5곳(Wise·CU·ANA·Lloyds·Mad Monkey), 철수 0곳입니다. WhatsApp은 발표 단계이고 파키스탄이 규제 초안을 냈지만, 국내 여행 eSIM 이용률(36%)이 로밍(34%)을 앞서 우리 기존 사업에 대한 영향이 이어지고 있습니다.",
+   "checked": "2026-12-24",
    "market": {
-    "period": "2026.09.19 ~ 2026.12.17",
-    "summary": "항공사·은행에 이어 국내 편의점 CU까지 여행 eSIM을 팔기 시작해 비통신 판매 채널이 넓어지고 있습니다. 국내 조사에서는 해외여행자의 eSIM 이용률이 36%로 통신사 로밍(34%)을 처음 앞섰습니다. 다만 로밍 이용률도 1년 사이 2%p 올랐고 통신사가 데이터를 늘려 대응하고 있으며, 튀르키예처럼 해외 eSIM 판매를 막는 나라도 있습니다. 비통신 채널만의 판매량 비교 자료와 알뜰폰 가입자의 로밍 변화 수치는 찾지 못했습니다.",
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "최근 90일 사이 비통신 채널에서 여행 eSIM을 실제로 출시한 곳은 핀테크 Wise, 편의점 CU, 항공 ANA, 은행 Lloyds, 호스텔 체인 Mad Monkey 5곳이며, 핀테크 Nickel도 12월 말부터 단계적으로 출시하고 있습니다. WhatsApp은 11월 26일 여행 eSIM을 발표했지만 아직 '일부 국가에 곧 출시' 단계입니다. 반대 흐름으로는 파키스탄의 해외 eSIM 규제 초안과 국내 통신3사의 로밍 데이터 증량이 있었고, 철수 사례는 찾지 못했습니다.",
     "cases": [
      {
+      "who": "Wise(핀테크)",
+      "what": "2026년 10월 6일 Gigs와 손잡고 Wise 앱 안에서 여행 eSIM 판매를 시작했습니다(실제 출시). 150개 이상 목적지를 지원하고 쓰지 않은 데이터는 환불해 줍니다.",
+      "date": "2026-10-06",
+      "country": "영국 등 다국가",
+      "name": "The Fintech Times",
+      "url": "https://thefintechtimes.com/wise-adds-esim-plans-and-cross-continent-qr-payments-to-travel-hub/"
+     },
+     {
       "who": "CU(BGF리테일)·유심사",
-      "what": "2026년 11월 16일부터 전국 CU에서 영수증에 인쇄된 QR코드로 설치하는 해외여행용 eSIM을 판매합니다. 일본·베트남 등 7개국 49개 상품이며 공급사 홈페이지보다 30% 이상 싸게 책정했습니다. 국내 체류 외국인용 상품도 있습니다.",
+      "what": "2026년 11월 16일부터 전국 점포에서 결제하면 영수증 QR로 설치하는 '영수증 eSIM'을 판매합니다(실제 출시). 7개국 무제한 49종, 6,900~63,000원이며 방한 외국인용 국내 eSIM도 팝니다.",
       "date": "2026-11-16",
       "country": "한국",
-      "name": "직썰",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=153101"
+      "name": "디지털데일리",
+      "url": "https://m.ddaily.co.kr/page/view/2026111209323811961"
      },
      {
-      "who": "Air New Zealand",
-      "what": "통신사 One NZ와 손잡고 140여 개 목적지 여행 eSIM과 국내 선불 요금제를 묶은 'Air New Zealand Mobile'을 출시했습니다. 다른 통신사 이용자도 살 수 있습니다.",
-      "date": "2026-11-12",
-      "country": "뉴질랜드",
-      "name": "CAPA",
-      "url": "https://centreforaviation.com/news/air-new-zealand-and-one-nz-launch-esim-mobile-service-plans-for-travelling-and-domestic-customers-1379495"
+      "who": "ANA(전일본공수)",
+      "what": "자체 브랜드 'ANA Global eSIM'을 11월 10일 일본 거주 여행객용으로 내놓았고, 12월 2일 미국·대만·홍콩·싱가포르·호주 거주 방일객용으로 넓혔습니다(실제 출시). 이용 금액에 따라 마일리지가 쌓입니다.",
+      "date": "2026-12-02",
+      "country": "일본",
+      "name": "Terminair",
+      "url": "https://terminair.com/story/188968-ana-global-esim-launches-for-visitors-to-japan"
      },
      {
-      "who": "ING",
-      "what": "Gigs와 손잡고 네덜란드 ING 앱에서 여행 eSIM을 출시했습니다. 유료 계좌 패키지에 포함하며 폴란드·벨기에·독일 등으로 넓힐 계획입니다.",
-      "date": "2026-11",
-      "country": "네덜란드",
-      "name": "The Paypers",
-      "url": "https://thepaypers.com/fintech/news/ing-and-gigs-launch-travel-esim-in-ing-app-in-the-netherlands"
+      "who": "Lloyds Bank",
+      "what": "2026년 12월 15일 Gigs와 손잡고 앱의 Travel Hub에서 1GB 무료 여행 eSIM을 제공하기 시작했습니다(실제 출시). 160개 이상 목적지를 지원하며 추가 데이터는 유료입니다.",
+      "date": "2026-12-15",
+      "country": "영국",
+      "name": "Lloyds Bank",
+      "url": "https://www.lloydsbank.com/news-and-insights/2026/travel-made-simpler--lloyds-customers-to-get-free-mobile-data-ab.html"
      },
      {
-      "who": "Garuda Indonesia",
-      "what": "Yoowifi Indonesia와 함께 160여 개국에서 쓰는 'Garuda eSIM'을 출시했습니다. 신규 이용자에게 2GB(7일)를 무료로 주고, 10월 1~11일에는 50% 할인했습니다.",
-      "date": "2026-10-02",
-      "country": "인도네시아",
-      "name": "Marketing-Interactive",
-      "url": "https://www.marketing-interactive.com/garuda-indonesia-partners-with-yoowifi-on-international-esim-service"
+      "who": "Mad Monkey Hostels·Atli AI",
+      "what": "동남아 호스텔 체인 Mad Monkey가 Atli 기반 자체 브랜드 여행 eSIM 스토어를 열었습니다(실제 출시). 가격·브랜드는 Mad Monkey가, 개통·망·고객지원은 Atli가 맡습니다.",
+      "date": "2026-12-23",
+      "country": "싱가포르·동남아",
+      "name": "TTR Weekly",
+      "url": "https://www.ttrweekly.com/site/2026/12/atli-ai-and-mad-monkey-hostels-launch-esim/"
      },
      {
-      "who": "WhatsApp",
-      "what": "(발표) 앱 안에서 여행 eSIM을 사고 설치하는 기능을 발표했습니다. Reliance Jio·Smart·Verizon 등이 협력사이며, 일부 국가부터 곧 제공한다고 했을 뿐 정확한 시작일·국가·가격은 밝히지 않았습니다(우리 리포트 11/30에도 실린 사례).",
-      "date": "2026-11-27",
+      "who": "Nickel(핀테크)",
+      "what": "12월 17일 Gigs와 손잡고 앱 내 eSIM을 발표했으며, 12월 21일 주간부터 프랑스·스페인·벨기에·포르투갈에서 단계적으로 출시합니다(출시 시작 단계).",
+      "date": "2026-12-17",
+      "country": "프랑스 등 유럽",
+      "name": "FF News",
+      "url": "https://ffnews.com/news/nickel-partners-with-gigs-to-bring-esim-connectivity-into-its-customers-c2ae0078"
+     },
+     {
+      "who": "WhatsApp(Meta)",
+      "what": "11월 26일 앱 안에서 여행 데이터 eSIM을 사고 설치하는 기능을 발표했습니다(파트너 Jio·Verizon 등). '일부 국가에 곧 출시'라고만 밝혀 아직 발표 단계입니다.",
+      "date": "2026-11-26",
       "country": "글로벌",
-      "name": "TechRadar",
-      "url": "https://www.techradar.com/phones/whatsapp-is-launching-a-travel-esim-and-it-could-upend-the-entire-industry"
+      "name": "WhatsApp 공식 블로그",
+      "url": "https://blog.whatsapp.com/stay-connected-on-whatsapp-when-you-travel"
+     },
+     {
+      "who": "Air New Zealand·One NZ",
+      "what": "140개 이상 목적지용 여행 eSIM과 국내 선불 요금제를 내놓는다고 발표했습니다. 정확한 개시일은 기사에 없어 발표 단계로 봤습니다.",
+      "date": "2026-11-29",
+      "country": "뉴질랜드",
+      "name": "Future Travel Experience",
+      "url": "https://www.futuretravelexperience.com/2026/11/air-new-zealand-expands-customer-offering-with-new-mobile-and-travel-esim-services/"
      }
     ],
     "counter": [
      {
-      "what": "국내 통신사의 반격으로 로밍 이용률도 2025년 상반기 32%에서 2026년 상반기 34%로 올랐습니다. SK텔레콤은 연말까지 로밍 요금제 데이터를 추가 요금 없이 늘렸고(예: 6GB→8GB), KT도 9월 로밍 상품의 데이터와 이용 기간을 늘렸습니다.",
-      "name": "아시아투데이",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20260925010009079"
+      "what": "파키스탄 PTA가 '국제로밍규정 2026' 초안에서 180일 중 90일 넘게 쓴 해외 eSIM을 정지하고 애그리게이터에 등록비·보증금을 물리는 규제를 추진 중입니다(초안 단계). 튀르키예 등에 이어 국가 단위 규제가 늘고 있습니다.",
+      "name": "TechJuice",
+      "url": "https://www.techjuice.pk/pta-regulates-foreign-esims-blocks-encrypted-dns-pakistan-crackdown/"
      },
      {
-      "what": "통신사도 직접 나서고 있습니다. 도이치텔레콤은 2026년 9월 기존 고객이 아닌 새 고객을 겨냥한 독립 여행 eSIM 앱 'T-Travel'을 200여 개 목적지로 출시했습니다.",
-      "name": "Mobile World Live",
-      "url": "https://www.mobileworldlive.com/?p=514694"
+      "what": "국내 통신3사가 로밍 데이터 추가 제공, 청년 할인, 와이파이 무료통화 등으로 로밍 수성에 나섰습니다(2026-09-09, 조사 기간 직전).",
+      "name": "뉴스토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1313128"
      },
      {
-      "what": "튀르키예는 2025년 7월 Airalo·Holafly 등 해외 여행 eSIM 업체 35곳 이상의 사이트와 앱을 막았고, 2026년 6월 보도에서도 차단이 이어지고 있습니다. 판매 채널이 나라별 규제에 막힐 수 있습니다(eSIM 판매사의 정리 자료).",
-      "name": "eSIMFOX",
-      "url": "https://esimfox.com/en/blog/news/turkey-esim-blocked"
+      "what": "국내 휴대폰 회선 중 eSIM 비중은 2026년 8월 말 5% 미만이고, 재다운로드 수수료 문제로 실물 유심 의존이 여전히 큽니다.",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/10/15/2026101315051735184"
      },
      {
-      "what": "Opensignal은 가까운 지역 안의 여행에서는 기존 로밍이 여전히 우위이고, 여행 eSIM 트래픽 대부분도 기술적으로 도매 로밍 경로를 쓴다고 분석했습니다(2026년 7월).",
-      "name": "Opensignal",
-      "url": "https://insights.opensignal.com/2026/07/travel-esim-roaming-webinar/dt"
+      "what": "통신사들도 자체 여행 eSIM 브랜드를 만들고 비통신 채널과 제휴하는 방식으로 반격하고 있어, 비통신 채널 판매라도 공급은 통신사가 가져갈 수 있습니다(2026-08, 기간 밖 맥락).",
+      "name": "Alertify",
+      "url": "https://alertify.eu/travel-esims-are-dismantling-roaming-so-telecoms-are-fighting-back/"
      }
     ],
     "size": [
      {
-      "value": "eSIM 36% · 로밍 34% · 현지 유심 16%",
-      "what": "2026년 상반기 국내 해외여행자의 데이터 이용 방식입니다(컨슈머인사이트, 1,497명). 1년 전보다 eSIM은 8%p 늘고 현지 유심은 4%p 줄었습니다.",
-      "name": "전자신문",
-      "url": "https://www.etnews.com/20260811000029"
+      "value": "36% vs 34%",
+      "what": "2026년 상반기 국내 해외여행객의 현지 eSIM 이용률(36%)이 데이터 로밍(34%)을 처음 앞섬(컨슈머인사이트 조사)",
+      "name": "뉴스토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1313128"
      },
      {
-      "value": "1.7% → 3.3%",
-      "what": "Opensignal 이용자 중 여행 eSIM 사용 비중(2025년 2분기 → 2026년 2분기). 같은 기간 로밍 비중은 5.2%p 감소",
-      "name": "Opensignal",
-      "url": "https://insights.opensignal.com/2026/07/travel-esim-roaming-webinar/dt"
+      "value": "1억 3,400만 개(+32%)",
+      "what": "2026년 전 세계 여행용 eSIM 사용 전망치(CCS Insight 인용 재인용)",
+      "name": "뉴스토마토",
+      "url": "https://newstomato.com/ReadNews.aspx?no=1313128"
      },
      {
-      "value": "156억 → 113억 달러",
-      "what": "세계 통신사 소매 로밍 매출 전망(2026년 → 2031년, Juniper Research)",
-      "name": "TelecomLead",
-      "url": "https://telecomlead.com/5g/international-roaming-revenue-in-2026-how-airtel-verizon-att-and-vodafone-compete-for-travel-spending-128143"
+      "value": "약 71만 7,600명(4.2%)",
+      "what": "2026년 8월 말 SK텔링크 MVNO 가입자 중 eSIM 이용자 수와 비중",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/10/15/2026101315051735184"
      }
     ],
     "queries": [
-     "airline OR bank OR app launches travel eSIM December 2026",
-     "eSIM for travellers launched partnership hotel OR loyalty OR fintech OR airline app \"eSIM\" October 2026",
-     "travel eSIM launch airline loyalty super app partner \"November 2026\"",
-     "travel eSIM regulator ban OR restriction OR shut down OR discontinued November 2026",
-     "roaming revenue decline travel eSIM MVNO customers share 2026 survey Korea OR global October 2026",
-     "통신3사 로밍 매출 감소 여행 eSIM 이용 비중 2026 컨슈머인사이트 로밍 유심 이심"
+     "WhatsApp travel eSIM launch available countries",
+     "airline launches travel eSIM app December 2026",
+     "bank app travel eSIM launch November 2026",
+     "Lloyds Bank travel eSIM Gigs app Travel Hub",
+     "카드사 해외여행 eSIM 출시 2026년 12월",
+     "travel eSIM blocked regulator ban foreign eSIM 2026",
+     "Glo international roaming expansion December 2026",
+     "통신3사 로밍 요금 인하 eSIM 대응 2026년 11월",
+     "알뜰폰 로밍 이용자 eSIM 유심 판매 감소 2026",
+     "travel eSIM provider shut down OR discontinued OR exits 2026",
+     "operator cuts roaming prices to compete with travel eSIM November 2026",
+     "hotel OR OTA OR loyalty program launches travel eSIM October 2026"
     ]
    },
    "next": {
-    "question": "알뜰폰 가입자의 해외 로밍 이용 건수와 매출이 2026년에 실제로 줄었는지, 편의점 같은 오프라인 채널의 여행 eSIM 판매량이 공개되는지 확인할 수 있습니까?"
+    "question": "WhatsApp 여행 eSIM이 실제로 출시되고 한국이 대상에 포함되는지, 그리고 국내 카드사·은행에서 여행 eSIM을 실제로 출시한 곳이 나오는지 확인할 수 있습니까?"
    },
    "history": [
     {
@@ -136,14 +165,15 @@
     "MVNO",
     "스마트카드"
    ],
-   "impact": "알뜰폰: 국내 해외여행자의 eSIM 이용률이 로밍을 앞섰고 편의점까지 판매 채널이 되어, 알뜰폰 가입자의 해외 로밍 이용도 줄어들 압력이 있습니다. 다만 알뜰폰 가입자만 따로 본 수치는 확인하지 못했습니다. 스마트카드: 현지 유심 이용은 1년 사이 4%p 줄었지만, 우리 통신 SIM 제작 물량에 미친 영향은 확인하지 못했습니다.",
-   "entry": "현재 여행 eSIM 사업 역량은 없습니다. CU도 전문 업체 유심사의 상품을 받아 파는 등 판매 채널과 회선 공급이 나뉜 구조여서, 진입하려면 해외 데이터 도매 계약과 eSIM 발급·관리 플랫폼을 새로 확보해야 합니다. 통신사의 로밍 데이터 증량과 저가 경쟁까지 감안하면, 진입보다 기존 사업 영향을 먼저 지켜보는 쪽이 현실적입니다."
+   "impact": "해외여행객의 eSIM 이용률이 로밍을 앞서고 편의점·은행·항공 앱이 판매 채널이 되면서, MVNO 가입자의 해외 로밍 이용이 줄 압력이 있습니다. 국내 eSIM 보급률은 5% 미만이어서 통신 SIM 제작 물량에 대한 영향은 아직 작아 보이며, MVNO 로밍 매출이나 실물 유심 출하량의 실제 감소 수치는 확인하지 못했습니다.",
+   "entry": "현재 여행 eSIM 사업 역량은 없습니다. 비통신 사업자들은 Gigs·Atli 같은 화이트라벨 공급사를 통해 진입하고 있어, 진입하려면 해외 데이터 도매 계약과 eSIM 발급·관리 플랫폼을 새로 확보하거나 이런 공급사와 제휴해야 하며, 통신사 로밍 반격과 국가별 규제까지 감안하면 기존 사업 영향을 먼저 지켜보는 쪽이 현실적입니다.",
+   "kind": "기회"
   },
   {
    "id": "inbound-benefit-bundle",
    "name": "방한 외국인에게는 교통카드·쇼핑·통신 혜택을 하나로 묶은 상품이 따로 파는 상품보다 잘 팔린다",
    "target": "Smart Card",
-   "why": "공항철도·면세점·백화점·카드사가 교통 기능에 쇼핑 혜택을 묶은 외국인 전용 카드를 잇달아 내놓아, 제휴 디자인 카드 제작 수요가 생길 여지는 있습니다. 다만 제작·O/S를 누가 맡는지와 발주 물량은 기사에서 확인하지 못했고, 2027년 1월 해외카드 직접 탑승이 시작되면 교통 기능의 매력이 줄 수 있습니다.",
+   "why": "외국인 결합 카드가 늘면 공항·면세점·카드사용 제휴 교통카드 제작과 교통카드 O/S 관리 물량이 생길 여지가 있지만, 2027년 1월부터 해외카드 직접 탑승이 버스에서 지하철로 넓어지면 외국인 전용 실물 교통카드 수요가 줄 수 있습니다. 실제 발주 물량에 미치는 영향은 확인하지 못했습니다.",
    "signals": [
     "2026-11-30-54",
     "2026-11-30-55",
@@ -152,111 +182,118 @@
    ],
    "created": "2026-12-10",
    "verdict": "더 지켜봄",
-   "reason": "최근 90일에도 공항철도·롯데카드 등의 결합 카드 판매가 이어지고 WOWPASS는 이전 연도 발급 카드의 결제 비중이 45%로 올랐습니다. 그러나 결합 상품이 단품보다 잘 팔린다는 비교 자료와 통신까지 묶은 상품의 실적은 여전히 확인되지 않았고, 오픈루프 도입도 예정대로 준비되고 있습니다.",
-   "checked": "2026-12-17",
+   "reason": "최근 90일 실제 출시는 1곳(신세계면세점·공항철도 카드, 판매량 비공개)이고 결합 대 단품 비교 자료는 0건입니다. 방한객은 1~10월 1,927만 명(+21.8%)으로 늘었지만 해외카드 오픈루프가 2027년 1월 시작될 예정입니다.",
+   "checked": "2026-12-24",
    "market": {
-    "period": "2026.09.19 ~ 2026.12.17",
-    "summary": "교통카드에 면세점·백화점·관광 할인을 묶은 외국인 전용 카드가 계속 늘고 있습니다. 롯데백화점 카드는 누적 25만 장, 놀 월드 카드는 1만 장을 넘었고 WOWPASS는 재사용 비중이 높아졌습니다. 다만 결합 상품과 단품의 판매를 비교한 자료는 이번에도 찾지 못했고, 새 공항철도 카드의 판매량도 공개되지 않았습니다. 해외카드로 서울 버스를 바로 타는 오픈루프는 2027년 1월 시작을 목표로 연말까지 개발·통합 시험을 진행하고 있어 반대 요인으로 남아 있습니다.",
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "최근 90일 안에 실제로 나온 외국인 결합 상품은 공항철도·신세계면세점·티머니 카드(2026-11-23 판매 시작) 1건이며, 판매 실적은 공개되지 않았고 결합 상품과 단품의 판매량 비교 자료도 이번에 찾지 못했습니다. 반대로 하나카드·티머니의 해외카드 직접 탑승(EMV 오픈루프)이 2027년 1월 서울 시내버스부터 정식 출시될 예정이어서, 외국인 전용 교통카드 수요가 줄어들 위험이 커지고 있습니다.",
     "cases": [
      {
-      "who": "공항철도·신세계면세점·티머니",
-      "what": "2026년 11월 23일 인천공항 1·2터미널역에서 1만5천 원(카드 5천 원+충전금 1만 원) 교통카드를 팔기 시작했습니다. 신용카드로 살 수 있고 직통열차 할인, 면세점 골드 멤버십, 관광지 할인을 묶었습니다. 판매량은 공개되지 않았습니다(우리 리포트에서도 다룬 상품).",
-      "date": "2026-11-23",
+      "who": "신세계면세점·공항철도·티머니",
+      "what": "외국인 전용 티머니 카드를 2026-11-23부터 인천공항 1·2터미널역 자판기에서 팔기 시작했습니다. 1만 원이 충전돼 있고 면세점 멤버십·쇼핑지원금을 함께 줍니다. 판매 수량은 공개되지 않았습니다.",
+      "date": "2026-11-29",
       "country": "한국",
-      "name": "브릿지경제",
-      "url": "https://www.viva100.com/article/20261123500958"
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000349544"
+     },
+     {
+      "who": "코나아이·우리은행·놀유니버스",
+      "what": "교통카드와 결제 기능을 함께 담은 외국인 선불카드 'NOL World 카드'가 2026년 5월 출시 후 3개월 만에 1만 장 넘게 발급됐습니다(조사 기간 직전 발표).",
+      "date": "2026-09-16",
+      "country": "한국",
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000334922"
+     },
+     {
+      "who": "롯데카드(체크인서울) 외",
+      "what": "외국인 선불카드 '체크인서울' 키오스크가 1월 약 30대에서 149대로 늘었고 공항에도 설치됐습니다. 발급 수치와 교통 기능 결합 여부는 기사에 나오지 않습니다.",
+      "date": "2026-10-02",
+      "country": "한국",
+      "name": "뉴데일리경제",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/02/2026100200124.html"
+     },
+     {
+      "who": "LG유플러스",
+      "what": "외국인용 '한국 투어 패스'(전국 버스·지하철 무제한, 데이터 무제한, 010 번호, 선불결제 카드)를 3일 18,000원, 5일 27,500원에 판매 중입니다. 출시일과 판매량은 나오지 않아 90일 안의 신규 상품인지는 확인하지 못했습니다.",
+      "date": "2026-12",
+      "country": "한국",
+      "name": "LG유플러스 상품 페이지",
+      "url": "https://www.lguplus.com/korea-sim/kor/pc/product/korea-pass?tab=simcard"
      },
      {
       "who": "WOWPASS(오렌지스퀘어)",
-      "what": "결제·교통·환전을 묶은 외국인 선불카드입니다. 9월 결제에 쓰인 카드 중 이전 연도에 발급된 카드 비중이 3년 사이 26%에서 45%로 올랐다고 밝혔습니다(회사 자료). 누적 발급량과 연간 결제액은 공개하지 않았습니다.",
+      "what": "이전 연도 발급 카드의 결제 비중이 45%로 올라 재사용이 늘었습니다.",
       "date": "2026-10-28",
       "country": "한국",
       "name": "핀포인트뉴스",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=499364"
      },
      {
-      "who": "롯데카드·롯데백화점",
-      "what": "2026년 10월 롯데백화점 본점에서 선불 교통카드 기능이 들어간 외국인 전용 '투어리스트 멤버십 X 체크인서울' 카드를 출시했습니다. 롯데면세점·세븐일레븐·롯데마트 10% 할인 등 약 70개 제휴처 혜택을 담았습니다.",
-      "date": "2026-10-12",
-      "country": "한국",
-      "name": "SBS Biz",
-      "url": "https://biz.sbs.co.kr/amp/article/20000339284"
-     },
-     {
-      "who": "롯데백화점",
-      "what": "외국인 멤버십 카드의 누적 발급량이 25만 장을 넘었고, 최근에는 본점에서만 하루 1,000장 이상 발급되고 있습니다. 이용자의 90% 이상이 계열사 결제나 교통카드 용도로 썼다고 밝혔습니다.",
-      "date": "2026-10-12",
-      "country": "한국",
-      "name": "MTN 머니투데이방송",
-      "url": "https://news.mtn.co.kr/news-detail/2026101211012644479"
-     },
-     {
-      "who": "코나아이·우리은행·놀유니버스",
-      "what": "환전·충전·결제와 교통을 한 장에 담은 외국인 전용 '놀 월드 카드'가 출시 3개월 만에 누적 발급 1만 장을 넘었습니다. 인천공항 우리은행 환전소에서 받을 수 있습니다.",
-      "date": "2026-10-05",
-      "country": "한국",
-      "name": "세계일보",
-      "url": "https://www.segye.com/newsView/20261004506631"
-     },
-     {
-      "who": "문화체육관광부·한국관광공사",
-      "what": "2026년 10월 부산에서 'K-투어 패스'를 1만5천 원에 시범 출시했습니다(시범). 교통 할인, 관광지 무료입장, 제휴 할인을 묶었고, 공항·역 키오스크에서 교통·결제 겸용 실물 스마트카드도 받을 수 있습니다. 2027년까지 지방공항 중심의 5개 권역으로 넓힐 계획입니다.",
-      "date": "2026-10-01",
-      "country": "한국",
-      "name": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261001/koreas-new-k-tour-pass-offers-foreign-travelers-gateway-beyond-seoul"
-     },
-     {
-      "who": "롯데카드 외 업계",
-      "what": "롯데카드 '체크인서울' 키오스크가 1월 약 30대에서 149대로 늘었습니다. 금융위원회 지정으로 외국인 선불카드의 무인증 충전 한도도 50만 원에서 100만 원으로 올라, 외국인 전용 선불카드 시장이 커지고 있습니다.",
-      "date": "2026-10-02",
-      "country": "한국",
-      "name": "뉴데일리 경제",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/02/2026100200124.html"
+      "who": "JR동일본",
+      "what": "Welcome Suica Mobile을 해외 판매 삼성 갤럭시 기기로 넓힐 계획입니다(2027년 상반기 예정, 발표 단계).",
+      "date": "2026-04",
+      "country": "일본",
+      "name": "JRPass 블로그",
+      "url": "https://www.jrpass.com/blog/welcome-suica-mobile-comes-to-android"
      }
     ],
     "counter": [
      {
-      "what": "하나카드·티머니가 비자·마스터카드·유니온페이·JCB와 함께 2027년 1월 서울 시내버스부터 해외 발급 카드로 바로 타는 오픈루프를 시작하고, 인천버스·공항버스·도시철도로 넓힐 계획입니다(발표). 별도 교통카드를 살 필요가 줄어듭니다.",
-      "name": "파이낸셜투데이",
-      "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=365919"
+      "what": "하나카드가 티머니와 함께 비자·마스터 등 해외카드로 바로 타는 EMV 오픈루프를 2027년 1월 서울 시내버스부터 정식 출시해 인천·공항버스와 철도로 넓힐 예정입니다. 해외카드로 바로 타게 되면 외국인 전용 교통카드를 따로 살 이유가 줄어듭니다.",
+      "name": "시사경제신문",
+      "url": "https://sateconomy.co.kr/news/view/1065579035610209"
      },
      {
-      "what": "서울시는 2026년 3월 17일부터 지하철 1~8호선 273개 역 신규 발매기 440대에서 해외카드와 간편결제로 기후동행카드 단기권과 1회권을 살 수 있게 했습니다. 환전 후 선불 교통카드를 사야 하는 불편이 줄었습니다.",
-      "name": "서울특별시 교통분야 누리집",
-      "url": "https://news.seoul.go.kr/traffic/archives/516544"
+      "what": "서울시 로드맵은 시내버스에 이어 지하철(2027년), 수도권 전체(2030년)로 해외카드 결제를 넓히는 것입니다.",
+      "name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2016842"
+     },
+     {
+      "what": "홍콩 공항 수령형 '옥토퍼스 카드+80GB SIM' 결합 상품은 품절 상태이고 리뷰 2건 평점 1.0이어서, 해외에서도 교통+통신 결합이 잘 팔린다는 근거로 보기 어렵습니다.",
+      "name": "Pelago",
+      "url": "https://pelago.com/en/activity/prpr35ubo-hk-airport-collect-hong-kong-must-have-transportation-octopus-card-including-hkd100-80gb-hong-kong-4g-sim-card-with-local-call-minutes-hong-kong"
+     },
+     {
+      "what": "관광-교통 정책협의회(2026-11-02)에서 외국인이 교통카드 없이 대중교통을 타는 방안을 논의했고, 의견을 2027년 사업계획에 반영하기로 했습니다.",
+      "name": "여행신문",
+      "url": "https://www.traveltimes.co.kr/news/articleViewAmp.html?idxno=500660"
      }
     ],
     "size": [
      {
-      "value": "14조 180억 원(+48.5%)",
-      "what": "2026년 1~8월 외국인 관광객 카드 소비액이며, 같은 기간 방한객은 1,505만 명(+21.6%)입니다.",
-      "name": "뉴데일리 경제",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/02/2026100200124.html"
+      "value": "1,927만 명(+21.8%)",
+      "what": "2026년 1~10월 방한 외국인 관광객 누적(문체부 자료)",
+      "name": "헤럴드경제",
+      "url": "https://www.heraldk.com/article/2026112516110488431"
      },
      {
-      "value": "약 300만 명",
-      "what": "2026년 3월 기준 WOWPASS(환전·결제·교통 결합 선불카드) 누적 가입자 수입니다.",
-      "name": "이코노미스트",
-      "url": "https://economist.co.kr/article/view/ecn202603310058"
+      "value": "1만 장",
+      "what": "교통 기능 결합 NOL World 카드의 출시 3개월 누적 발급량",
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000334922"
      },
      {
-      "value": "25만 장 이상",
-      "what": "롯데백화점 외국인 멤버십(교통카드 겸용) 카드의 누적 발급량입니다(2026년 10월 기준).",
-      "name": "MTN 머니투데이방송",
-      "url": "https://news.mtn.co.kr/news-detail/2026101211012644479"
+      "value": "3일 18,000원 / 5일 27,500원",
+      "what": "LG유플러스 외국인 '한국 투어 패스'(교통+데이터+010 번호+선불결제) 가격",
+      "name": "LG유플러스",
+      "url": "https://www.lguplus.com/korea-sim/kor/pc/product/korea-pass?tab=simcard"
      }
     ],
     "queries": [
-     "외국인 관광객 교통카드 유심 결합 상품 출시 2026년 11월 12월",
-     "외국인 전용 eSIM 교통카드 선불카드 결합 티머니 유심 편의점 통신사 관광객 패키지 2026",
-     "방한 외국인 선불카드 교통카드 발급 실적 WOWPASS 나마네 체크인서울 2026년 11월",
-     "외국인 교통카드 이용 감소 OR 종료 OR 부진 오픈루프 컨택리스 관광객 서울 2026년 12월",
-     "서울 버스 지하철 오픈루프 해외카드 EMV 컨택리스 2027년 1월 티머니 단말기 교체 12월"
+     "공항철도 신세계면세점 티머니 외국인 카드 판매",
+     "외국인 관광객 교통카드 eSIM 결합 출시 2026년 12월",
+     "Welcome Suica Mobile foreign visitors 2026 users",
+     "외국인 관광객 2026년 11월 방한 누적 한국관광공사",
+     "WOWPASS 외국인 카드 발급 2026 누적",
+     "외국인 관광객 eSIM 교통카드 결합 상품 출시 통신사",
+     "해외카드 버스 탑승 오픈루프 서울 2027년 1월 연기",
+     "Octopus tourist card bundle SIM Hong Kong 2026 visitors launch",
+     "외국인 전용 선불카드 서비스 중단 종료 2026",
+     "외국인 관광객 교통카드 출시 12월 2026 티머니 신규"
     ]
    },
    "next": {
-    "question": "공항철도·신세계면세점 카드의 판매 실적이 공개되는지, 그리고 2027년 1월 오픈루프 시작 뒤에도 외국인 결합 교통카드 발급량이 유지되는지 확인이 필요합니다."
+    "question": "2027년 1월 하나카드·티머니 오픈루프 출시 뒤 공항철도·신세계면세점 카드와 NOL World 카드 등 외국인 결합 카드의 판매량이 공개되고, 줄어드는지 확인할 수 있습니까?"
    },
    "history": [
     {
@@ -268,7 +305,8 @@
    "fit": "기존 사업",
    "biz": [
     "스마트카드"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "satellite-resale-redundancy",
@@ -409,7 +447,8 @@
    "fit": "기존 사업",
    "biz": [
     "위성통신"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "5g-sa-quality-tier",
@@ -538,7 +577,8 @@
    "fit": "기존 사업",
    "biz": [
     "MVNO"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "mvno-cross-industry",
@@ -686,7 +726,8 @@
    "fit": "기존 사업",
    "biz": [
     "MVNO"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "ip-character-transit-card",
@@ -814,7 +855,8 @@
    "fit": "기존 사업",
    "biz": [
     "스마트카드"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "embedded-connectivity",
@@ -969,13 +1011,14 @@
    "fit": "기존 사업",
    "biz": [
     "MVNO"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "satellite-d2d",
    "name": "일반 휴대폰을 위성에 직접 연결하는(D2D) 서비스가 통신사 부가 상품으로 상용화된다",
    "target": "위성",
-   "why": "해외에서는 스타링크 D2D가 이미 24개 통신사의 상용 서비스로 자리 잡았습니다. 국내에서는 KT SAT이 2026년 11월 Skylo의 위성 IoT 판매권을 확보했지만 정부 승인 전이고, 일반 휴대폰 D2D의 상용 출시는 확인하지 못해 우리 위성 재판매 사업에 미치는 영향은 아직 불분명합니다.",
+   "why": "통신사 부가 상품형 D2D가 늘면 스타링크 재판매 채널의 범위가 단말 직접 연결로 넓어질 수 있지만, SpaceX가 2028년 자체 D2D 직판을 예고해 재판매 사업자의 역할이 줄어들 가능성도 있습니다. 국내 도입 시점과 우리 재판매 구조에 미칠 구체적 영향은 확인하지 못했습니다.",
    "signals": [
     "2026-11-25-52",
     "2026-12-02-52",
@@ -989,130 +1032,127 @@
    ],
    "created": "2026-12-10",
    "verdict": "더 지켜봄",
-   "reason": "최근 90일에 카자흐스탄·방글라데시·브라질·몽골(2곳) 등 통신사 5곳의 상용 출시를 새로 확인했고, 스타링크 D2D는 20개 국가·지역 24개 통신사로 늘었습니다. 다만 무료 제공이 많고 이용 비중이 낮으며, 국내에서는 위성 IoT조차 승인 전 단계여서 우리 사업 영역의 흐름으로 보기는 이릅니다.",
-   "checked": "2026-12-17",
+   "reason": "최근 90일 해외 실제 출시 4곳(카자흐스탄·방글라데시·몽골·세이셸)을 확인했지만 대부분 무료 프로모션이고, AST는 상용화를 2027년으로 미뤘습니다. 국내 휴대폰 D2D 상용은 0건이며 KT SAT-Skylo 위성 IoT도 승인 대기 중입니다.",
+   "checked": "2026-12-24",
    "market": {
-    "period": "2026.09.19 ~ 2026.12.17",
-    "summary": "TeleGeography 집계로 스타링크 D2D는 2026년 12월 현재 20개 국가·지역의 24개 통신사에서 상용 제공되고 있으며, 최근 90일에도 카자흐스탄·방글라데시·브라질·몽골에서 출시가 이어졌습니다. 그러나 초기 무료 제공이 많고, 유료로 바꾼 미국·캐나다에서는 연결이 줄었다는 분석이 있습니다. 국내에서는 KT SAT과 Skylo의 위성 IoT 계약이 첫 움직임이지만 과기정통부 승인이 남아 있고, 일반 휴대폰 D2D의 국내 상용 출시나 주파수 결정은 확인하지 못했습니다.",
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "최근 90일 동안 스타링크 D2D는 카자흐스탄 Beeline, 방글라데시 Banglalink, 몽골 MobiCom, 세이셸 Airtel 등 서로 다른 통신사 4곳에서 실제로 상용 출시됐습니다. 다만 대부분 무료 프로모션이나 요금제 포함 방식이고, 단독 유료 구매는 거의 없다는 사업자 발언과 이용 비중이 극히 낮다는 데이터가 이어지고 있습니다. AST SpaceMobile 상용화는 2027년으로 밀렸고, 국내는 KT SAT-Skylo 위성 IoT가 11월 말 기준 과기정통부 승인 대기 상태이며 휴대폰 D2D 상용 사례는 확인되지 않았습니다.",
     "cases": [
      {
-      "who": "Vivo (브라질) – Starlink",
-      "what": "2026년 10월 27일 'Vivo Satélite'를 내놓고 후불·월 30헤알 이상 충전 선불 등 대상 가입자 5,000만 명에게 열었습니다. 개인은 12개월, 기업은 3개월 무료이며 이후 요금은 공개되지 않았습니다. 기사에 따르면 규제상으로는 2029년 4월까지의 시험 허가를 바탕으로 합니다.",
-      "date": "2026-10-27",
-      "country": "브라질",
-      "name": "Academia Brasileira de Marketing",
-      "url": "https://abramark.com.br/inteligemcia/noticias/vivo-lanca-vivo-satelite-com-a-starlink-gratis-por-12-meses/"
-     },
-     {
-      "who": "Beeline Kazakhstan (VEON) – Starlink",
-      "what": "2026년 9월 29일 카자흐스탄 최초로 위성-휴대폰 직접 연결을 시작했고 초기에는 무료로 제공합니다.",
-      "date": "2026-09-29",
+      "who": "Beeline 카자흐스탄(VEON)·SpaceX",
+      "what": "스타링크 D2D를 상용 출시했습니다. 호환 안드로이드폰으로 문자와 기본 인터넷을 쓸 수 있고, 프로모션 기간에는 무료이며 이후 요금은 공개되지 않았습니다.",
+      "date": "2026-09-28",
       "country": "카자흐스탄",
-      "name": "Yahoo Finance(VEON 보도자료)",
-      "url": "https://finance.yahoo.com/technology/articles/less-one-starlink-mobile-connects-100000209.html"
+      "name": "Caspian Post",
+      "url": "https://caspianpost.com/kazakhstan/kazakhstan-launches-starlink-mobile-for-areas-without-mobile-coverage"
      },
      {
-      "who": "GMobile·MobiCom (몽골) – Starlink",
-      "what": "GMobile이 2026년 10월, MobiCom이 11월에 각각 상용 서비스를 시작했습니다. 요금은 기사에 나오지 않습니다.",
-      "date": "2026-11",
-      "country": "몽골",
-      "name": "TeleGeography",
-      "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality"
-     },
-     {
-      "who": "Banglalink (방글라데시 3위 이통사) – Starlink",
-      "what": "2026년 9월 BTRC 승인을 받은 뒤 10월 남아시아 최초로 위성-휴대폰 직접 연결 서비스를 상용 출시했습니다. 첫 달은 무료이고, 이후 지정 데이터·혼합 번들 가입자에게 무료로 제공하며 월 5건의 위성 SMS를 줍니다.",
-      "date": "2026-10-08",
+      "who": "Banglalink(VEON)",
+      "what": "남아시아 최초로 스타링크 D2D를 상용 출시했습니다. MyBL 앱으로 이용하며, VEON 계열 통신사로는 Kyivstar·Beeline 카자흐스탄에 이어 세 번째입니다. 요금은 기사에 나오지 않습니다.",
+      "date": "2026-10-12",
       "country": "방글라데시",
-      "name": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/banglalink-launches-satellite-mobile-service-4293161"
+      "name": "Developing Telecoms",
+      "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/20947-banglalink-launches-starlink-mobile-d2d-service-in-bangladesh.html"
      },
      {
-      "who": "Telstra – Starlink Direct to Cell",
-      "what": "위성 문자에 이어 지도·날씨·WhatsApp 등 일부 앱 데이터를 쓸 수 있는 'Select Satellite Apps'를 2026년 7월 말 소비자·소상공인용으로 출시했고, 12월에는 Telstra Satellite 애드온에 가입한 기업 고객으로 넓혔습니다. 요금은 공개하지 않았습니다.",
+      "who": "MobiCom",
+      "what": "몽골 최대 통신사가 'mobispace'라는 이름으로 스타링크 D2D를 출시했습니다(11월 16일 공개). 문자와 일부 메신저를 지원하고, 12월 1일 이전 가입자는 첫 달 무료이며 이후 요금은 발표되지 않았습니다.",
+      "date": "2026-11-18",
+      "country": "몽골",
+      "name": "Basenor",
+      "url": "https://www.basenor.com/blogs/news/starlink-direct-to-cell-goes-live-in-mongolia-via-mobicom"
+     },
+     {
+      "who": "Airtel 세이셸(Airtel Africa)",
+      "what": "스타링크 위성-휴대폰 서비스를 출시했습니다. 문자와 WhatsApp·지도 같은 저대역 앱을 지원하며, Airtel Africa 시장 중 콩고민주공화국·우간다에 이어 추가됐습니다. 요금은 공개되지 않았습니다.",
+      "date": "2026-12-11",
+      "country": "세이셸",
+      "name": "Space in Africa",
+      "url": "https://spaceinafrica.com/2026/12/20/airtel-africa-extends-starlink-direct-to-cell-services-to-seychelles"
+     },
+     {
+      "who": "Kyivstar·우크라이나 정부(Diia)",
+      "what": "스타링크 D2D로 정부 앱 Diia를 쓰는 시험 접속을 시작했습니다(시험). 2025년 11월 이후 Kyivstar 가입자 850만 명 이상이 D2D로 위성 문자 1,700만 건 이상을 보냈습니다.",
+      "date": "2026-12-21",
+      "country": "우크라이나",
+      "name": "UkrMedia News",
+      "url": "https://ukrmedia.news/en/science-tech/diia-app-starlink-direct-to-cell-kyivstar"
+     },
+     {
+      "who": "KT SAT·Skylo",
+      "what": "Skylo 위성 서비스의 국내 판매권 계약을 맺었습니다(계약 단계). 11월 27일 기준 과기정통부 승인을 기다리고 있으며 출시 일정은 없습니다. 휴대폰 D2D가 아니라 위성 IoT 중심입니다.",
+      "date": "2026-11-11",
+      "country": "한국",
+      "name": "Mobile World Live",
+      "url": "https://www.mobileworldlive.com/hub/satellite-enterprise-iot-topic-hub/kt-sat-opens-door-for-skylo-iot-play/"
+     },
+     {
+      "who": "Telstra",
+      "what": "스타링크 Direct to Cell 기반 위성-휴대폰 서비스를 문자에서 일부 앱으로 넓혔습니다.",
       "date": "2026-12-10",
       "country": "호주",
       "name": "iTnews",
       "url": "https://www.itnews.com.au/news/telstra-extends-satellite-to-mobile-service-to-apps-630998"
-     },
-     {
-      "who": "NTT docomo – docomo Starlink Direct (로밍)",
-      "what": "2026년 4월 국내 출시에 이어 9월 1일부터 미국(T-Mobile)·필리핀(Globe)·캐나다(Rogers)에서 국제로밍형 위성 직접 연결을 모든 요금제에 무료로 제공하기 시작했습니다. 해외 통신사 D2D망을 로밍으로 엮은 사례입니다.",
-      "date": "2026-09-01",
-      "country": "일본",
-      "name": "NTT docomo 보도자료",
-      "url": "https://www.docomo.ne.jp/info/news_release/2026/09/01_01.html"
-     },
-     {
-      "who": "Airtel Africa(Airtel DRC) – Starlink Mobile",
-      "what": "2026년 8월 콩고민주공화국에서 아프리카 첫 상용 D2D를 개시하고 30일 무료 체험을 제공했습니다. 2026년 말까지 14개 시장(고객 약 1억 7,380만 명)으로 확대할 계획이며, 국가별 규제 승인이 전제입니다.",
-      "date": "2026-08-18",
-      "country": "콩고민주공화국",
-      "name": "Connecting Africa",
-      "url": "https://www.connectingafrica.com/connectivity/airtel-africa-starlink-launch-satellite-to-mobile-service-in-drc"
-     },
-     {
-      "who": "KT SAT – Skylo",
-      "what": "(계약, 출시 전) 2026년 11월 11일 Skylo의 위성 IoT 서비스를 국내에 판매하는 계약을 맺었습니다. 선박·화물 추적과 원격 설비 관제가 대상이고, 과기정통부 승인과 실증을 거쳐야 하며 출시일은 정해지지 않았습니다. 일반 휴대폰 D2D는 언급되지 않았습니다.",
-      "date": "2026-11-11",
-      "country": "한국",
-      "name": "Via Satellite",
-      "url": "https://www.satellitetoday.com/connectivity/2026/11/11/skylo-lands-distribution-in-south-korea-with-kt-sat-deal/"
      }
     ],
     "counter": [
      {
-      "what": "T-Mobile CEO는 2026년 5월 T-Satellite 트래픽이 전체 망 사용량의 0.0002%에 그친다고 밝혀 실제 이용이 매우 적음을 인정했습니다.",
-      "name": "PhoneArena",
-      "url": "https://www.phonearena.com/news/t-mobile-satellite-traffic_id180475"
+      "what": "AST SpaceMobile은 2026년 말 미국 간헐 서비스를 약속했지만 상용 서비스 목표를 2027년으로 미뤘습니다. 2026년 발사 위성은 7기에 그쳤고 1기는 궤도 투입에 실패했으며, 미국 3사 합작사와의 파트너십도 '원칙 합의' 단계입니다.",
+      "name": "Via Satellite",
+      "url": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
      },
      {
-      "what": "Ookla 집계에서 2026년 3월 D2D를 쓴 이용자는 가장 높은 뉴질랜드도 이동통신 이용자의 1.41%, 미국 0.46%, 일본 0.11%에 그쳤습니다. 미국·캐나다에서는 연결이 줄었는데, 일부 고객에게 요금을 받기 시작한 영향일 수 있다고 봤습니다(2026년 4월).",
-      "name": "Light Reading",
-      "url": "https://www.lightreading.com/satellite/d2d-connections-rising-but-only-a-sliver-of-mobile-subs-have-used-them-ookla"
+      "what": "T-Mobile CEO는 위성 서비스를 단독으로 사는 고객은 거의 없다고 말했고, T-Satellite는 T-Mobile 전체 네트워크 사용량의 0.0002%에 그쳤습니다.",
+      "name": "GSMA Intelligence",
+      "url": "https://www.gsmaintelligence.com/blogs/what-does-the-early-data-on-d2d-usage-tell-us"
      },
      {
-      "what": "AST SpaceMobile은 2026년 11월 실적 발표에서 연말까지 주요 시장에 '간헐적인 초기 커버리지'를 예상한다고 밝혔고, 위성 약 45기 배치 목표 시점은 2027년 중반입니다. 스타링크 외 대안이 자리 잡는 데는 시간이 더 걸립니다.",
-      "name": "AST SpaceMobile(SEC 공시)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm"
+      "what": "현재 D2D 시스템은 국제 규정상 보호받지 못하는 지위여서 간섭 시 중단 요구를 받을 수 있고, 스페인처럼 WRC-27(2027년 10월)까지 면허를 미루는 국가도 있습니다.",
+      "name": "RCR Wireless",
+      "url": "https://rcrwireless.com/20261019/networks/wrc-27-direct-to-device-spectrum"
      },
      {
-      "what": "국내 통신 3사는 2026년 11월 3분기 실적발표에서 스타링크 D2D가 미칠 단기 영향은 제한적이라고 봤습니다. SKT는 추가 주파수와 실내 커버리지가 필요하다고 언급했고, LG유플러스는 국가별 주파수·규제 차이를 제약으로 꼽았습니다.",
-      "name": "뉴데일리",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/05/2026110500121.html"
+      "what": "SpaceX는 2세대 위성을 2027년에 쏜 뒤 자체 D2D 서비스를 2028년 초에 켜겠다고 밝혀, 통신사 부가 상품 모델이 SpaceX 직접 판매와 경쟁하게 될 수 있습니다.",
+      "name": "Mobile World Live",
+      "url": "https://www.mobileworldlive.com/starlink/spacex-targets-early-2028-for-own-d2d-service-launch/embed/"
      }
     ],
     "size": [
      {
-      "value": "24개 통신사, 20개 국가·지역",
-      "what": "2026년 12월 15일 기준 스타링크 D2D 상용 제공 현황입니다. 이 밖에 20곳 이상이 계약을 맺고 출시를 준비하고 있습니다.",
-      "name": "TeleGeography",
-      "url": "https://resources.telegeography.com/24-launches-and-counting-how-starlink-turned-direct-to-cell-into-a-commercial-reality"
+      "value": "월 이용자 2,200만 명",
+      "what": "SpaceX 발표 기준 2026년 3분기 말 스타링크 모바일(D2D) 월 이용자(전 분기 대비 +37%)",
+      "name": "Mobile World Live",
+      "url": "https://www.mobileworldlive.com/starlink/spacex-targets-early-2028-for-own-d2d-service-launch/embed/"
      },
      {
-      "value": "1,100만 명 이상",
-      "what": "VEON의 우크라이나·카자흐스탄·방글라데시 고객 중 스타링크 D2D에 한 번 이상 접속한 사람 수입니다(2026년 10월, 회사 발표).",
-      "name": "Yahoo Finance(VEON 보도자료)",
-      "url": "https://finance.yahoo.com/technology/articles/less-one-starlink-mobile-connects-100000209.html"
+      "value": "90% 이상",
+      "what": "Opensignal이 감지한 D2D 연결 중 스타링크 비중(2026년 3월 미국 Speedtest 사용자 중 D2D 연결 비율은 0.46%)",
+      "name": "Fierce Network",
+      "url": "https://www.fierce-network.com/wireless/opensignal-map-shows-d2ds-reach-and-limits"
      },
      {
-      "value": "연 약 60억 달러",
-      "what": "D2D에 비용을 지불할 의향이 있는 고객 시장 추정치(Mobile Experts)",
-      "name": "Via Satellite",
-      "url": "https://www.satellitetoday.com/connectivity/2026/12/02/deciphering-the-d2d-market-after-the-spectrum-gold-rush-of-2026/"
+      "value": "850만 명",
+      "what": "2025년 11월 이후 Kyivstar에서 스타링크 D2D를 이용한 가입자 수(위성 문자 1,700만 건 이상)",
+      "name": "UkrMedia News",
+      "url": "https://ukrmedia.news/en/science-tech/diia-app-starlink-direct-to-cell-kyivstar"
      }
     ],
     "queries": [
-     "satellite direct to device service launches operator customers December 2026",
-     "위성 휴대폰 직접통신 D2D 국내 주파수 과기정통부 KT SAT Skylo 승인 2026년 12월",
-     "Starlink Mobile direct to cell launch November 2026 telecom operator first customers Ukraine Kenya Peru Chile Japan price",
-     "Vivo Starlink satélite celular lançamento outubro 2026 preço plano",
-     "direct to cell satellite service delay OR regulator OR complaint OR \"low usage\" November 2026 mobile operator",
-     "Ookla direct-to-device usage declines paid satellite texting 2026 report operators charge"
+     "KT SAT Skylo 과기정통부 승인 위성 IoT 출시",
+     "Starlink Direct to Cell launch December 2026 operator",
+     "AST SpaceMobile commercial service launch 2026 AT&T Verizon satellite",
+     "위성 직접통신 휴대폰 국내 상용화 SKT KT LG유플러스 12월 2026",
+     "Starlink direct to cell new country launch November 2026",
+     "satellite texting free trial ends paid subscribers direct-to-device 2026",
+     "direct-to-device satellite delay regulator spectrum dispute 2026",
+     "Lynk Global satellite direct to phone commercial launch 2026 operator",
+     "과기정통부 위성 D2D 주파수 휴대폰 직접통신 제도 2026년 12월",
+     "스타링크 다이렉트 투 셀 한국 통신사 도입 위성 문자",
+     "D2D satellite usage data subscribers paid conversion Ookla report 2026"
     ]
    },
    "next": {
-    "question": "KT SAT의 Skylo 위성 IoT가 과기정통부 승인을 받아 실제로 출시되는지, 그리고 무료 기간이 끝난 해외 통신사의 D2D가 유료로도 이용이 유지되는지 확인이 필요합니다."
+    "question": "KT SAT-Skylo 위성 IoT가 과기정통부 승인을 받아 출시됐는지, 그리고 MobiCom·Beeline 카자흐스탄처럼 무료 프로모션이 끝난 해외 D2D가 유료 요금을 공개하고 이용자를 유지하는지 확인할 수 있습니까?"
    },
    "history": [
     {
@@ -1124,7 +1164,8 @@
    "fit": "기존 사업",
    "biz": [
     "위성통신"
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "network-scam-blocking",
@@ -1276,7 +1317,8 @@
      "verdict": "더 지켜봄",
      "note": "이통사 망 단 사기 차단 상용 사례는 여럿이지만, 국제 음성·문자 도매나 알뜰폰에서 상품화한 사례는 확인하지 못했습니다"
     }
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "a2p-sms-shift",
@@ -1290,129 +1332,124 @@
     "2026-12-04-51",
     "2026-12-10-51",
     "2026-12-17-51",
-    "2026-12-16-51",
-    "2026-12-24-56"
+    "2026-12-16-51"
    ],
-   "why": "국내에서는 통신 3사가 2026년 1월 아이폰 RCS 기업 메시지를 상용화했습니다. 해외에서는 은행 인증이 문자에서 은행 앱으로 옮겨 가는 규제도 나타나, 국제 인증 문자가 RCS·번호확인 API로 옮겨 가기보다 통신사 밖으로 빠져나갈 가능성도 함께 봐야 합니다. 한국으로 들어오는 국제 A2P 문자 물량이 실제로 줄었는지는 확인하지 못했습니다.",
+   "why": "인증 문자가 번호확인·SIM Swap API로, 알림 문자가 RCS로 옮겨 가면 우리 국제 SMS의 해외 발신 인증·알림 문자(한국 착신) 물량과 단가가 장기적으로 줄 수 있는 반면, CPaaS 제휴에서 API·RCS 연결 수요가 생길 수 있습니다. 한국 착신 국제 A2P 물량에 실제 영향이 있었는지는 확인하지 못했습니다.",
    "created": "2026-12-14",
    "verdict": "더 지켜봄",
-   "reason": "최근 90일 안에 우리 리포트와 별도로 새로 확인한 통신사 상용화는 없었고, 이탈리아 4사와 미국 Aduna 추가 API는 발표 단계입니다. Sinch가 호주에서 기업용 RCS를 열었지만 인증번호는 여전히 문자가 널리 쓰이고 SMS가 트래픽의 약 62%를 차지해, 대체보다는 병행에 가깝습니다.",
-   "checked": "2026-12-17",
+   "reason": "최근 90일 실제 상용화는 번호확인 API 1곳(Vodafone·Orange 루마니아)과 기업용 RCS 1곳(Sinch 호주) 수준이고 나머지는 발표입니다. GSMA는 SMS 인증 트래픽이 2029년까지 41% 줄 것으로 보지만, 한국 착신 국제 A2P 물량이 변했다는 근거는 찾지 못했습니다.",
+   "checked": "2026-12-24",
    "market": {
-    "period": "2026.09.19 ~ 2026.12.17",
-    "summary": "호주에서 Sinch가 기업용 RCS를 열고 RCS가 안 되는 단말에는 문자로 자동 전환하는 등 채널은 넓어지고 있지만, 인증 용도의 실제 전환 사례는 적었습니다. 망 기반 번호확인 API는 이탈리아·미국에서 발표가 이어졌으나 90일 안의 새 상용화는 별도로 확인하지 못했습니다. UAE·필리핀에서는 은행의 문자 인증을 줄이는 규제가 시행됐는데, 대체 수단은 주로 은행 앱 승인과 생체인증이어서 통신사 채널로 옮겨 간다고 단정하기 어렵습니다.",
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "최근 90일 동안 실제 상용화로 확인된 것은 루마니아 Vodafone·Orange의 번호확인(Number Verification) API 상용 출시와 호주 Telstra의 소비자 RCS 기본 활성화(기업 메시징은 아님) 정도입니다. Infobip의 RCS 기업 메시지는 누적 200억 건을 넘었고 GSMA는 SMS 인증 트래픽이 2029년까지 약 41% 줄 것으로 전망했지만, GSMA 스스로 기업용 RCS 비중이 아직 작다고 인정했고 통신사의 SMS 수익 방어와 다국가 연동 문제도 있어 전환은 초기 단계로 보입니다. 한국으로 들어오는 국제 A2P 문자 물량의 변화를 보여 주는 수치는 찾지 못했습니다.",
     "cases": [
      {
-      "who": "Sinch (호주, CPaaS)",
-      "what": "2026년 12월 호주에서 기업용 RCS 연결을 시작했습니다. 단말과 망이 RCS를 지원하는지 확인해 안 되면 문자로 바꿔 보냅니다. 인증번호 용도로는 문자가 여전히 널리 쓰인다고 설명합니다(우리 리포트 12/17에도 실린 사례).",
+      "who": "Vodafone 루마니아·Orange 루마니아",
+      "what": "GSMA Open Gateway 아래 첫 공동 서비스로 CAMARA 표준 번호확인 API를 상용 출시했습니다. 번호 확인에 OTP 문자가 필요 없어지며, 이용 규모는 공개되지 않았습니다.",
+      "date": "2026-12-09",
+      "country": "루마니아",
+      "name": "Vodafone 뉴스룸",
+      "url": "https://www.vodafone.com/news/newsroom/technology/vodafone-orange-romania-partnership"
+     },
+     {
+      "who": "Infobip",
+      "what": "RCS 기업 메시지 누적 200억 건을 넘었다고 밝혔습니다(약 1년 만에 두 배). 미국의 대화형 트래픽은 3분기보다 4분기에 두 배 넘게 늘었다고 합니다.",
+      "date": "2026-12-10",
+      "country": "글로벌",
+      "name": "Infobip",
+      "url": "https://www.infobip.com/news/infobip-surpasses-20-billion-rcs-business-messages-2"
+     },
+     {
+      "who": "Telstra",
+      "what": "모든 회선에 RCS를 기본으로 켰습니다(안드로이드 2026-11-16부터, 아이폰은 12월 iOS 업데이트 이후). 소비자 RCS 확산이며 기업 메시징 출시는 아닙니다.",
+      "date": "2026-10-17",
+      "country": "호주",
+      "name": "iTWire",
+      "url": "https://itwire.com/it-industry-news/telecoms-and-nbn/telstra-ends-australias-long-rcs-wait-android-from-16-november-iphone-after-decembers-ios-update"
+     },
+     {
+      "who": "Sinch",
+      "what": "호주에서 기업용 RCS 메시징을 열고, RCS가 안 되는 단말에는 문자로 자동 전환합니다.",
       "date": "2026-12-15",
       "country": "호주",
       "name": "IT Brief Australia",
       "url": "https://itbrief.com.au/story/sinch-launches-rcs-business-messaging-in-australia"
      },
      {
-      "who": "TIM·WINDTRE·Fastweb+Vodafone·iliad (이탈리아)",
-      "what": "(발표) 2026년 11월 이탈리아 주요 통신 4사가 모두 GSMA Open Gateway 협력에 참여해 Number Verification·SIM Swap·KYC Match API를 공동 제공하기로 했습니다. 각 망에서는 2027년에 걸쳐 순차적으로 제공되며, 상용 범위와 일정은 아직 정해지지 않았습니다.",
-      "date": "2026-11-16",
-      "country": "이탈리아",
-      "name": "GSMA Open Gateway",
-      "url": "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-open-gateway-italy-market-launch/"
-     },
-     {
-      "who": "Aduna, AT&T·T-Mobile·Verizon (미국)",
-      "what": "(발표) 2026년 10월 미국 3대 통신사와 함께 KYC·Device Swap·착신전환 탐지 API를 추가로 공개했습니다. 출시 목표는 4분기이며 고객사나 이용량은 밝히지 않았습니다.",
-      "date": "2026-10-20",
-      "country": "미국",
-      "name": "UNI India (PR Newswire)",
-      "url": "https://www.uniindia.com/prnewswire/aduna-and-major-us-carriers-expand-network-api-portfolio-to-help-businesses-combat-fraud-302914123/220370"
-     },
-     {
-      "who": "Reliance Jio (인도)",
-      "what": "2026년 9월 인도 통신사 가운데 처음으로 아이폰 사용자 대상 RCS 비즈메시지를 상용화했고, 마케팅·거래·인증(OTP) 용도별 요금제를 새로 만들었습니다. OTP용 RCS 요금은 WhatsApp 인증 메시지와 비슷한 수준으로 정했습니다. (90일 기간 직전 사례입니다.)",
-      "date": "2026-09-14",
-      "country": "인도",
+      "who": "VodafoneThree",
+      "what": "Google과 계약해 2027년 봄부터 아이폰 이용자에게 RCS를 제공한다고 발표했습니다(발표 단계). 기업용 도구 일정은 없습니다.",
+      "date": "2026-11-11",
+      "country": "영국",
       "name": "Mobile Ecosystem Forum",
-      "url": "https://mobileecosystemforum.com/2026/09/14/jio-bring-rcs-business-messaging-to-iphones-in-india/"
+      "url": "https://mobileecosystemforum.com/2026/12/03/vodafonethree-deal-brings-iphone-rcs-closer-to-broad-uk-coverage/"
      },
      {
-      "who": "Aduna, AT&T·T-Mobile·Verizon (미국)",
-      "what": "2026년 7월 SMS 일회용 코드를 대신하는 망 기반 인증을 3사 공통의 단일 API로 출시했습니다. 요금, 정식 제공 여부, 기업 고객은 공개되지 않았습니다(90일 기간 이전 사례).",
-      "date": "2026-07-09",
-      "country": "미국",
-      "name": "SDxCentral",
-      "url": "https://www.sdxcentral.com/news/att-t-mobile-us-and-verizon-ditch-sms-for-network-based-authentication/"
-     },
-     {
-      "who": "SK텔레콤·KT·LG유플러스 (한국)",
-      "what": "2025년 9월 베타로 시작한 아이폰 RCS 기업 메시지를 2026년 1월 정식 상용 서비스로 바꿨습니다. 국내 RCS 이용자는 약 4,200만 명이며, 알뜰폰과 로밍 상태에서도 받을 수 있습니다(90일 기간 이전 사례).",
-      "date": "2026-01-23",
-      "country": "한국",
-      "name": "비즈워치",
-      "url": "https://news.bizwatch.co.kr/article/mobile/2026/01/23/0019"
-     },
-     {
-      "who": "Infobip (CPaaS)",
-      "what": "2026년 8월 통신사가 기업에 SIM 기반 번호확인을 판매할 수 있도록 돕는 Number Verification 솔루션을 내놓았습니다. 브라질 Vivo 담당자가 지지 의견을 냈지만, 실제 도입 통신사나 매출은 공개되지 않았습니다.",
-      "date": "2026-08-25",
-      "country": "글로벌",
-      "name": "Infobip",
-      "url": "https://www.infobip.com/news/infobip-launches-sim-based-number-verification"
+      "who": "MTN(남아공 Chenosis)",
+      "what": "은행과 함께 거래 시점에 SIM 상태를 확인하는 초기 도입을 진행 중이라고 보도됐으며, 상용인지 시범인지는 밝혀지지 않았습니다.",
+      "date": "2026-11-12",
+      "country": "남아프리카공화국",
+      "name": "TechAfrica News",
+      "url": "https://techafricanews.com/2026/11/12/camara-network-apis-telco-sms-revenue/"
      }
     ],
     "counter": [
      {
-      "what": "문자 인증을 줄이는 규제가 통신사 채널 대신 은행 앱으로 이어지고 있습니다. UAE는 은행의 문자·이메일 인증번호를 단계적으로 없애도록 했고(언론 보도 기준 2026년 3월까지), 필리핀은 2026년 6월 무렵부터 가로채기 쉬운 인증번호 사용을 제한합니다. 반면 인도는 문자 인증을 계속 허용합니다.",
-      "name": "BroadNet",
-      "url": "https://www.broadnet.me/blog/sms-otp-bank-regulation-uae-india-philippines-2026"
-     },
-     {
-      "what": "SMS는 Infobip 플랫폼 전체 트래픽의 약 62%로 여전히 가장 큰 채널입니다. RCS 트래픽은 3배 늘었지만 출발점이 낮습니다(2026년 3월 보고서).",
-      "name": "Infobip",
-      "url": "https://www.infobip.com/news/infobips-20-year-analysis-of-3.8-trillion-messages"
-     },
-     {
-      "what": "A2P SMS 시장은 2026~2031년 연 3.7%씩 성장하고, 그중 인증·보안 용도가 연 7.35%로 가장 빠르게 늘 것으로 전망됩니다. RCS·OTT가 성장률을 깎는 효과는 약 0.4%p로 제한적이며, SMS는 계속 인증의 중심 채널로 남는다고 봅니다.",
-      "name": "Mordor Intelligence",
-      "url": "https://www.mordorintelligence.com/industry-reports/a2p-sms-market"
-     },
-     {
-      "what": "GSMA는 RCS 메시지 가운데 기업용 RCS가 차지하는 비중이 아직 작다고 봤습니다. 도입 증가율은 2026년 25%, 2027년 38%로 전망했습니다(2026년 10월).",
+      "what": "GSMA Intelligence는 기업용 RCS가 전체 RCS 트래픽에서 아직 작은 비중이고 상용 도입이 비교적 초기이며, 앞으로 6~12개월 안에 다른 플랫폼에 밀릴 수 있다고 경고했습니다.",
       "name": "GSMA",
-      "url": "https://www.gsma.com/newsroom/all-documents/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
+      "url": "https://www.gsma.com/newsroom/article/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
+     },
+     {
+      "what": "통신사는 마진이 높은 기업 SMS 수익 잠식을 꺼리고, 번호확인·SIM Swap API는 고위험 거래에만 맞으며 다국가 연동과 가격 책정이 어렵다는 지적이 나왔습니다.",
+      "name": "TechAfrica News",
+      "url": "https://techafricanews.com/2026/11/12/camara-network-apis-telco-sms-revenue/"
+     },
+     {
+      "what": "영국은 아이폰 RCS가 2027년 봄에야 가능하고, 기업에는 단말·통신사별 도달률 차이 때문에 SMS 대체 발송을 유지하라는 권고가 나왔습니다.",
+      "name": "Mobile Ecosystem Forum",
+      "url": "https://mobileecosystemforum.com/2026/12/03/vodafonethree-deal-brings-iphone-rcs-closer-to-broad-uk-coverage/"
+     },
+     {
+      "what": "STL Partners는 네트워크 API 매출 전망을 2030년 340억 달러에서 310억 달러로 낮추고 도달 시점을 늦췄습니다(2025-08, 기간 밖 맥락).",
+      "name": "Fierce Network",
+      "url": "https://www.fierce-network.com/wireless/where-oh-where-network-api-revenue"
      }
     ],
     "size": [
      {
-      "value": "542.2억 달러(2026년)",
-      "what": "세계 A2P SMS 시장 규모로, 2031년에는 650.5억 달러에 이를 것으로 전망됩니다(연평균 3.71%).",
-      "name": "Mordor Intelligence",
-      "url": "https://www.mordorintelligence.com/industry-reports/a2p-sms-market"
+      "value": "176억 달러(2024) → 96억 달러(2029)",
+      "what": "GSMA Intelligence가 전망한 기업 SMS 인증 지출(인증 문자 1.43조 건 → 약 8,380억 건). 인증·사기방지 API 시장은 2030년 약 140억 달러로 전망",
+      "name": "TelecomLead",
+      "url": "https://telecomlead.com/telecom-services/gsma-sms-otp-revenue-to-fall-to-9-6-billion-by-2029-as-network-authentication-apis-target-14-billion-market-128648?amp=1"
+     },
+     {
+      "value": "563억 건(2026) → 3,340억 건 이상(2030)",
+      "what": "Mobilesquared의 전 세계 RCS 기업 트래픽 전망(Infobip 인용)",
+      "name": "Infobip",
+      "url": "https://www.infobip.com/news/infobip-surpasses-20-billion-rcs-business-messages-2"
      },
      {
       "value": "하루 약 32억 건",
-      "what": "2026년 초 기준 전 세계 RCS 수신 메시지 수(개인용 포함)로, 이 중 기업용 비중은 작습니다.",
+      "what": "2026년 초 전 세계 RCS 메시지 수신량(소비자 포함, 기업용 비중은 작음)",
       "name": "GSMA",
-      "url": "https://www.gsma.com/newsroom/all-documents/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
-     },
-     {
-      "value": "1,250억 건(2026년) → 4,850억 건(2030년)",
-      "what": "Juniper Research가 추정한 세계 RCS 기업 메시지 발송량입니다.",
-      "name": "Infobip (Juniper Research 인용)",
-      "url": "https://www.infobip.com/news/infobip-launches-rcs-businessos"
+      "url": "https://www.gsma.com/newsroom/article/from-notifications-to-conversations-rcs-business-messaging-enters-its-next-era/"
      }
     ],
     "queries": [
-     "RCS business messaging OTP authentication operator launch November December 2026",
-     "Number Verification API OR \"silent network authentication\" operator commercial launch replace SMS OTP November 2026",
-     "Telstra RCS business messaging launch Sinch Australia December 2026",
-     "operator enables RCS for Business iPhone launch October 2026 Airtel OR Vodafone OR Orange OR Claro OR MTN verification codes",
-     "통신사 SIM swap 번호확인 네트워크 API 상용 은행 도입 국내 2026년 11월 SKT KT LGU+ 인증",
-     "RCS for business fraud OR spam OR cost OR \"SMS still\" A2P SMS revenue operators October 2026",
-     "bank replaces SMS OTP passkey OR app authentication regulator phase out SMS one-time password November 2026"
+     "RCS business messaging launch carrier November 2026",
+     "Number Verification API commercial launch operator December 2026",
+     "SIM Swap API launched live bank operator October 2026",
+     "Aduna network API transactions volume 2026 live customers",
+     "network APIs adoption slow disappointing revenue SMS OTP still dominant 2026",
+     "RCS business messaging delay failed rollout fraud spam regulator 2026",
+     "국제 문자 해외발신 A2P 물량 2026 RCS 기업메시지 인증",
+     "GSMA Open Gateway market launch November 2026 operators commercially available APIs",
+     "SIM Swap Number Verification API go live commercial November 2026 telecom",
+     "국제문자 발송량 감소 해외 인증문자 2026 통신사 국제 SMS 단가",
+     "해외발신 문자 스팸 차단 국제문자 2026년 11월 과기정통부"
     ]
    },
    "next": {
-    "question": "한국으로 들어오는 국제 A2P 인증 문자 물량이 최근 1년 사이 줄었는지, 줄었다면 RCS·번호확인 API와 은행·플랫폼 앱 인증 가운데 어느 쪽으로 옮겨 갔는지 확인할 수 있습니까?"
+    "question": "국내 통신사가 번호확인·SIM Swap API나 RCS 비즈니스 메시징을 해외 CPaaS에 상용으로 열었는지, 그리고 한국 착신 국제 A2P 인증 문자의 물량·단가 변화 수치가 나왔는지 확인할 수 있습니까?"
    },
    "history": [
     {
@@ -1425,7 +1462,8 @@
      "verdict": "더 지켜봄",
      "note": "최근 90일 실제 상용화는 Jio 1곳이고 나머지는 발표 단계이며, SMS가 여전히 트래픽 약 62%를 차지합니다"
     }
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "sim-identity-proofing",
@@ -1589,7 +1627,8 @@
      "verdict": "더 지켜봄",
      "note": "첫 판정. 한국·일본·미국·인도에서 개통·변경 본인확인 규제가 시행됐지만, 국내는 문자 인증을 포함한 대체수단을 넓히는 방향이고 SIM 제작·O/S 수요로 이어진 사례는 확인하지 못했습니다"
     }
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "transit-open-loop",
@@ -1717,7 +1756,8 @@
      "verdict": "더 지켜봄",
      "note": "첫 판정. 최근 90일 뉴질랜드·영국 웨일스·아일랜드에서 오픈루프 실제 확대를 확인했지만, 국내는 2027년 1월 시작 예정이고 실물 교통카드 수요가 줄었다는 수치는 없습니다"
     }
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "ai-agent-telephony",
@@ -1855,7 +1895,8 @@
      "verdict": "더 지켜봄",
      "note": "첫 판정. 최근 90일 실제 출시 4곳(Twilio·SK텔레콤·Chert·Telnyx)을 확인했지만 AI 비중이 음성의 약 1%로 초기이고, 국제전화·국제 SMS 물량 효과는 확인하지 못했습니다."
     }
-   ]
+   ],
+   "kind": "기회"
   },
   {
    "id": "mvno-retention-shift",
@@ -1976,6 +2017,410 @@
      "verdict": "더 지켜봄",
      "note": "첫 판정. 상시 상품 개편은 2곳(Sky Mobile·헬로모바일)뿐이고 나머지는 한시 프로모션이며, 국내는 할인 상품의 52%가 7개월 안에 끝나는 유치형 구조가 여전합니다."
     }
+   ],
+   "kind": "기회"
+  },
+  {
+   "id": "pqc-sim-transition",
+   "kind": "기회",
+   "name": "양자내성암호(PQC) 전환이 보안칩과 통신 시그널링으로 확산되어, 통신 SIM·SIM O/S에도 PQC 알고리즘 탑재와 원격 교체 요구가 생긴다",
+   "target": "Smart Card",
+   "fit": "기존 사업",
+   "biz": [
+    "스마트카드"
+   ],
+   "why": "공공·국방 PQC 전환 시한(2031년)과 GSMA 로드맵에 따라 통신 SIM에 NIST·KpqC 알고리즘 탑재와 원격 암호 교체 기능이 요구되면, 우리 SIM 제작·SIM O/S의 칩 선정·인증·O/S 개발 범위가 달라질 수 있습니다. 국내 통신사가 SIM 발주 규격에 PQC를 언제 넣을지는 확인하지 못했습니다.",
+   "signals": [
+    "2026-12-22-51",
+    "2026-12-24-54"
+   ],
+   "created": "2026-12-24",
+   "verdict": "더 지켜봄",
+   "reason": "최근 90일 PQC SIM 실제 상용 출시는 0곳이고 시범·시험 2건(IDEMIA-KT 국방 시범, Orange 프로비저닝 시험)만 있습니다. 국정원이 중요시스템 전환 목표를 2031년으로 당겼지만 3GPP 규범 사양은 2029년 이후로 예상됩니다.",
+   "checked": "2026-12-24",
+   "market": {
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "최근 90일 동안 SIM·eSIM 제조사나 통신사가 PQC SIM을 실제로 상용 출시하거나 양산한 사례는 확인하지 못했습니다. IDEMIA-KT 국방 PQC SIM 시범사업, IDEMIA·Acceleronix·Orange의 양자내성 eSIM 공장 프로비저닝 시험, GSMA 이행 로드맵, 국정원 중요시스템 전환 목표의 2031년 단축, 과기정통부 민간 전환 가이드 초안처럼 시범·표준·정책 단계의 움직임이 이어졌습니다. 반면 G+D는 완전한 PQC SIM이 아직 없다고 밝혔고, 3GPP 규범 사양은 빨라야 2029년 초 완료되며, SIM의 메모리·연산 한계도 지적됩니다.",
+    "cases": [
+     {
+      "who": "IDEMIA Secure Transactions·KT",
+      "what": "과기정통부·KISA '2026 양자내성암호 시범전환 사업'에서 KT가 국방 분야 PQC 실증을 맡고, IDEMIA는 양자내성 SIM에 NIST 표준과 한국형(KpqC) 알고리즘을 함께 구현합니다(시범사업, 물량 비공개).",
+      "date": "2026-10-26",
+      "country": "한국",
+      "name": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/10/26/idemia-secure-transactions-collaborates-with-kt-in-advancing-post-quantum-security-for-south-koreas-defense-communications/"
+     },
+     {
+      "who": "Orange·IDEMIA·Acceleronix",
+      "what": "Orange가 기기 생산라인에서 eSIM 프로파일을 넣는 프로그램에 합류했습니다. '양자내성' 프로파일 바인딩을 내세우지만 시험 키트·시연 단계이며 상용 출시나 물량 정보는 없습니다.",
+      "date": "2026-11-05",
+      "country": "프랑스",
+      "name": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/11/05/orange-joins-acceleronix-idemia-quantum-safe-esim-provisioning/"
+     },
+     {
+      "who": "GSMA 포스트퀀텀 통신망 태스크포스",
+      "what": "통신사용 PQC 이행 로드맵을 제시했습니다(우선 시스템 2030년 전후, 전체 2035년). eSIM 프로파일 패키지가 타원곡선 암호에 의존한다는 위험도 지적했습니다(로드맵 단계).",
+      "date": "2026-11-16",
+      "country": "글로벌",
+      "name": "TelecomsTechNews",
+      "url": "https://www.telecomstechnews.com/news/gsma-sets-quantum-safe-migration-path-for-operators/"
+     },
+     {
+      "who": "국가정보원·국가보안기술연구소",
+      "what": "PQC 전환 안내서 초안을 공개하며 국가 중요시스템의 전환 목표를 2035년에서 2031년으로 앞당겼습니다. 확정본은 2027년 상반기 예정이며 USIM 직접 언급은 없습니다.",
+      "date": "2026-11-16",
+      "country": "한국",
+      "name": "eWeek",
+      "url": "https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/"
+     },
+     {
+      "who": "과학기술정보통신부·KISA",
+      "what": "'민간 양자내성암호 전환 가이드' 초안을 배포했습니다. 올해 시범전환은 통신·금융·교통·국방·우주 5개 분야에서 진행됐으며, 가이드에 마감 시한과 USIM 언급은 없습니다.",
+      "date": "2026-12-09",
+      "country": "한국",
+      "name": "머니투데이방송",
+      "url": "https://news.mtn.co.kr/article/2026120915133912579"
+     },
+     {
+      "who": "Thales",
+      "what": "(기간 이전 맥락) 이미 쓰고 있는 SIM·eSIM에 PQC 알고리즘을 원격으로 내려받아 교체 없이 업그레이드하는 기능을 시연했습니다(시연).",
+      "date": "2026-03",
+      "country": "프랑스",
+      "name": "Thales",
+      "url": "https://www.thalesgroup.com/en/news-centre/press-releases/thales-sets-world-first-quantum-safe-security-5g-networks"
+     },
+     {
+      "who": "LG유플러스·ICTK",
+      "what": "(기간 이전 맥락) Kyber·Dilithium 기반 산업용 PQC USIM을 M2M용으로 상용화했습니다.",
+      "date": "2023-10-25",
+      "country": "한국",
+      "name": "LG",
+      "url": "https://www.lg.co.kr/media/release/26911"
+     }
+    ],
+    "counter": [
+     {
+      "what": "G+D는 프로토콜 규격과 제품 인증이 확정되지 않아 완전한 PQC SIM은 아직 없고, 당장 제공 가능한 것은 OTA 방식의 SIM O/S 업그레이드라고 설명했습니다.",
+      "name": "Giesecke+Devrient",
+      "url": "https://www.gi-de.com/en/digital-security/connectivity-iot/sim-card/pqc-sim"
+     },
+     {
+      "what": "3GPP는 PQC 연구 다음 단계로 규범 사양 작업을 정의 중이며, Rel-21 사양은 2029년 초 이전에는 완료되지 않을 전망입니다.",
+      "name": "3GPP",
+      "url": "https://www.3gpp.org/technologies/pqc-sa3"
+     },
+     {
+      "what": "GSMA PQC 라운드테이블은 SIM의 메모리·연산 능력이 제한적이어서 실측이 필요하다고 지적했고, 상용 PQC SIM 배치 사례는 소개되지 않았습니다.",
+      "name": "GSMA",
+      "url": "https://www.gsma.com/solutions-and-impact/technologies/security/post-quantum/quantum-safe-or-quantum-vulnerable-inside-gsmas-second-pqc-roundtable-at-mwc-shanghai/"
+     },
+     {
+      "what": "국내 통신 3사의 PQC 사업은 전용회선·VPN·인증 중심이고 유심 관련 내용은 없으며, 표준 확정 전 투자 중복 우려가 제기됐습니다.",
+      "name": "이투데이",
+      "url": "https://etoday.co.kr/news/view/2663539"
+     }
+    ],
+    "size": [
+     {
+      "value": "약 7~8%",
+      "what": "현재 가동 중인 IoT 기기 중 양자내성인 비율(SIM만 따로 본 수치 아님)",
+      "name": "GSMA",
+      "url": "https://www.gsma.com/solutions-and-impact/technologies/security/post-quantum/quantum-safe-or-quantum-vulnerable-inside-gsmas-second-pqc-roundtable-at-mwc-shanghai/"
+     },
+     {
+      "value": "2031년",
+      "what": "국정원이 제시한 국가 중요시스템 PQC 전환 목표 시점(기존 2035년에서 단축)",
+      "name": "eWeek",
+      "url": "https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/"
+     }
+    ],
+    "queries": [
+     "post-quantum SIM card launch 2026",
+     "Thales post-quantum eSIM commercial availability",
+     "quantum-safe SIM operator deployment November 2026",
+     "Giesecke+Devrient post-quantum SIM eSIM 2026",
+     "Kigen quantum-safe eSIM eUICC 2026",
+     "IDEMIA Orange quantum-safe eSIM profile Acceleronix",
+     "양자내성암호 유심 PQC SIM 통신사 2026",
+     "국정원 양자내성암호 전환 로드맵 2035 KpqC 일정",
+     "3GPP post-quantum SUCI Release 20 Release 21 timeline PQC USIM",
+     "PQC SIM card memory constraints delay operators not ready post-quantum",
+     "EU PQC roadmap 2030 telecom SIM requirement NIST IR 8547 deprecation 2030 2035"
+    ]
+   },
+   "next": {
+    "question": "국내 통신사나 국방·공공기관이 SIM·eSIM 발주 규격에 PQC(KpqC 포함) 알고리즘이나 원격 암호 교체 기능을 요구하기 시작했고, IDEMIA-KT 시범사업이 본사업으로 이어지는지 확인할 수 있습니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "verdict": "검증 전",
+     "note": "새 가설"
+    },
+    {
+     "date": "2026-12-24",
+     "verdict": "더 지켜봄",
+     "note": "첫 판정. 최근 90일 PQC SIM 실제 상용 출시는 0곳이고 시범·시험 2건(IDEMIA-KT 국방 시범, Orange 프로비저닝 시험)입니다."
+    }
+   ]
+  },
+  {
+   "id": "esim-physical-sim-decline",
+   "kind": "위협",
+   "name": "관광객 QR eSIM 판매와 IoT eSIM 원격 관리(SGP.32)가 퍼지면서 실물 SIM 카드 제작 수요가 줄어든다",
+   "target": "Smart Card",
+   "fit": "기존 사업",
+   "biz": [
+    "스마트카드",
+    "MVNO"
+   ],
+   "impact": "국내 eSIM 활성화 대책이 시행되거나 한국에도 eSIM 전용 단말이 나오면, 신규 개통·기기 변경과 MVNO 외국인 선불 개통에 쓰이는 실물 USIM 발급 물량이 줄 수 있습니다. IoT에서도 SGP.32 확산으로 교체용 SIM 수요가 줄 가능성이 있으나, 당사 매출에 미치는 실제 영향은 확인하지 못했습니다.",
+   "defense": "해석상으로는 실물 카드 물량 대신 eUICC 칩·SIM O/S·원격 프로비저닝 쪽으로 수익원을 넓히는 방향을 검토할 수 있고, 선불 비중이 큰 시장이나 친환경 SIM 사양으로 남는 실물 수요를 지키는 방안도 고려 대상입니다. 관련 역량 보유 여부는 먼저 확인해야 합니다.",
+   "signals": [
+    "2026-12-23-56",
+    "2026-12-18-54"
+   ],
+   "created": "2026-12-24",
+   "verdict": "더 지켜봄",
+   "reason": "최근 90일 해외 현실화 사례는 SIM 제조사 출하 감소 1곳(Valid 3분기 -8.2%), SGP.32 IoT eSIM 상용 출시 2곳, eSIM 전용 아이폰 12개국입니다. 그러나 국내 eSIM 점유율은 5% 미만이고 국내 아이폰에는 SIM 트레이가 남아 있어 국내 SIM 제작 잠식은 아직 나타나지 않았습니다.",
+   "checked": "2026-12-24",
+   "market": {
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "해외에서는 위협이 실제로 나타나고 있습니다. 브라질 SIM 제조사 Valid의 2026년 3분기 SIM 카드 출하가 전년 대비 8.2% 줄었고, AT&T·Eseye가 11월에 SGP.32 기반 IoT eSIM을 상용 출시했으며, 아이폰 18 Pro는 12개국에서 eSIM 전용으로 나왔습니다. 반면 한국은 eSIM 점유율이 5% 미만이고 국내 판매 아이폰에 SIM 트레이가 남아 있으며, 전 세계 실물 SIM 시장도 연 35억 개 규모로 커서 국내 SIM 제작 수요가 줄어드는 경로는 아직 뚜렷하지 않습니다.",
+    "cases": [
+     {
+      "who": "Valid Soluções(브라질 SIM 제조사)",
+      "what": "2026년 3분기 Mobile 부문 매출이 1억 3,820만 헤알로 전년 대비 11.9% 줄었고, SIM 카드 출하는 8,010만 개로 전년 대비 8.2% 줄었습니다(증권사 실적 분석 기준).",
+      "date": "2026-11-12",
+      "country": "브라질",
+      "name": "Genial Investimentos",
+      "url": "https://analisa.genialinvestimentos.com.br/acoes/VLID3/Valid-VLID3--Resultado-3T26-Operacao-Acima-do-Esperado-Aliquota-Cheia-Limita-o-Lucro"
+     },
+     {
+      "who": "AT&T",
+      "what": "GSMA SGP.32 규격의 기업 IoT eSIM 'AT&T Flexible SIM'을 상용 출시했습니다. 프로파일을 원격으로 개통·전환할 수 있어 실물 SIM 교체 필요가 줄어듭니다.",
+      "date": "2026-11-17",
+      "country": "미국",
+      "name": "AT&T",
+      "url": "https://about.att.com/story/2026/flexible-sim.html"
+     },
+     {
+      "who": "Eseye",
+      "what": "SGP.32 IoT eSIM 배포용 현지·권역 통신 프로파일을 제공하는 'AnyNet Select'를 상용 출시했습니다.",
+      "date": "2026-11-17",
+      "country": "영국(글로벌)",
+      "name": "IT Brief UK",
+      "url": "https://itbrief.co.uk/story/eseye-launches-anynet-select-for-sgp-32-iot-deployments"
+     },
+     {
+      "who": "Apple",
+      "what": "아이폰 18 Pro·Pro Max를 미국·캐나다·일본 등 12개국에서 eSIM 전용으로 출시했습니다. 대상 국가는 전작과 같아 늘지 않았고, 한국 판매분에는 SIM 트레이가 남아 있습니다.",
+      "date": "2026-09-09",
+      "country": "미국 등 12개국",
+      "name": "MacRumors",
+      "url": "https://www.macrumors.com/2026/09/09/iphone-18-pro-esim-only-countries/"
+     }
+    ],
+    "counter": [
+     {
+      "what": "국내 eSIM 점유율은 2026년 8월 말 전체 이동통신의 5% 미만이고, 정부의 재다운로드 수수료 인하·활성화 대책은 10월 시점에 발표 예정 단계였습니다.",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/10/15/2026101315051735184"
+     },
+     {
+      "what": "아프리카 등 선불 위주 시장은 eSIM 미지원 저가폰이 많아 실물 SIM이 당분간 중심으로 남을 것으로 분석됐고, 50개국 스마트폰의 eSIM 연결 비중은 2031년에도 29%로 전망됩니다.",
+      "name": "ITWeb",
+      "url": "https://www.itweb.co.za/article/bottlenecks-throttle-esim-advancement-in-africa/rW1xL75nkx8MRk6m"
+     },
+     {
+      "what": "2025년 전 세계 SIM 출하 40.8억 개 중 eSIM은 12.8%였고, 2030년에도 약 27%로 전망됩니다(2026년 6월 발표, 기간 밖 맥락).",
+      "name": "ABI Research",
+      "url": "https://www.abiresearch.com/press/smart-card-shipments-to-reach-8.46-billion-by-2030-as-esim-transition-reshapes-sim-and-new-issuance-strategies-redefine-the-payment-card-markets"
+     },
+     {
+      "what": "SGP.32 IoT eSIM도 eUICC 칩(플러그인·MFF2) 형태로 제조·공급되므로, 위협은 실물 칩이 사라지기보다 교체 물량이 줄고 가치가 원격관리 쪽으로 옮겨 가는 데 가깝습니다(기간 밖 맥락).",
+      "name": "Telenor IoT",
+      "url": "https://iot.telenor.com/press-release/telenor-iot-announces-commercial-availability-of-sgp-32-sim-cards-enabling-the-next-generation-of-global-iot-deployments/"
+     }
+    ],
+    "size": [
+     {
+      "value": "실물 SIM 약 35억 개, eSIM 약 6.05억 개(2025년)",
+      "what": "Trusted Connectivity Alliance 추산 2025년 기존 SIM 시장 규모와 eSIM 출하량(eSIM 전년 대비 +18%)",
+      "name": "IT Brief",
+      "url": "https://itbrief.news/story/global-esim-shipments-surge-as-traditional-sims-endure"
+     },
+     {
+      "value": "5%(2025년 말) → 10%(2026년 말 전망)",
+      "what": "GSMA Intelligence의 전 세계 스마트폰 eSIM 보급률(2030년에는 eSIM 연결이 실물 SIM보다 많아질 전망)",
+      "name": "GSMA",
+      "url": "https://www.gsma.com/solutions-and-impact/technologies/esim/gsma_resources/esim-mass-market-deployment-moves-from-forecast-to-fact/"
+     },
+     {
+      "value": "국내 eSIM 점유율 5% 미만(SK텔링크 MVNO eSIM 71.76만, 4.2%)",
+      "what": "2026년 8월 말 국내 eSIM 현황",
+      "name": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/10/15/2026101315051735184"
+     }
+    ],
+    "queries": [
+     "eSIM-only iPhone new countries 2026",
+     "Thales IDEMIA Valid SIM card shipments decline eSIM 2026",
+     "SGP.32 eSIM IoT commercial launch December 2026",
+     "eSIM-only Android phone launch no SIM tray Pixel Galaxy 2026",
+     "국내 eSIM 가입자 수 2026 알뜰폰 eSIM 비중",
+     "SIM card demand emerging markets prepaid physical SIM still dominant eSIM adoption slow 2026",
+     "과기정통부 e심 활성화 대책 발표 수수료 인하 2026년 10월",
+     "Valid Soluções 3Q26 mobile SIM revenue eSIM results",
+     "SGP.32 eSIM IoT launch November 2026 operator announces",
+     "Counterpoint eSIM smartphone shipments share Q3 2026",
+     "e심 재다운로드 무료 발급 수수료 인하 통신3사 시행"
+    ]
+   },
+   "next": {
+    "question": "과기정통부의 eSIM 수수료 인하·재다운로드 무료화 대책이 실제로 시행됐는지, 그리고 2027년 국내 출시 단말 중 eSIM 전용 모델이 나오는지 확인할 수 있습니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "verdict": "검증 전",
+     "note": "새 가설"
+    },
+    {
+     "date": "2026-12-24",
+     "verdict": "더 지켜봄",
+     "note": "첫 판정. 최근 90일 해외 현실화 사례 4건(Valid 출하 -8.2%, AT&T·Eseye SGP.32 상용, 아이폰 eSIM 전용)이지만 국내 eSIM 점유율은 5% 미만입니다."
+    }
+   ]
+  },
+  {
+   "id": "sms-otp-phaseout",
+   "kind": "위협",
+   "name": "금융권의 SMS OTP 퇴출 규제가 퍼지면서 국제 A2P 인증 문자 물량이 줄어든다",
+   "target": "국제전화",
+   "fit": "기존 사업",
+   "biz": [
+    "국제통신"
+   ],
+   "impact": "해외 은행·핀테크가 고위험 거래 인증을 앱 승인·생체인증으로 바꾸면 해당 국가로 보내는 국제 A2P 인증 문자 물량이 줄 수 있습니다. 은행 OTP 중 국제 경로를 타는 비중과 당사 국제 SMS 물량에 미치는 실제 영향은 확인하지 못했습니다.",
+   "defense": "해석상으로는 비금융(플랫폼·이커머스) 인증 문자와 앱 인증 실패 시 대체 문자 수요를 지키고, CPaaS 제휴로 메신저·RCS·통신망 기반 인증 같은 대체 채널을 함께 제공하는 방향을 검토할 수 있습니다.",
+   "signals": [
+    "2026-12-24-56"
+   ],
+   "created": "2026-12-24",
+   "verdict": "더 지켜봄",
+   "reason": "SMS OTP 퇴출을 실제로 시행한 시장은 4곳(UAE·필리핀·싱가포르·말레이시아)이지만 최근 90일 신규 시행은 0곳(태국은 초안)입니다. 인증 SMS 트래픽 -41%(2024→2029)는 전망치이고 Sinch 3분기 유기적 성장률은 +5%이며, 한국 당국의 검토 사례도 찾지 못했습니다.",
+   "checked": "2026-12-24",
+   "market": {
+    "period": "2026.09.25 ~ 2026.12.24",
+    "summary": "금융권 SMS OTP 퇴출 규제는 UAE(2026-03-31 마감), 필리핀(2026-06-25부터 고위험 거래), 싱가포르·말레이시아(2024년 완료)에서 이미 시행되고 있습니다. 다만 최근 90일 안에 새로 시행된 사례는 찾지 못했고 태국은 초안 공청회 단계입니다. GSMA Intelligence는 인증 SMS 트래픽이 2029년까지 41% 줄 것으로 전망했지만, Sinch·Twilio의 2026년 3분기 실적에서는 인증 문자 감소가 확인되지 않았고 한국 금융당국의 SMS 인증 축소 검토도 찾지 못했습니다.",
+    "cases": [
+     {
+      "who": "UAE 중앙은행(CBUAE)·주요 은행",
+      "what": "중앙은행 고시에 따라 은행들이 SMS·이메일 OTP를 단계적으로 없앴습니다. 2026-01-06부터 주요 은행의 온라인 카드 결제 인증은 은행 앱으로만 진행되며, 전면 마감은 2026-03-31입니다.",
+      "date": "2026-01",
+      "country": "아랍에미리트",
+      "name": "Biometric Update",
+      "url": "https://www.biometricupdate.com/202601/biometrics-replacing-sms-otps-for-uae-online-transactions"
+     },
+     {
+      "who": "UAE 은행권(시행 후 현황)",
+      "what": "마감 뒤 앱 승인 방식이 자리 잡았으나, 일부 은행은 SMS OTP와 앱 승인 중 고객이 고르게 하고 있습니다.",
+      "date": "2026-09-17",
+      "country": "아랍에미리트",
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/amp/story/living-in-uae%2Fbanking%2Fuae-banking-explained-how-online-payment-verification-works-without-sms-otps-1.500677143"
+     },
+     {
+      "who": "필리핀 중앙은행(BSP)",
+      "what": "2026-06-25부터 대상 은행·e-월렛은 고위험 거래(제3자 이체, 온라인 송금, 카드 결제 등)에 SMS·이메일 OTP를 쓸 수 없습니다. 저위험 거래에는 SMS OTP가 계속 허용됩니다.",
+      "date": "2026-06-25",
+      "country": "필리핀",
+      "name": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/06/25/bsp-no-more-sms-email-otps"
+     },
+     {
+      "who": "인도 중앙은행(RBI)",
+      "what": "2026-04-01부터 디지털 결제에 2개 이상의 인증 요소를 의무화했습니다. SMS OTP는 허용 요소로 남아 있어 금지가 아니라 의존도를 낮추는 규제입니다.",
+      "date": "2026-04-01",
+      "country": "인도",
+      "name": "Entrepreneur India",
+      "url": "https://india.entrepreneur.com/news-and-trends/rbis-new-rules-for-enhanced-digital-payment-security-move/497665"
+     },
+     {
+      "who": "싱가포르 MAS·말레이시아 BNM",
+      "what": "(기간 이전 맥락) 싱가포르는 소매은행 로그인용 SMS OTP를 디지털 토큰으로 대체했고, 말레이시아는 2024년 9월까지 앱 기반 인증으로 옮겼습니다(인증 솔루션 업체 정리 자료).",
+      "date": "2026-07-29",
+      "country": "싱가포르·말레이시아",
+      "name": "u2opia",
+      "url": "https://www.u2opia.com/blog/sms-otp-ban-global-tracker"
+     }
+    ],
+    "counter": [
+     {
+      "what": "Sinch의 2026년 3분기 순매출은 유기적으로 5% 늘었고 OTP·인증 문자 감소 언급은 없었습니다.",
+      "name": "Sinch(Placera)",
+      "url": "https://www.placera.se/pressmeddelanden/sinch-sinch-reports-third-quarter-2026-results-continued-profitable-growth-with-americas-as-the-engine-20261105"
+     },
+     {
+      "what": "규제는 고위험 거래에 한정되고 SMS가 대체 수단으로 남는 경우가 많으며, 태국은 아직 초안이고 SMS 알림은 계속 허용합니다.",
+      "name": "Modern Expat Magazine",
+      "url": "https://modernexpatmagazine.com/articles/thailand-sms-otp-bank-transfers-draft-rules-what-changes"
+     },
+     {
+      "what": "A2P SMS 시장은 2026년 542.2억 달러에서 2031년 650.5억 달러로 커지고, 인증·보안 용도가 가장 빨리 성장할 것으로 전망돼 비금융 OTP가 금융권 감소를 상쇄할 수 있습니다.",
+      "name": "Mordor Intelligence",
+      "url": "https://www.mordorintelligence.com/industry-reports/a2p-sms-market"
+     },
+     {
+      "what": "인증 SMS 감소에는 금융 규제보다 국제 착신 요금 인상, 트래픽 부풀리기 사기, 메신저·네트워크 API 전환 같은 요인이 함께 작용해 규제 영향만 떼어 내기 어렵습니다.",
+      "name": "Mobile Ecosystem Forum",
+      "url": "https://mobileecosystemforum.com/2026/09/30/how-escalating-sms-rates-squeeze-a2p-revenue/"
+     }
+    ],
+    "size": [
+     {
+      "value": "1.43조 건 → 약 8,380억 건(-41%)",
+      "what": "전 세계 인증 SMS 트래픽 전망(2024→2029, GSMA Intelligence 2026년 11월 보고서 인용, 전망치)",
+      "name": "TelecomLead",
+      "url": "https://telecomlead.com/telecom-services/gsma-sms-otp-revenue-to-fall-to-9-6-billion-by-2029-as-network-authentication-apis-target-14-billion-market-128648?amp=1"
+     },
+     {
+      "value": "SMS 42% / WhatsApp 42%",
+      "what": "OTP 퇴출 뒤 UAE 인증 트래픽의 채널 비중",
+      "name": "Mobile Ecosystem Forum",
+      "url": "https://mobileecosystemforum.com/2026/09/30/how-escalating-sms-rates-squeeze-a2p-revenue/"
+     }
+    ],
+    "queries": [
+     "UAE Central Bank SMS OTP phase out 2026 banks",
+     "RBI authentication directions 2026 SMS OTP alternative factors April 2026",
+     "Bangko Sentral OTP ban banks e-wallets deadline",
+     "Sinch Q3 2026 results SMS messaging revenue OTP authentication decline",
+     "A2P SMS authentication traffic decline 2026 banks OTP regulation CPaaS",
+     "금융위원회 SMS 인증 문자 OTP 축소 2026",
+     "Bank Negara Malaysia SMS OTP phase out 2026 Indonesia OJK Thailand SMS OTP",
+     "central bank bans SMS OTP banks December 2026",
+     "금융감독원 문자 인증번호 SMS 본인인증 폐지 검토 보이스피싱",
+     "A2P SMS market growth 2026 OTP volume still growing fallback e-commerce",
+     "Twilio Q3 2026 earnings Verify SMS messaging volume international"
+    ]
+   },
+   "next": {
+    "question": "당사 국제 SMS 물량 중 해외 금융기관 인증 문자 비중은 얼마이고, UAE·필리핀 시행 시점(2026-03, 2026-06) 전후로 해당 국가 관련 물량이 실제로 줄었는지 확인할 수 있습니까?"
+   },
+   "history": [
+    {
+     "date": "2026-12-24",
+     "verdict": "검증 전",
+     "note": "새 가설"
+    },
+    {
+     "date": "2026-12-24",
+     "verdict": "더 지켜봄",
+     "note": "첫 판정. SMS OTP 퇴출 시행 시장은 4곳이지만 최근 90일 신규 시행은 0곳이고 물량 감소는 전망치뿐입니다."
+    }
    ]
   }
  ],
@@ -1997,15 +2442,12 @@
   "2026-12-16-54",
   "2026-12-16-55",
   "2026-12-17-55",
-  "2026-12-18-54",
   "2026-12-18-55",
   "2026-12-21-51",
-  "2026-12-22-51",
   "2026-12-23-51",
   "2026-12-23-53",
   "2026-12-23-54",
   "2026-12-24-51",
-  "2026-12-24-54",
   "2026-12-24-55"
  ],
  "changes": [
@@ -2160,6 +2602,41 @@
      "kind": "판정 변경",
      "id": "mvno-retention-shift",
      "text": "첫 판정 더 지켜봄. 상시 상품 개편은 2곳(Sky Mobile·헬로모바일)뿐이고 나머지는 한시 프로모션이며, 국내는 할인 상품의 52%가 7개월 안에 끝나는 유치형 구조가 여전합니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "kind": "새 가설",
+     "id": "pqc-sim-transition",
+     "text": "양자내성암호(PQC) 전환이 보안칩과 통신 시그널링으로 확산되어, 통신 SIM·SIM O/S에도 PQC 알고리즘 탑재와 원격 교체 요구가 생긴다 (연결 분석 2건)"
+    },
+    {
+     "kind": "새 가설",
+     "id": "esim-physical-sim-decline",
+     "text": "(위협) 관광객 QR eSIM 판매와 IoT eSIM 원격 관리(SGP.32)가 퍼지면서 실물 SIM 카드 제작 수요가 줄어든다 (연결 분석 2건, 위협 시그널을 기회 가설 여행 eSIM에서 옮김)"
+    },
+    {
+     "kind": "새 가설",
+     "id": "sms-otp-phaseout",
+     "text": "(위협) 금융권의 SMS OTP 퇴출 규제가 퍼지면서 국제 A2P 인증 문자 물량이 줄어든다 (연결 분석 1건, 중요도 4, 위협 시그널을 기회 가설 A2P에서 옮김)"
+    },
+    {
+     "kind": "판정 변경",
+     "id": "pqc-sim-transition",
+     "text": "검증 전 → 더 지켜봄. 최근 90일 PQC SIM 실제 상용 출시는 0곳이고 시범·시험 2건(IDEMIA-KT 국방 시범, Orange 프로비저닝 시험)입니다."
+    },
+    {
+     "kind": "판정 변경",
+     "id": "esim-physical-sim-decline",
+     "text": "(위협) 검증 전 → 더 지켜봄. 최근 90일 해외 현실화 사례 4건(Valid 출하 -8.2%, AT&T·Eseye SGP.32 상용, 아이폰 eSIM 전용)이지만 국내 eSIM 점유율은 5% 미만입니다."
+    },
+    {
+     "kind": "판정 변경",
+     "id": "sms-otp-phaseout",
+     "text": "(위협) 검증 전 → 더 지켜봄. SMS OTP 퇴출 시행 시장은 4곳이지만 최근 90일 신규 시행은 0곳이고 물량 감소는 전망치뿐입니다."
     }
    ]
   }
