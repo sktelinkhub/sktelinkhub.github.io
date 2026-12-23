@@ -636,7 +636,22 @@ a.is-read:hover{opacity:.85}
 .hv-card.hv-no{border-top-color:var(--line);opacity:.75}
 .hv-card.hv-no:hover{opacity:1}
 /* 기회 보드 요약 카드 + 가설 보고서 페이지 */
-.th-board .th-grid{align-items:start}
+.th-board .th-grid{align-items:stretch}
+.th-board .hv-card .hv-foot{margin-top:auto}
+.hv-car>h2,.hv-car>summary{display:flex;align-items:center;flex-wrap:wrap}
+.hv-car>summary{list-style:none}.hv-car>summary::-webkit-details-marker{display:none}
+.hv-car>summary::before{content:"▸";margin-right:6px}.hv-car[open]>summary::before{content:"▾"}
+.hv-nav,.th-sec>h2 .hv-nav,.th-fold>summary .hv-nav{margin-left:auto;display:inline-flex;align-items:center;gap:8px}
+.th-sec>h2 .hv-nav .hv-pos,.th-fold>summary .hv-nav .hv-pos{font-size:13px;color:var(--mute);margin:0;min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.hv-nav button{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.hv-nav button:hover:not(:disabled){background:var(--hov)}
+.hv-nav button:disabled{opacity:.3;cursor:default}
+.hv-nav button:focus-visible,.hv-track:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+.th-board .hv-track{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/3);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.th-board .hv-track::-webkit-scrollbar{display:none}
+.th-board .hv-track>*{scroll-snap-align:start}
+@media(max-width:1000px){.th-board .hv-track{grid-auto-columns:calc((100% - 16px)/2)}}
+@media(max-width:600px){.th-board .hv-track{grid-auto-columns:88%;grid-template-columns:none}}
 .hv-card h3 a{color:inherit;text-decoration:none}
 .hv-card h3 a:hover{text-decoration:underline}
 .hv-act{margin:0;font-size:14px;line-height:1.6}

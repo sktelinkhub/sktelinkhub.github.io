@@ -568,7 +568,13 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
         return [byid[i] for i in h.get("signals", []) if i in byid]
     def grid(lst):
         lst = sorted(lst, key=lambda h: (-(len(h.get("market", {}).get("cases") or [])), -len(h.get("signals", []))))
-        return '<div class="th-grid">' + "".join(hcard(h, sigs_of(h), O, R) for h in lst) + "</div>"
+        cards = "".join(hcard(h, sigs_of(h), O, R) for h in lst)
+        # 판정별 3장씩 좌우 이동 (사용자 요청, 2026-12-23). 3장 이하면 버튼 없음.
+        if len(lst) <= 3:
+            return "", '<div class="th-grid">' + cards + "</div>"
+        nav = (f'<span class="hv-nav" aria-label="가설 넘기기"><button type="button" class="hv-prev" aria-label="이전" disabled><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+               f'<span class="hv-pos">1–3 / {len(lst)}</span><button type="button" class="hv-next" aria-label="다음"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>')
+        return nav, '<div class="th-grid hv-track" tabindex="0">' + cards + "</div>"
     desc = {"추진 검토": "시장에서 여러 사업자의 실제 출시가 확인되고, 우리 사업과 연결 경로가 분명한 가설",
             "현실화 중": "우리 사업을 잠식하는 흐름이 실제 사례로 확인되어 대응 준비가 필요한 위협",
             "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
@@ -584,10 +590,11 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
             if not g:
                 continue
             cls = dict(HYP_VERDICTS).get(v, "new")
+            nav, tr = grid(g)
             if v == "기각":
-                out.append(f'<details class="th-sec th-fold"><summary>기각 <span>{len(g)}</span> <small>{desc[v]}</small></summary>{grid(g)}</details>')
+                out.append(f'<details class="th-sec th-fold hv-car"><summary>기각 <span>{len(g)}</span> <small>{desc[v]}</small>{nav}</summary>{tr}</details>')
             else:
-                out.append(f'<section class="th-sec"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(g)}</span></h2>{grid(g)}</section>')
+                out.append(f'<section class="th-sec hv-car"><h2><span class="hv-v hv-{cls}">{v}</span> <span>{len(g)}</span>{nav}</h2>{tr}</section>')
         body = "".join(out) or f'<p class="empty-msg">{empty}</p>'
         hid = ' hidden' if key == "threat" else ''
         return f'<div class="hv-pane" id="pane-{key}" role="tabpanel" aria-labelledby="tab-{key}"{hid}>{body}</div>', groups
@@ -600,8 +607,11 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     tabs = ('<div class="hv-tabs" role="tablist">'
             f'<button type="button" class="hv-tab on" id="tab-opp" role="tab" aria-selected="true" data-k="opp">기회 가설 <span>{len(opps_l)}</span></button>'
             f'<button type="button" class="hv-tab hv-tab-risk" id="tab-threat" role="tab" aria-selected="false" data-k="threat">위협 가설 <span>{len(thr_l)}</span></button></div>')
+    carjs = """<script>(function(){document.querySelectorAll('.hv-car').forEach(function(c){var t=c.querySelector('.hv-track');if(!t)return;var p=c.querySelector('.hv-prev'),n=c.querySelector('.hv-next'),pos=c.querySelector('.hv-pos'),k=t.children.length;function step(){var a=t.children[0],b=t.children[1];return b?b.offsetLeft-a.offsetLeft:t.clientWidth;}function per(){return Math.max(1,Math.round(t.clientWidth/step()));}function upd(){var s=step(),i=Math.round(t.scrollLeft/s),m=per(),e=Math.min(k,i+m);pos.textContent=(m>1?(i+1)+'–'+e:(i+1))+' / '+k;p.disabled=i<=0;n.disabled=e>=k;}function go(d,ev){ev.preventDefault();ev.stopPropagation();var s=step(),m=per(),i=Math.round(t.scrollLeft/s),j=d>0?Math.min(i+m,k-m):(i%m?Math.floor(i/m)*m:i-m);t.scrollTo({left:Math.max(0,j)*s,behavior:'smooth'});}p.addEventListener('click',function(e){go(-1,e);});n.addEventListener('click',function(e){go(1,e);});var r;t.addEventListener('scroll',function(){cancelAnimationFrame(r);r=requestAnimationFrame(upd);});window.addEventListener('resize',upd);c.addEventListener('toggle',upd);t.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1,e);if(e.key==='ArrowLeft')go(-1,e);});upd();});document.querySelectorAll('.hv-tab').forEach(function(b){b.addEventListener('click',function(){window.dispatchEvent(new Event('resize'));});});})();</script>"""
     tabjs = """<script>(function(){var b=document.querySelectorAll('.hv-tab');function show(k,push){b.forEach(function(t){var on=t.dataset.k===k;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);document.getElementById('pane-'+t.dataset.k).hidden=!on;});if(push)history.replaceState(null,'',k==='threat'?'#threat':location.pathname+location.search);}b.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.k,true);});});if(location.hash==='#threat')show('threat');window.addEventListener('hashchange',function(){show(location.hash==='#threat'?'threat':'opp');});})();</script>"""
-    secs = [tabs, opp_html, thr_html, tabjs]
+    # 모든 가설 카드를 가장 큰 카드 높이로 통일 (사용자 요청, 2026-12-23). 숨은 탭·접힌 기각도 함께 잰다.
+    eqjs = """<script>(function(){var cs=document.querySelectorAll('.th-board .hv-card');function eq(){var hid=[],cl=[];document.querySelectorAll('.hv-pane[hidden]').forEach(function(p){p.hidden=false;p.style.visibility='hidden';p.style.position='absolute';p.style.width=p.parentNode.clientWidth+'px';hid.push(p);});document.querySelectorAll('.th-board details:not([open])').forEach(function(d){d.open=true;cl.push(d);});cs.forEach(function(c){c.style.height='';});var m=0;cs.forEach(function(c){m=Math.max(m,c.offsetHeight);});cs.forEach(function(c){c.style.height=m+'px';});cl.forEach(function(d){d.open=false;});hid.forEach(function(p){p.hidden=true;p.style.visibility='';p.style.position='';p.style.width='';});}eq();var r;window.addEventListener('resize',function(){clearTimeout(r);r=setTimeout(eq,150);});if(document.fonts)document.fonts.ready.then(eq);})();</script>"""
+    secs = [tabs, opp_html, thr_html, tabjs, carjs, eqjs]
     groups = og
     un = [byid[i] for i in H.get("unassigned", []) if i in byid]
     seen = {i for h in hs for i in h.get("signals", [])} | set(H.get("unassigned", []))
