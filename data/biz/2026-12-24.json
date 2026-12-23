@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-24",
+ "issue": 19,
+ "range": "2026.12.23 ~ 12.24",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "roaming",
+   "headline": "로밍 국가 확대를 통한 여행 eSIM 대비 출국 고객 방어",
+   "score": 3,
+   "market": [
+    "나이지리아 통신사 Globacom(Glo)이 데이터 로밍 국가를 90개 늘려 131개국으로 넓혔다고 12월 23일 현지 매체 ThisDay가 보도했습니다. 회사는 가장 가까운 경쟁사의 로밍 국가가 51개라고 밝혔으며, 1일 100MB 2,500나이라부터 45일 6.5GB 5만 나이라까지의 데이터 묶음과 음성·문자·데이터를 합친 결합 묶음을 함께 내놓았습니다. 연말 귀국 고객에게는 해외에서 쓴 종량 로밍 데이터의 5배(499MB 초과 시 10배)를 7일짜리 국내 데이터로 돌려주는 혜택도 붙였습니다.",
+    "같은 주에 파키스탄 Jazz도 UAE du와 양방향 5G 로밍, 싱가포르 Singtel 고객 대상 인바운드 5G 로밍을 12월 24일부터 연다고 밝혔습니다. 신흥시장 통신사들이 로밍을 '국가 수·세대(5G)·묶음 요금'으로 다시 상품화하는 흐름이며, 그 뒤에는 Wholesale 로밍 협정과 IPX·허브 사업자의 연결이 받쳐 줘야 합니다. 다만 Glo는 제휴 통신사와 커버리지 품질은 공개하지 않았습니다."
+   ],
+   "implications": [
+    "통신사 리테일 로밍이 국가 수와 귀국 후 보상으로 여행 eSIM에 맞서기 시작했습니다. 로밍 협정 수가 곧 상품 경쟁력이 되므로 국가 수를 빠르게 늘려 주는 허브형 Wholesale 로밍·IPX 사업자의 역할이 커집니다.",
+    "5G 로밍이 신흥시장 회랑(남아시아·걸프·동남아)으로 내려오면서 시그널링·정산(BCE) 검증 수요도 함께 늘어납니다. SK텔링크는 국제통신 제휴망 안에서 이들 지역 사업자와의 협정·트래픽 흐름 변화를 점검할 필요가 있습니다.",
+    "여행 eSIM은 당사 미보유 분야이므로, 이 흐름은 우리 국제통신(국제전화·국제 SMS) 트래픽을 쓰는 해외 사업자들의 로밍 전략 변화로 보는 것이 맞습니다."
+   ],
+   "cases": [
+    {
+     "who": "Jazz·du",
+     "what": "파키스탄 Jazz가 UAE du와 양방향 5G 로밍을, 싱가포르 Singtel 고객에게는 인바운드 5G 로밍을 2026년 12월 24일부터 제공한다고 12월 22일 밝혔습니다. 속도·요금은 공개하지 않았습니다.",
+     "name": "ProPakistani",
+     "url": "https://propakistani.pk/2026/12/22/jazz-expands-international-5g-roaming-with-uaes-du-and-singapores-singtel"
+    },
+    {
+     "who": "e&",
+     "what": "UAE e&의 Carrier & Wholesale 부문이 2026년 2월 IPX 플랫폼에 SEPP를 붙여 5G SA 로밍을 상용화하고, Tata Communications와 SEPP 간 시험을 마쳤습니다.",
+     "name": "Teletimes International",
+     "url": "https://teletimesinternational.com/2026/e-carrier-wholesale-5g-standalone-for-roaming/"
+    }
+   ],
+   "opportunity": "신흥시장 로밍 확대 사업자와 협력 점검",
+   "opp_detail": {
+    "target": "국제전화",
+    "partner": "로밍 국가를 넓히는 아프리카·남아시아 통신사와 이들을 잇는 IPX·로밍 허브 사업자",
+    "model": "기존 국제통신 제휴 관계 안에서 음성·SMS 착신 협정과 함께 로밍 관련 시그널링·트래픽 협력을 묶어 제안하는 방식",
+    "next": "당사 국제전화·국제 SMS 트래픽 상위 국가 중 최근 로밍을 넓힌 사업자를 추려 협정 현황을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Globacom",
+     "role": "주체",
+     "country": "나이지리아"
+    },
+    {
+     "name": "Jazz",
+     "role": "사례",
+     "country": "파키스탄"
+    },
+    {
+     "name": "du",
+     "role": "사례",
+     "country": "UAE"
+    },
+    {
+     "name": "Singtel",
+     "role": "사례",
+     "country": "싱가포르"
+    },
+    {
+     "name": "e&",
+     "role": "사례",
+     "country": "UAE"
+    },
+    {
+     "name": "Tata Communications",
+     "role": "사례",
+     "country": "인도"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/23/glo-extends-data-roaming-destinations-to-131-countries/"
+    },
+    {
+     "name": "Encomium",
+     "url": "https://encomium.ng/glo-takes-data-roaming-service-to-131-countries/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Truecaller, 2026년 나이지리아에서 스팸 전화 489억 건 차단",
+     "name": "TechTrends KE",
+     "url": "https://techtrendske.co.ke/2026/12/23/truecaller-blocked-48-9-billion-spam-calls-in-nigeria-in-2026",
+     "note": "1~12월 중순 스팸 692억 건 식별, 71% 차단 — 국제 음성 사기 규모 참고"
+    },
+    {
+     "title": "Telia, 스웨덴 첫 개인 고객 국제전화 착신 전면 차단 기능",
+     "name": "Telecompaper",
+     "url": "https://www.telecompaper.com/news/telia-enables-international-call-blocking-for-swedish-consumer-mobile-subscribers--1590655",
+     "note": "국제전화 3건 중 1건이 사기 위험이라는 통신사 판단 — 국제 착신 음성 수요에 영향"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "spectrum_policy",
+   "headline": "대가 면제형 D2D 면허로 앞당기는 위성사 직접 시장 진입",
+   "score": 3,
+   "market": [
+    "엘살바도르 통신 규제기관이 12월 21일 결의(T-1117-2026)로 SpaceX에 Starlink 휴대폰 직접 연결(D2C) 서비스용 전국·비독점 10년 사업권을 내줬다고 12월 23일 TeslaNorth 등이 보도했습니다. L·S 대역에서 상·하향 각 77.5MHz를 배정했고, 전통적인 전화가 아닌 공중 인터넷 서비스에만 쓰는 조건으로 최초 사업권료와 연간 주파수 이용료를 면제했습니다. 앞서 10월 의회가 주파수 이용료 면제를 이동위성 인터넷까지 넓힌 데 따른 것입니다.",
+    "그동안 D2D는 주로 지상 통신사가 자사 주파수를 위성사에 빌려주는 제휴 방식으로 열렸지만, 이번 건은 위성사가 국가로부터 직접 이동위성 대역 사업권을 받는 사례입니다. 다만 출시 시점·요금·현지 통신사 제휴 여부는 아직 공개되지 않았습니다."
+   ],
+   "implications": [
+    "규제기관이 위성사에 직접 D2C 사업권을 주고 대가까지 면제하면, 위성사는 통신사를 거치지 않고 소비자·기업에 바로 다가갈 수 있습니다. 통신사·재판매 사업자에게는 위성 서비스의 '유통 독점'이 약해질 수 있다는 신호입니다.",
+    "반대로 현지 통신사 제휴 없이 출발한 D2D도 결국 번호·과금·고객 지원이 필요하므로, 재판매 사업자가 맡을 수 있는 역할(가입·과금·B2B 패키지)은 남습니다. SK텔링크는 스타링크 망 재판매 사업자로서 국내 D2D 제도 논의가 '통신사 제휴형'인지 '위성사 직접형'인지에 따라 역할이 달라짐을 점검할 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Kyivstar",
+     "what": "우크라이나 Kyivstar가 2026년 12월 21일 Starlink Direct to Cell로 지상망이 없는 곳에서도 정부 앱 Diia를 쓸 수 있게 시험 개방했습니다. 메신저·지도에 이어 공공 앱까지 위성 저속 데이터 대상이 넓어졌습니다.",
+     "name": "Forbes Ukraine",
+     "url": "https://forbes.ua/ru/news/kiyivstar-vidkriv-abonentam-dostup-do-diyi-cerez-suputnikovii-zviazok-starlink-bez-mobilnogo-pokrittia-21122026-44791"
+    },
+    {
+     "who": "Airtel Africa",
+     "what": "Airtel Africa가 2025년 12월 SpaceX와 제휴해 14개 진출국에서 Starlink Direct-to-Cell을 2026년부터 도입하기로 했습니다. 통신사 제휴형 D2D의 대표 사례입니다.",
+     "name": "Ecofin Agency",
+     "url": "https://www.ecofinagency.com/news-digital/1712-51483-airtel-africa-partners-with-spacex-to-roll-out-starlink-direct-to-cell"
+    }
+   ],
+   "opportunity": "국내 D2D 제도 방향에 따른 재판매 역할 점검",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "Starlink 등 D2D 위성사, 위성 연결이 필요한 공공·산업 고객",
+    "model": "위성사가 직접 사업권을 받는 구조에서도 필요한 가입·과금·B2B 패키지 운영을 재판매 사업자가 맡는 방식",
+    "next": "국내 이동위성 대역·D2D 관련 제도 논의 현황과 위성사 직접 사업권 가능성을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Starlink",
+     "role": "주체",
+     "country": "미국"
+    },
+    {
+     "name": "Kyivstar",
+     "role": "사례",
+     "country": "우크라이나"
+    },
+    {
+     "name": "Airtel Africa",
+     "role": "사례",
+     "country": "아프리카"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TeslaNorth",
+     "url": "https://teslanorth.com/2026/12/23/starlink-el-salvador-direct-to-cell-concession/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "SK텔링크·한전 전력연구원, 스타링크 기반 작업차량 AI 안전관리 협약",
+     "name": "디지털투데이",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724971",
+     "note": "스타링크·LTE·TVWS를 묶은 차량 게이트웨이로 산간·도서 지역 작업 안전을 원격 관리(12월 23일 보도)"
+    },
+    {
+     "title": "SpaceSail, 브라질 상용 서비스 2027년 상반기로 목표 재설정",
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21306-spacesail-sets-new-deadline-to-begin-satcoms-service-in-brazil.html",
+     "note": "중국 LEO 사업자의 중남미 진출 일정 — Starlink 경쟁 구도 참고"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "MVNO",
+   "topic": "security_cx",
+   "headline": "외국인 개통 제재 강화에 따른 MVNO 유통 관리 비용 증가",
+   "score": 4,
+   "market": [
+    "방송미디어통신위원회가 12월 23일 전체회의에서 외국인 선불 알뜰폰 개통 때 본인확인을 소홀히 하거나 부가서비스에 일괄 가입시킨 알뜰폰 8개사에 과징금 총 5억6600만 원과 시정명령을 의결했다고 디지털데일리가 보도했습니다. 스마텔(2억2900만 원)·토스모바일(1억6200만 원) 등 6개사는 2024년 매장에서 여권 사본만으로 외국인 선불폰을 개통하면서 사업자 측 재확인을 하지 않았고, 조이텔은 유통점의 외국인 명의 도용 대량 개통을 관리하지 못했으며, 더피엔엘은 동의 없는 부가서비스 일괄 가입과 기부요금제 고지 누락이 지적됐습니다.",
+    "시정명령은 유통점 관리·감독 기준과 모니터링 체계 마련, 본사·유통점 직원 정기 교육입니다. 유통점의 위반도 위탁한 사업자의 책임으로 본 것이 핵심으로, 외국인 선불 개통처럼 대포폰 위험이 큰 영역에서 MVNO가 유통망까지 통제해야 하는 부담이 커졌습니다. 해외에서도 미국 FCC의 SIM 교체·번호이동 사기 방지 규칙이 12월 17~18일부터 MVNO에까지 적용되는 등 같은 방향의 의무가 늘고 있습니다."
+   ],
+   "implications": [
+    "외국인 선불 개통은 MVNO의 주요 틈새 시장이지만, 이제는 '얼마나 많이 개통하느냐'보다 '유통점까지 검증 체계를 갖췄느냐'가 사업 지속 조건이 됐습니다. 검증 자동화와 유통점 모니터링에 투자한 사업자가 규제 리스크 면에서 유리해집니다.",
+    "부가서비스 일괄 가입 제재는 ARPU를 올리는 손쉬운 방식이 막히고 있음을 보여 줍니다. 부가서비스는 명확한 동의와 고지를 전제로 한 상품 설계가 필요합니다.",
+    "SK텔링크 MVNO는 외국인·선불 개통 절차, 위탁 유통점 관리 기준, 부가서비스 가입 동의 절차를 이번 의결 기준으로 다시 점검할 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Visible·US Mobile·Mint Mobile",
+     "what": "미국 FCC SIM 교체·번호이동 사기 방지 규칙 시행(2026년 12월 17~18일)에 맞춰 Visible은 30분 대기 후 해제되는 회선 잠금, US Mobile은 2단계 인증 기반 보안 강화, Mint Mobile은 번호 잠금을 갖췄습니다. 규칙은 선불·후불 MVNO에도 적용됩니다.",
+     "name": "BestMVNO",
+     "url": "https://bestmvno.com/featured/fcc-sim-swap-port-out-fraud-compliance-deadlines/"
+    },
+    {
+     "who": "파키스탄 통신사",
+     "what": "파키스탄 통신청(PTA)이 2026년 10월 사기 SIM과 연결 단말(IMEI)을 즉시 차단하고, 무효 신분증에 묶인 SIM은 5일 안에 차단하며, 국가 신분 데이터베이스(NADRA)와 자동 연동하도록 통신사에 의무를 부과했습니다.",
+     "name": "PhoneWorld",
+     "url": "https://www.phoneworld.com.pk/pta-sim-verification-rules-fraud-sims-deceased-owners-cnic/"
+    }
+   ],
+   "opportunity": "외국인·선불 개통 검증 체계 선제 정비",
+   "opp_detail": {
+    "target": "MVNO",
+    "partner": "신분증 진위확인·얼굴 대조 등 본인확인 솔루션 기업, 위탁 유통점",
+    "model": "개통 단계 자동 검증과 유통점 모니터링을 갖춰 외국인 선불 시장에서 규제 리스크가 낮은 사업자로 차별화",
+    "next": "당사 외국인 선불 개통 경로별(매장·온라인) 본인확인 절차와 위탁 유통점 관리 기준을 이번 의결 내용과 대조합니다."
+   },
+   "players": [
+    {
+     "name": "스마텔",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "토스모바일",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "더피엔엘",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "Visible",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "US Mobile",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Mint Mobile",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026122318082503680"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Mad Monkey 호스텔, Atli AI 기반 자체 브랜드 여행 eSIM 출시",
+     "name": "TTR Weekly",
+     "url": "https://www.ttrweekly.com/site/2026/12/atli-ai-and-mad-monkey-hostels-launch-esim/",
+     "note": "비통신 여행 브랜드가 화이트라벨 플랫폼으로 통신 상품을 직접 판매(여행 eSIM 상한으로 참고 뉴스 처리)"
+    },
+    {
+     "title": "FCC SIM 교체 보호 규칙 시행…통신사는 무료 잠금 제공해야",
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/332807/20261221/fcc-sim-swap-protection-rules-start-carriers-must-offer-free-locks-need-not-enable-them.htm",
+     "note": "MVNO·선불 포함, 무료 잠금·즉시 통지·3년 기록 보관 의무"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SMART_CARD",
+   "topic": "card_os",
+   "headline": "PQC 보안칩 양산 전환이 부르는 SIM O/S 암호 교체 수요",
+   "score": 3,
+   "market": [
+    "독일 반도체 기업 Infineon이 보안·마이크로컨트롤러 제품군에서 양자내성암호(PQC) 대응 제품의 출하 수량이 2026~2031 회계연도에 연평균 50% 넘게 늘어 10억 유로 규모 사업이 될 것이라고 밝혔다고 12월 23일 Bisinfotech 등이 보도했습니다. 대상에는 보안 컨트롤러 TEGRION, OPTIGA TPM, PSOC·AURIX·TRAVEO 마이크로컨트롤러가 포함됩니다. Infineon은 2017년 상용 스마트카드 칩에서 양자내성 키 교환을 시연했고, 2024년에는 PQC를 구현한 보안 컨트롤러로 첫 CC(Common Criteria) 인증을 받았다고 설명했습니다.",
+    "미국 NIST와 독일 BSI가 PQC 전환 일정을 앞당겨야 한다고 요구하는 가운데, 보안칩 최대 공급사가 PQC를 연구 과제가 아닌 매출 사업으로 내세운 것입니다. 다만 이번 발표는 SIM·결제카드를 직접 언급하지 않았고 출하 기준 수량도 공개하지 않았으므로, SIM·카드 제조 수요로의 연결은 해석입니다."
+   ],
+   "implications": [
+    "보안칩 공급사가 PQC 양산 체제로 넘어가면, 칩 위에서 도는 SIM·카드 O/S도 PQC 알고리즘 탑재와 원격 교체(암호 민첩성)를 요구받게 됩니다. 칩만 바꿔서는 끝나지 않고 O/S·발급 시스템까지 바뀌어야 하는 전환입니다.",
+    "국내에서는 NIST 알고리즘과 함께 국산 KpqC 알고리즘 지원이 공공·국방 수요의 조건이 될 수 있어, SIM O/S를 직접 가진 사업자에게 차별화 기회가 됩니다.",
+    "SK텔링크 스마트카드 사업은 보유 칩 공급처의 PQC 로드맵과 자사 SIM O/S의 PQC·KpqC 대응 계획을 맞춰 볼 시점입니다."
+   ],
+   "cases": [
+    {
+     "who": "IDEMIA·KT",
+     "what": "IDEMIA Secure Transactions가 2026년 10월 과기정통부·KISA의 PQC 시범전환 사업에서 KT와 함께 NIST와 국산 KpqC 알고리즘을 모두 담은 양자내성 SIM·eSIM을 국방 통신에 적용한다고 밝혔습니다.",
+     "name": "IDEMIA",
+     "url": "https://www.idemia.com/press-release/idemia-secure-transactions-collaborates-kt-advancing-post-quantum-security-south-koreas-defense-communications-2026-10-26"
+    },
+    {
+     "who": "Thales",
+     "what": "Thales가 2026년 3월 이미 사용 중인 5G SIM·eSIM에 카드 교체나 서비스 중단 없이 PQC 알고리즘을 무선(OTA)으로 설치하는 시연에 성공했습니다.",
+     "name": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/03/02/thales-remote-post-quantum-5g-sim-upgrade/"
+    }
+   ],
+   "opportunity": "SIM O/S의 PQC·KpqC 대응 로드맵 수립",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "PQC 대응 보안칩 공급사(Infineon 등), 공공·국방 PQC 전환 사업 주관 기관",
+    "model": "자사 SIM O/S에 PQC·KpqC 알고리즘과 원격 교체 기능을 넣어 공공·국방·IoT용 보안 SIM으로 공급",
+    "next": "현재 SIM 칩 공급사의 PQC 지원 일정과 과기정통부·KISA의 2027년 PQC 시범전환 사업 공고 여부를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Infineon",
+     "role": "주체",
+     "country": "독일"
+    },
+    {
+     "name": "IDEMIA",
+     "role": "사례",
+     "country": "프랑스"
+    },
+    {
+     "name": "KT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Thales",
+     "role": "사례",
+     "country": "프랑스"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bisinfotech",
+     "url": "https://www.bisinfotech.com/infineon-sees-growth-in-pqc-ready-solutions-amidst-developing-security-requirements/"
+    },
+    {
+     "name": "VLSI Korea",
+     "url": "https://www.vlsi.kr/en/infineon-pqc-shipments-2031-flash-en/"
+    },
+    {
+     "name": "e4ds news",
+     "url": "https://www.e4ds.com/sub_view.asp?idx=24457"
+    }
+   ],
+   "refs": [
+    {
+     "title": "호찌민 메트로 1호선, JCB 비접촉 카드 탭 승차 도입",
+     "name": "Railway Gazette",
+     "url": "https://railwaygazette.com/vietnam/2026/12/23/contactless-payment-launched-on-ho-chi-minh-city-metro-line-1",
+     "note": "아시아 카드망의 동남아 지하철 오픈루프 진출, 2027년 1월 Apple Pay 추가"
+    },
+    {
+     "title": "카자흐스탄, 국민·외국인 대상 생체 디지털 신분 서비스 확대",
+     "name": "Biometric Update",
+     "url": "https://www.biometricupdate.com/202612/kazakhstan-expands-biometric-digital-id-services-for-citizens-and-foreign-nationals",
+     "note": "신분증 온라인 신청 시범 2027년 말까지 연장"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "agent_identity",
+   "headline": "AI 에이전트 결제 표준화로 열리는 에이전트 인증 시장",
+   "score": 4,
+   "lens": "제도",
+   "market": [
+    "금융위원회가 12월 1일 금융결제원에서 간담회를 열고 금융권 AX 추진 계획의 첫 과제로 AI 에이전트 결제 실증을 시작한다고 밝혔고, 금융결제원과 금융회사들이 AI 에이전트 결제 업무협약을 맺었습니다. 금융결제원은 에이전트 신원, 이용자 위임 권한, 거래조건 검증, 거래이력 관리를 담는 결제 표준 프로토콜을 만들고 업계와 개념 증명(PoC)을 거칩니다. 실증은 기획형 규제 샌드박스로 단계적으로 진행해 2027년 1월 본인 계좌 간 이체, 같은 해 하반기 저위험 금융상품 추천·가입을 검증하며, 자금을 보유하지 않고 이체·결제를 지시하는 '지급지시업'(가칭)을 2027년 상반기 전자금융거래법 개정으로 도입할 계획입니다.",
+    "공개된 자료에는 에이전트나 이용자를 어떤 수단으로 인증할지는 아직 나오지 않았습니다."
+   ],
+   "implications": [
+    "AI 에이전트가 사람 대신 결제를 지시하려면 '이 에이전트가 누구이고 무엇을 위임받았는가'를 증명하는 수단이 표준으로 정해져야 합니다. 표준이 쓰이는 단계(2027년)보다 만들어지는 지금이 인증 수단 공급자로 참여할 시점입니다."
+   ],
+   "ideas": [
+    "(스마트카드) SIM·eSIM 보안영역에 에이전트용 키를 보관하는 SIM O/S 애플릿을 만들면, 에이전트 신원을 휴대폰 회선과 하드웨어에 묶는 인증 수단으로 제안할 수 있습니다.",
+    "(국제 SMS·CPaaS) 에이전트가 거래를 실행하기 전 이용자 승인·알림을 받는 채널로 문자·RCS 승인 메시지를 공급하는 방안을 검토할 수 있습니다. 다만 SMS 인증을 줄이려는 흐름도 있어 보조 채널로 보는 것이 현실적입니다.",
+    "(MVNO) 본인확인된 회선 번호를 에이전트 서비스에 묶어 주는 '에이전트 전용 회선' 상품은 현재 역량은 없어 필요한 제도·투자부터 확인해야 합니다."
+   ],
+   "checks": [
+    "금융결제원 결제 표준 프로토콜 초안에 휴대폰 본인확인·SIM 기반 인증이 포함되는지, 통신 업계가 작업반에 참여할 수 있는지",
+    "2027년 1월 1단계 실증 참여사 명단과 인증 방식"
+   ],
+   "cases": [
+    {
+     "who": "TrueLayer",
+     "what": "영국 결제 기업 TrueLayer가 금융감독청(FCA) 샌드박스에서 Papa Johns의 AI 에이전트가 카드 정보나 은행 자격증명 없이 Lloyds 계좌에서 바로 주문 대금을 결제하게 하는 시험을 마쳤다고 2026년 11월 공개했습니다. 이용자가 은행 앱에서 한도를 정하고 은행이 이를 집행합니다.",
+     "name": "디지털투데이",
+     "url": "https://www.digitaltoday.co.kr/en/view/133139/ai-spending-limits-controlled-by-banks-uks-first-agentic-payment-test"
+    },
+    {
+     "who": "China Telecom·ZTE·Hengbao",
+     "what": "China Telecom이 ZTE, SIM 제조사 Hengbao 등과 SIM·eSIM 보안칩에 AI 에이전트 개인키를 저장하고 에이전트 신원을 가입자 번호에 묶는 다중 에이전트 보안 솔루션을 공개했습니다(2026년 11월 게시). 민감한 기능 호출에는 문자 승인을 거칩니다.",
+     "name": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/trusted-cross-device-multi-agent-collaboration-solution-leveraging-sim-esim-hardware-trust-root-against-emerging-ai-agent-security-threats-source/"
+    }
+   ],
+   "opportunity": "에이전트 결제 표준에 SIM 기반 인증 제안",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "금융결제원, 실증 참여 은행·카드사·간편결제사",
+    "model": "SIM O/S 애플릿 기반 에이전트 키 보관·서명 기능을 인증 수단으로 공급하고 회선당·발급당 수수료를 받는 구조",
+    "next": "금융결제원 결제 표준 작업반 참여 방법과 인증 수단 논의 일정을 확인합니다."
+   },
+   "players": [
+    {
+     "name": "금융결제원",
+     "role": "주체",
+     "country": "한국"
+    },
+    {
+     "name": "TrueLayer",
+     "role": "사례",
+     "country": "영국"
+    },
+    {
+     "name": "China Telecom",
+     "role": "사례",
+     "country": "중국"
+    },
+    {
+     "name": "ZTE",
+     "role": "사례",
+     "country": "중국"
+    },
+    {
+     "name": "Hengbao",
+     "role": "사례",
+     "country": "중국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "금융위원회",
+     "url": "https://fsc.go.kr/no010101/88286?curPage=1&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=sj&srchText="
+    },
+    {
+     "name": "비즈워치",
+     "url": "https://news.bizwatch.co.kr/article/finance/2026/12/01/0019"
+    },
+    {
+     "name": "PivotNews",
+     "url": "https://pivotnews.ai/finance/korean-clearing-house-and-16-financial-firms-to-pilot-ai"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Ant International 에이전트 모바일 프로토콜, Mastercard·Visa와 KYA 상호운용 협력",
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/apac/news-releases/ant-internationals-agentic-mobile-protocol-rolls-out-globally-with-wallets-and-acquirers-initiating-collaboration-on-kya-interoperability-framework-with-mastercard-and-visa-302876108.html",
+     "note": "카카오페이·토스 등 10개 지갑 참여, 에이전트 신원 확인(KYA) 국제 협력 흐름"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "THREAT_SIGNAL",
+   "topic": "voice_sms_substitution",
+   "headline": "은행 SMS OTP 퇴출 규제로 줄어드는 국제 인증 문자 수요",
+   "score": 4,
+   "lens": "제도",
+   "market": [
+    "대만 금융감독위원회(FSC)가 12월 7일 인터넷·모바일뱅킹의 비지정 계좌 이체(미리 등록하지 않은 계좌로 보내는 이체)에서 SMS 일회용 비밀번호(OTP)를 2027년 1분기 말 전후로 단계적으로 없애겠다고 밝혔다고 12월 8일 Business Next가 보도했습니다. 대체 수단으로 얼굴·지문 생체인증을 검토하고, 보험·증권사에도 OTP 사용 업무를 점검하게 했습니다.",
+    "계기는 악성 앱으로 피해자 휴대폰을 원격 조종해 은행 SMS OTP를 가로챈 사건으로, 형사경찰국은 11월 26일 비슷한 사건 100건 이상, 피해액 1,742만 대만달러 이상을 집계했습니다. 은행공회는 2027년 2월 전면 폐지와 단계 축소 중 방향을 정할 평가 결과를 낼 예정이며, 지정 계좌 이체·로그인은 아직 대상이 아닙니다."
+   ],
+   "impact": "OTP는 국제 A2P 문자에서 가장 크고 안정적인 물량입니다. 은행 규제가 SMS OTP를 생체인증·앱 인증·통신망 번호확인 API로 바꾸면, 해당 국가로 착신되는 인증 문자 물량과 그에 따른 국제 SMS 매출이 줄어듭니다.",
+   "affected": [
+    "국제통신"
+   ],
+   "implications": [
+    "금융 규제기관이 SMS OTP를 '보안이 약한 수단'으로 공식화하면 전환 속도는 시장 자율보다 빨라집니다. 대만 외에 태국도 같은 방향의 초안을 냈다는 점에서 아시아 금융권으로 번질 수 있습니다."
+   ],
+   "ideas": [
+    "(국제 SMS) 국가별 착신 문자 중 금융 OTP 비중을 파악해, 규제가 생긴 국가부터 물량 감소를 매출 계획에 반영하고 알림·마케팅·대화형 메시지로 물량 구성을 바꾸는 준비가 필요합니다.",
+    "(CPaaS 제휴) OTP를 대체하는 통신망 번호확인 API를 제휴 CPaaS 상품에 함께 넣어, 문자가 줄어도 같은 고객의 인증 지출을 API로 이어 받는 방안을 검토할 수 있습니다.",
+    "(국제 SMS) 은행 앱 인증이 막힌 고객용 예비 수단으로서 문자 수요는 남으므로, 보안을 강화한 문자 경로(발신번호 검증·위변조 차단)를 차별점으로 내세울 수 있습니다."
+   ],
+   "checks": [
+    "당사 국제 A2P 문자 중 금융 OTP 비중과 대만·태국 착신 물량",
+    "국내 금융당국의 SMS OTP 축소 검토 여부"
+   ],
+   "cases": [
+    {
+     "who": "태국 중앙은행",
+     "what": "태국 중앙은행이 이체·출금·한도 상향 등에서 SMS·이메일 OTP를 2차 인증 수단으로 쓰지 못하게 하고 앱 내 OTP·기기 결합 패스키로 바꾸는 규정 초안을 냈다고 2026년 11월 보도됐습니다.",
+     "name": "Modern Expat",
+     "url": "https://modernexpatmagazine.com/articles/thailand-sms-otp-bank-transfers-draft-rules-what-changes"
+    },
+    {
+     "who": "Tune Talk",
+     "what": "말레이시아 Tune Talk가 2026년 12월 Nokia Network as Code를 통해 GSMA Open Gateway 규격의 번호확인 API를 SMS OTP 대체 수단으로 은행·전자지갑·핀테크에 상용 공급하기 시작했습니다.",
+     "name": "Malaysian Wireless",
+     "url": "https://www.malaysianwireless.com/2026/12/tune-talk-number-verification-sms-otp/"
+    },
+    {
+     "who": "GSMA Intelligence",
+     "what": "기업의 SMS 인증 지출이 2024년 176억 달러에서 2029년 96억 달러로 줄고, 인증 문자 물량은 1.43조 건에서 약 8,380억 건으로 감소할 것이라고 2026년 11월 전망했습니다.",
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/telecom-services/gsma-sms-otp-revenue-to-fall-to-9-6-billion-by-2029-as-network-authentication-apis-target-14-billion-market-128648"
+    }
+   ],
+   "opportunity": "OTP 물량 감소 대비 API 결합 전환",
+   "opp_detail": {},
+   "players": [
+    {
+     "name": "Tune Talk",
+     "role": "사례",
+     "country": "말레이시아"
+    },
+    {
+     "name": "Nokia",
+     "role": "제휴",
+     "country": "핀란드"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Next",
+     "url": "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Apple, iPhone 20 Pro 전 모델 eSIM 전용 가능성(루머)",
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/15/apple-could-ditch-physical-sim-on-iphone-20-pro/",
+     "note": "확인되지 않은 전망 — 물리 SIM 수요 위협 참고"
+    }
+   ],
+   "follows": []
+  }
+ ]
+}
