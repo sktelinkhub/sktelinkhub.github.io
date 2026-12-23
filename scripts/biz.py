@@ -453,7 +453,8 @@ def _rel_line(h):
 
 
 def hcard(h, sigs, O, R):
-    """기회·위협 보드의 요약 카드. 상세는 가설별 보고서 페이지(biz/hypotheses/<id>.html)."""
+    """기회·위협 보드의 요약 카드. 상세는 가설별 보고서 페이지(biz/hypotheses/<id>.html).
+    판정 표시는 판정별 제목 줄에 있으므로 카드 안에는 넣지 않는다 (사용자 요청, 2026-12-23)."""
     v, cls = _verdict(h)
     mk = h.get("market") or {}
     nx = h.get("next") or {}
@@ -470,7 +471,7 @@ def hcard(h, sigs, O, R):
     else:
         foot = f'우리 리포트 사례 {len(sigs)}건'
     return (f'<article class="th-card hv-card hv-{cls}" id="h-{E(h["id"])}">'
-            f'<div class="bz-meta"><span class="hv-v hv-{cls}">{E(v)}</span><span class="bz-theme">{E(h.get("target", ""))}</span>{_chg_badge(h)}{chk}</div>'
+            f'<div class="bz-meta"><span class="bz-theme">{E(h.get("target", ""))}</span>{_chg_badge(h)}{chk}</div>'
             f'<h3><a href="{url}">{E(h["name"])}</a></h3>{body}'
             f'<p class="hv-foot"><span>{E(foot)}</span><a href="{url}">보고서 보기 →</a></p></article>')
 

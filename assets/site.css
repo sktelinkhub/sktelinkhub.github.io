@@ -611,7 +611,7 @@ a.is-read:hover{opacity:.85}
 .th-board .th-head{font-size:14px;margin:0}
 .th-board .th-head .op-upd{margin-left:6px}
 .th-board .th-sec{margin-top:22px}
-.th-board .th-sec>h2{font-size:17px;margin:0 0 6px;padding-bottom:6px}
+.th-board .th-sec>h2{font-size:17px;margin:0 0 14px;padding-bottom:8px}
 .th-board .th-sec>h2 small{font-size:12px;font-weight:400;color:var(--mute);margin-left:6px}
 .th-board .th-crit{margin:0 0 8px}
 .hv-ch{font-size:14px}
