@@ -84,7 +84,7 @@ def load_biz(root):
             it.update(id=f"{d['date']}-{50 + n}", theme=title, slug=slug, idate=d["date"], issue=d.get("issue", 0),
                       score=int(it.get("score", 3)), market=it.get("market", []) if isinstance(it.get("market"), list) else [it.get("market", "")],
                       implications=it.get("implications", []), cases=norm_cases(it.get("cases", "")), opportunity=it.get("opportunity", ""),
-                      opp_detail=it.get("opp_detail", {}) or {},
+                      opp_detail={k: (biz_name(v) if k == "target" else v) for k, v in (it.get("opp_detail", {}) or {}).items()},
                       players=[x for x in it.get("players", []) if isinstance(x, dict) and x.get("name")],
                       sources=it.get("sources", []), refs=it.get("refs", []), follows=it.get("follows", []),
                       lens=it.get("lens", ""), ideas=[x for x in (it.get("ideas") or []) if x], checks=[x for x in (it.get("checks") or []) if x],
