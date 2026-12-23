@@ -88,7 +88,7 @@ def load_biz(root):
                       players=[x for x in it.get("players", []) if isinstance(x, dict) and x.get("name")],
                       sources=it.get("sources", []), refs=it.get("refs", []), follows=it.get("follows", []),
                       lens=it.get("lens", ""), ideas=[x for x in (it.get("ideas") or []) if x], checks=[x for x in (it.get("checks") or []) if x],
-                      impact=it.get("impact", ""), affected=it.get("affected") or [])
+                      impact=it.get("impact", ""), affected=[biz_name(a) for a in (it.get("affected") or [])])
             d["items"].append(it)
         d["items"].sort(key=lambda x: x["id"])
         issues.append(d)
@@ -348,13 +348,25 @@ THREAT_ORDER = ["현실화 중", "더 지켜봄", "검증 전", "기각"]
 
 def is_threat(h):
     return h.get("kind") == "위협"
-HYP_TARGETS = ["로밍·eSIM", "국제전화", "위성", "알뜰폰", "Smart Card"]
+HYP_TARGETS = ["로밍·eSIM", "국제전화", "위성", "MVNO", "Smart Card"]
 
 
 def load_hyps(root):
     """data/meta/hypotheses.json (기회 가설 보드). 구조는 docs/opportunity-hypotheses.md."""
     p = os.path.join(root, "data", "meta", "hypotheses.json")
-    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    H = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    for h in H.get("hypotheses", []):
+        h["target"] = biz_name(h.get("target", ""))
+        h["biz"] = [biz_name(b) for b in (h.get("biz") or [])]
+    return H
+
+
+# 우리 사업 표기: '알뜰폰'이 아니라 'MVNO' (사용자 요청, 2026-12-23)
+BIZ_NAME = {"알뜰폰": "MVNO"}
+
+
+def biz_name(x):
+    return BIZ_NAME.get(x, x)
 
 
 def _md(d):
