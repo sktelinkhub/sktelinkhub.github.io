@@ -569,14 +569,13 @@ def build_opps(B, all_items, tabs_def, counts, nplayers, L):
     def grid(lst):
         lst = sorted(lst, key=lambda h: (-(len(h.get("market", {}).get("cases") or [])), -len(h.get("signals", []))))
         cards = "".join(hcard(h, sigs_of(h), O, R) for h in lst)
-        # 판정별 3장씩 좌우 이동 (사용자 요청, 2026-12-23). 3장 이하면 버튼 없음.
-        if len(lst) <= 3:
-            return "", '<div class="th-grid">' + cards + "</div>"
+        # 판정별 3장씩 좌우 이동 (사용자 요청, 2026-12-23).
+        # 3장 이하여도 같은 틀(양옆 버튼 자리·같은 카드 폭)로 보여 준다 (사용자 요청, 2026-12-23).
         # 버튼은 카드 줄 왼쪽 끝·오른쪽 끝에 (사용자 요청, 2026-12-23). 제목 줄에는 위치(1–3 / N)만.
-        nav = f'<span class="hv-nav"><span class="hv-pos">1–3 / {len(lst)}</span></span>'
+        nav = f'<span class="hv-nav"><span class="hv-pos">1–{min(3, len(lst))} / {len(lst)}</span></span>'
         return nav, ('<div class="hv-carw"><button type="button" class="hv-side hv-prev" aria-label="이전 가설" disabled><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
                      '<div class="th-grid hv-track" tabindex="0">' + cards + '</div>'
-                     '<button type="button" class="hv-side hv-next" aria-label="다음 가설"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>')
+                     f'<button type="button" class="hv-side hv-next" aria-label="다음 가설"{" disabled" if len(lst) <= 3 else ""}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>')
     desc = {"추진 검토": "시장에서 여러 사업자의 실제 출시가 확인되고, 우리 사업과 연결 경로가 분명한 가설",
             "현실화 중": "우리 사업을 잠식하는 흐름이 실제 사례로 확인되어 대응 준비가 필요한 위협",
             "더 지켜봄": "사례가 아직 적거나 시범·발표 단계이거나, 반대 근거가 무시하기 어려운 가설",
