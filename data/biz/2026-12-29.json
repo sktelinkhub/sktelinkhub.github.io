@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-29",
+ "issue": 21,
+ "range": "2026.12.28 ~ 12.29",
+ "themes": [
+  {
+   "key": "MVNO",
+   "topic": "cross_industry",
+   "headline": "커넥티드카 회선 급증에 따른 MVNO 성장 축의 IoT 이동",
+   "score": 3,
+   "market": [
+    "디지털데일리가 12월 28일 과학기술정보통신부의 10월 무선통신서비스 가입 현황을 분석해, 국내 알뜰폰 회선 가운데 IoT 회선(1,056만 446개)이 휴대폰 회선(1,054만 2,218개)을 처음으로 앞질렀다고 보도했습니다. 전체 알뜰폰 회선 2,123만 8,159개 중 IoT 비중은 49.7%이며, IoT 회선은 1년 새 134만 4,464개(14.6%) 늘었습니다. 1년 전만 해도 휴대폰 회선이 112만 개 이상 많았습니다.",
+    "증가분의 96.4%는 차량관제 회선(965만 2,301개, 1년 새 15.5% 증가)에서 나왔고, 기사는 완성차 업체들이 커넥티드카 서비스를 넓히며 알뜰폰 사업에 잇따라 들어온 것을 주된 원인으로 꼽았습니다. 알뜰폰 IoT 회선은 2020년 말 280만 개에서 2025년 말 942만 개로 늘었습니다. 해외에서도 러시아 T2가 전기차 Atom 전 차종에 eSIM 프로필을 기본 탑재하는 등, 차량을 처음부터 통신 회선이 붙은 상품으로 파는 방식이 넓어지고 있습니다. 다만 이번 통계는 회선 수 기준이며 회선당 매출은 공개되지 않았습니다."
+   ],
+   "implications": [
+    "국내 MVNO 회선 성장이 소비자 휴대폰이 아니라 완성차의 B2B 회선에서 나오고 있습니다. 회선 수만으로는 소매 MVNO의 경쟁력을 판단하기 어려워졌고, 휴대폰 회선 시장은 정체 속에서 요금·부가서비스 경쟁이 더 중요해집니다.",
+    "차량에 eSIM을 기본 탑재하고 원격으로 통신사 프로필을 바꾸는 방식(SGP.32)이 퍼지면, IoT 회선 도매에는 회선 공급과 함께 원격 프로필 관리·회선 관제 역량이 요구됩니다. SK텔링크 MVNO는 휴대폰 회선과 별도로 완성차·모빌리티·물류 IoT 회선 수요를 사업 단위로 볼지 검토할 수 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "T2·Kama",
+     "what": "러시아 통신사 T2가 2026년 4월 Kama가 개발한 전기차 Atom의 모든 사양에 eSIM 프로필을 기본 탑재해, 실물 SIM 없이 출고 때부터 배터리 상태 원격 점검·무선 소프트웨어 업데이트·내비게이션을 쓰도록 했습니다. 차량 기술 데이터와 이용자 트래픽은 별도 채널로 나눴습니다.",
+     "name": "Alertify",
+     "url": "https://alertify.eu/atom-ev-esim-car-connectivity/"
+    },
+    {
+     "who": "Tesla",
+     "what": "테슬라코리아는 2020년 4월 차량 내장 LTE 모뎀으로 실시간 교통정보·음악·영상 스트리밍을 제공하기 위해 기간통신사업을 신고했습니다. 비통신 기업이 제품에 딸린 통신 서비스를 신고만으로 할 수 있게 한 제도 완화 이후 첫 사례였습니다.",
+     "name": "아이뉴스24",
+     "url": "https://www.inews24.com/view/1261254"
+    },
+    {
+     "who": "Soracom",
+     "what": "Soracom은 2024년 10월 GSMA SGP.32 표준으로 완성차가 차량에 통신사 프로필을 원격으로 내려보내거나 소유자가 고르게 하는 커넥티드카 전략을 내놨습니다. 나라마다 통신사와 따로 연동하느라 수개월이 걸리던 문제를 줄이는 것이 목표라고 밝혔습니다.",
+     "name": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366613557/Soracom-brings-connected-car-strategy-into-higher-gear"
+    }
+   ],
+   "opportunity": "완성차·모빌리티 IoT 회선 도매 수요 검토",
+   "opp_detail": {
+    "target": "MVNO",
+    "partner": "완성차·모빌리티·물류 기업, IoT eSIM(SGP.32) 원격 관리 플랫폼 사업자",
+    "model": "차량·기기용 IoT 회선을 도매 요금제로 공급하고 회선 관제·원격 프로필 관리를 묶어 월 회선료를 받는 B2B 구조",
+    "next": "SK텔링크 MVNO 회선 중 IoT 비중과 차량관제 회선의 도매 조건(망 도매대가·관리 요구사항)을 점검합니다."
+   },
+   "players": [
+    {
+     "name": "T2",
+     "role": "사례",
+     "country": "러시아"
+    },
+    {
+     "name": "Kama",
+     "role": "사례",
+     "country": "러시아"
+    },
+    {
+     "name": "Tesla",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "Soracom",
+     "role": "사례",
+     "country": "일본"
+    }
+   ],
+   "sources": [
+    {
+     "name": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026122816282762788"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "satellite_vertical",
+   "headline": "완성차 자체 위성 IoT망으로 열리는 차량·선박 위성 회선 시장",
+   "score": 3,
+   "lens": "산업 구조",
+   "market": [
+    "중국 지리(Geely) 계열 위성 사업자 Geespace가 12월 27일 산둥성 하이양 앞바다에서 Smart Dragon-3 로켓으로 위성 12기를 쏘아 올려, 저궤도(LEO) 위성 IoT망 'GEESATCOM' 1단계 72기를 완성했다고 CarNewsChina·ZDNet Korea·Developing Telecoms가 12월 27~28일 보도했습니다. 북위 60도~남위 60도 사이를 덮으며, 하루 4억 5천만 건 통신과 2천만 이용자를 처리할 수 있다고 밝혔습니다(64기 때는 하루 3억 4천만 건).",
+    "이 망은 광대역이 아니라 전송 한 번에 최대 1,930바이트를 보내는 저용량 IoT망으로, 위치 보고·설비 상태·긴급 연락에 쓰입니다. 지리의 Galaxy 'Battleship 700' SUV(10월 10일 출시)에 공장 출고 단계부터 탑재됐고, 어선·에너지·물류·재난 대응 분야를 노립니다. 중국 공업정보화부는 8월 위성 IoT 2년 상업 시범을 승인했습니다. Geespace는 20여 개국 통신사와 협력한다고 밝혔으며 말레이시아 Altel, 오만 Azyan Telecom, 콜롬비아 Bansat 등이 현지 파트너입니다. 2단계로 IoT NTN·휴대폰 직접 연결(D2D)용 위성 264기를 계획하고 있습니다."
+   ],
+   "implications": [
+    "위성 IoT가 위성 전문 사업자뿐 아니라 완성차 그룹의 자체 인프라에서도 나오고 있습니다. 차량 판매와 회선을 묶는 구조라, 각국 통신사·재판매사는 망을 직접 운영하기보다 현지 허가·판매 파트너로 참여하는 모델이 늘고 있습니다."
+   ],
+   "ideas": [
+    "(위성통신) 스타링크 재판매가 대용량 회선 중심이라면, 선박 위치 보고·어선 긴급 연락·원격 설비 상태처럼 데이터가 아주 적은 '위성 IoT 회선'은 별도 상품군이 될 수 있습니다. 국내에서는 KT SAT이 이미 Skylo 판매권을 확보해, 검토 시점을 늦추지 않는 편이 낫습니다.",
+    "(MVNO) 국내 알뜰폰 IoT 회선 대부분이 차량관제 회선인 만큼, 지상망이 끊기는 곳에서 위성으로 넘어가는 '지상+위성 차량 회선'을 완성차·물류 고객에게 제안하는 방안을 생각해 볼 수 있습니다. 현재 위성 IoT 역량은 없어 제휴 대상과 필요한 투자부터 확인해야 합니다.",
+    "(스마트카드) 표준 NB-IoT NTN 방식이 퍼지면 IoT SIM·eSIM 하나로 지상망과 위성을 오가게 되어, 위성 IoT 단말용 SIM 공급과 SIM O/S의 망 전환 기능이 새 요구사항이 될 수 있습니다."
+   ],
+   "checks": [
+    "Geespace가 한국에서 현지 파트너나 서비스 허가를 추진하는지, 국내 위성 IoT 주파수·제도가 어떻게 정해지는지 확인해야 합니다.",
+    "중국 위성망을 국내 공공·해양 고객이 보안상 받아들일 수 있는지(지상국 위치·데이터 경로) 확인해야 합니다."
+   ],
+   "cases": [
+    {
+     "who": "Iridium",
+     "what": "Iridium은 2026년 11월 17일 저궤도 위성 66기로 3GPP 표준 NB-IoT 기반 'NTN Direct' 서비스를 개통했고, Deutsche Telekom IoT·Vodafone IoT 등이 협력사로 참여했습니다.",
+     "name": "Orbital Wire",
+     "url": "https://orbital-wire.com/satellite-infrastructure/iridium-launches-ntn-direct-nb-iot-satellite-service/"
+    },
+    {
+     "who": "KT SAT·Skylo",
+     "what": "KT SAT이 2026년 11월 11일 Skylo와 계약해 Skylo 위성 IoT(NTN)의 국내 재판매권을 확보했습니다.",
+     "name": "뉴스토마토",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1320121"
+    }
+   ],
+   "opportunity": "저용량 위성 IoT 회선 상품군 검토",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "위성 IoT 사업자(Skylo·Iridium 등)와 해운·수산·물류·완성차 고객",
+    "model": "위성 IoT 회선을 재판매하고 단말·SIM·관제 화면을 묶어 회선당 월 요금을 받는 구조",
+    "next": "기존 스타링크 고객(선박·현장)을 대상으로 위치 보고·설비 감시용 저용량 위성 회선 수요와 기대 요금을 조사합니다."
+   },
+   "players": [
+    {
+     "name": "Geespace",
+     "role": "주체",
+     "country": "중국"
+    },
+    {
+     "name": "Altel",
+     "role": "제휴",
+     "country": "말레이시아"
+    },
+    {
+     "name": "Azyan Telecom",
+     "role": "제휴",
+     "country": "오만"
+    },
+    {
+     "name": "Bansat",
+     "role": "제휴",
+     "country": "콜롬비아"
+    },
+    {
+     "name": "Iridium",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "KT SAT",
+     "role": "사례",
+     "country": "한국"
+    },
+    {
+     "name": "Skylo",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CarNewsChina",
+     "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet/"
+    },
+    {
+     "name": "ZDNet Korea",
+     "url": "https://zdnet.co.kr/view/?no=20261228100702"
+    },
+    {
+     "name": "Developing Telecoms",
+     "url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21338-chinas-geespace-completes-first-phase-of-leo-satellite-iot-constellation.html"
+    }
+   ],
+   "refs": [
+    {
+     "title": "케이뱅크, 국내 거주 외국인 전용 금융 서비스 출시",
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers",
+     "note": "200여 개국 외국인이 앱으로 계좌 개설, 2027년 1분기 70개국 해외송금 예정(인구·사회 렌즈: 외국인 거주자 금융 수요)"
+    },
+    {
+     "title": "KG파이낸셜, 휴대폰 본인인증 기반 외국인 선불카드에 교통 기능 결합",
+     "name": "Digital Today",
+     "url": "https://www.digitaltoday.co.kr/en/view/138890/kg-financial-expands-financial-services-for-foreign-residents-in-south-korea-launches-dedicated-prepaid-card",
+     "note": "외국인 구인·비자 플랫폼과 제휴, 휴대폰 본인 명의 인증으로 발급하고 버스·지하철 선불 교통 기능 추가(12월 14일)"
+    }
+   ],
+   "follows": [
+    "2026-12-18-52"
+   ]
+  },
+  {
+   "key": "THREAT_SIGNAL",
+   "topic": "regulation_burden",
+   "headline": "중국 국제 착신 기본 차단에 따른 대중국 국제전화 물량 감소",
+   "score": 4,
+   "lens": "사고·위협",
+   "market": [
+    "China Mobile 베이징 법인이 12월 24일부터 가입자의 해외(국제·홍콩·마카오·대만) 발신 전화와 문자 수신 기능을 차례로 끄기 시작했다고 12월 25일 알렸고, IT之家·봉황망 등이 이를 보도했습니다. 해외 통신사기 위험을 줄이기 위한 조치이며, 필요한 이용자는 10086에 'KTGJLH'(전화)·'KTGJDX'(문자)를 보내거나 앱·고객센터·매장에서 다시 켤 수 있습니다.",
+    "Sohu·Sing Tao 보도에 따르면 광둥 China Mobile은 12월 19일부터 안내 문자를 보내 48시간 안에 답하지 않으면 기능을 끄고 있고, 베이징 China Unicom도 12월 28일부터 같은 방식을 시행합니다. 톈진 China Mobile은 8월부터 요금제 변경 고객, 12월부터 24개월간 쓰지 않은 고객의 기능을 껐습니다. China Telecom 등은 주로 이용자가 신청하는 차단을 제공합니다. 시나 테크(12월 28일)는 대형 통신사가 이렇게 기본값을 바꾼 것은 처음이라고 짚었고, Sing Tao는 해외 플랫폼 인증번호를 받아야 하는 이용자가 영향을 받는다고 전했습니다."
+   ],
+   "implications": [
+    "사기 방지를 이유로 한 '수신 측 기본 차단'은 발신 쪽 사업자가 경로 품질을 아무리 관리해도 막을 수 없는 물량 감소 요인입니다. 국제 음성·문자 도매에서는 국가별 착신 정책 변화를 일찍 파악해 고객 안내와 정산 대응을 준비하는 일이 매출 방어 수단이 되고 있습니다."
+   ],
+   "impact": "한국에서 중국 휴대폰으로 거는 국제전화와 보내는 국제 SMS(인증·알림 문자 포함)가, 수신자가 기능을 다시 켜지 않으면 착신 단계에서 막혀 완료 호와 전송 물량이 줄 수 있습니다. 차단을 겪은 이용자가 메신저로 옮겨 가면 감소가 굳어질 수 있습니다.",
+   "affected": [
+    "국제통신"
+   ],
+   "ideas": [
+    "(국제전화) 중국 착신 구간의 응답률(ASR)·완료율을 12월 말 전후로 비교해 지역별로 따로 관리하고, 줄어든 부분이 품질 장애가 아니라 수신 측 차단임을 고객·제휴사에 설명할 근거를 마련합니다.",
+    "(국제 SMS) 중국 번호로 인증·알림 문자를 보내는 기업 고객에게 전송 실패 사유를 구분해 알려 주고, 중국 현지 발송 경로나 메신저 채널을 함께 제공하는 CPaaS 제휴 상품을 검토합니다.",
+    "(국제전화) 국내 중국인 이용자에게 '중국 가족이 해외 수신 기능을 다시 켜는 방법'을 안내하는 고객 공지를 검토할 만합니다."
+   ],
+   "checks": [
+    "기본 차단이 다른 성(省)과 China Telecom까지 넓어지는지, 다시 켜는 이용자 비율이 얼마인지 확인해야 합니다.",
+    "SK텔링크의 한국→중국 국제전화·국제 SMS 완료율이 12월 하순 이후 실제로 떨어지는지 내부 데이터로 확인해야 합니다."
+   ],
+   "cases": [
+    {
+     "who": "China Mobile·China Telecom·China Unicom",
+     "what": "미국 FCC가 2026년 11월 19일 중국 3대 통신사가 미국 전화번호를 직접 받지 못하게 하는 규칙을 채택했고, 중국 상무부가 11월 22일 반발했습니다. 전화번호 자원이 보안·외교 갈등의 대상이 되고 있습니다.",
+     "name": "MEF",
+     "url": "https://mobileecosystemforum.com/2026/12/01/us-china-dispute-puts-phone-numbers-on-the-cybersecurity-frontline/"
+    },
+    {
+     "who": "GSMA",
+     "what": "GSMA Intelligence는 SMS 인증 트래픽이 2024년 1조 4,300억 건에서 2029년 8,380억 건으로, 기업의 SMS OTP 지출이 176억 달러에서 96억 달러로 줄 것으로 내다봤다고 2026년 11월 9일 전해졌습니다.",
+     "name": "TelecomLead",
+     "url": "https://telecomlead.com/telecom-services/gsma-sms-otp-revenue-to-fall-to-9-6-billion-by-2029-as-network-authentication-apis-target-14-billion-market-128648"
+    }
+   ],
+   "opportunity": "대중국 착신 지표 분리 관리와 고객 안내",
+   "opp_detail": {},
+   "players": [
+    {
+     "name": "China Mobile",
+     "role": "주체",
+     "country": "중국"
+    },
+    {
+     "name": "China Unicom",
+     "role": "주체",
+     "country": "중국"
+    },
+    {
+     "name": "China Telecom",
+     "role": "사례",
+     "country": "중국"
+    },
+    {
+     "name": "GSMA",
+     "role": "사례",
+     "country": "글로벌"
+    }
+   ],
+   "sources": [
+    {
+     "name": "봉황망(IT之家)",
+     "url": "https://tech.ifeng.com/c/8z9TbnAlI7V"
+    },
+    {
+     "name": "Sohu",
+     "url": "https://www.sohu.com/a/1120112801_114988"
+    },
+    {
+     "name": "Sing Tao USA",
+     "url": "https://www.singtaousa.com/2026/12/26/news/china/overseas-calls-sms-china-opt-in/"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  }
+ ]
+}
