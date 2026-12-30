@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-31",
+ "issue": 23,
+ "range": "2026.12.30 ~ 12.31",
+ "themes": [
+  {
+   "key": "INTL_COMM",
+   "topic": "roaming",
+   "headline": "은행 앱 제로레이팅 결합을 통한 해외 로밍 이탈 방어",
+   "score": 3,
+   "market": [
+    "이집트 통신사 Orange Egypt가 은행 Banque Misr 고객이 해외에서 이 은행의 모바일뱅킹 앱을 쓸 때 데이터 요금을 받지 않는 서비스를 12월 31일부터 시작한다고 12월 30일 Egypt Daily News 등이 보도했습니다. 기간 한정 행사로 종료일은 공개되지 않았고, 무과금 대상은 은행 앱 데이터뿐이며 검색·메신저·동영상 이용은 기존 요금제와 로밍 조건을 따릅니다.",
+    "이 상품은 이집트 은행들의 보안 조치에 맞춘 것입니다. Banque Misr는 12월 28일부터 해외에서 앱을 쓰려면 국제 로밍을 켠 이집트 통신사 SIM으로 접속해야 한다고 밝혔고, National Bank of Egypt와 CIB도 같은 조건을 내걸었습니다. CIB는 모바일 앱뿐 아니라 인터넷뱅킹에도 적용합니다. 은행들은 사기·사이버 공격에 대비한 예방 조치라고 설명했고, 기간은 밝히지 않았습니다. 현지 SIM만 쓰는 해외 거주 이집트인이 가장 큰 영향을 받으며, 이집트 중앙은행 기준 2025/2026 회계연도 해외 송금액은 473억 달러로 사상 최대였습니다. Orange가 비용을 어떻게 보전하는지, 다른 은행 앱도 포함되는지는 공식 확인되지 않았습니다."
+   ],
+   "implications": [
+    "금융 서비스가 사기 방지를 위해 '자국 SIM + 로밍'을 접속 조건으로 삼으면서, 해외 체류자가 현지 SIM이나 여행 eSIM을 쓰더라도 자국 회선을 계속 켜 둘 이유가 생겼습니다. 통신사는 이 회선을 특정 앱 데이터 무과금(제로레이팅)으로 묶어 로밍 이탈을 막는 결합 상품으로 대응하고 있습니다.",
+    "인도의 메신저 SIM 바인딩(2027년 1월 1일 시행)처럼 서비스 접속을 실제 SIM에 묶는 흐름이 이어지면, 해외 로밍 회선으로 받는 인증 문자와 회선 유지 수요가 함께 늘 수 있습니다. SK텔링크는 해외 로밍 가입자에게 가는 국제 SMS 인증 문자의 전달 품질과, MVNO 가입자의 출국 기간 회선 유지 상품을 점검할 필요가 있습니다."
+   ],
+   "cases": [
+    {
+     "who": "Banque Misr",
+     "what": "12월 28일부터 해외에서 디지털 앱을 쓰려면 국제 로밍을 켠 이집트 통신사 SIM이 있어야 하도록 바꿨습니다. 국내 이용자는 영향이 없고, 해외 거주자는 계좌만으로는 조건을 채울 수 없습니다.",
+     "name": "TechCocoon",
+     "url": "https://techcocoon.org/blog/nbe-banque-misr-cib-restrict-banking-apps-abroad-egyptian-sim/"
+    },
+    {
+     "who": "National Bank of Egypt·CIB",
+     "what": "두 은행도 해외 앱 접속을 이집트 SIM과 로밍 조건으로 제한했고, CIB는 12월 29일 발표에서 인터넷뱅킹까지 같은 조건을 적용해 웹 접속으로 우회할 수 없게 했습니다.",
+     "name": "TechCocoon",
+     "url": "https://techcocoon.org/blog/nbe-banque-misr-cib-restrict-banking-apps-abroad-egyptian-sim/"
+    },
+    {
+     "who": "WhatsApp",
+     "what": "인도 통신부 지시로 2027년 1월 1일부터 WhatsApp·Telegram 등은 가입 SIM이 폰에 있어야 새 계정을 만들 수 있고, 최소 24시간마다 SIM을 다시 확인해야 합니다. 업계는 해외 체류 인도인(약 3,440만 명)이 인도 SIM을 듀얼 SIM 슬롯에 계속 꽂아 둬야 할 수 있다고 봤습니다.",
+     "name": "ThePrint",
+     "url": "https://theprint.in/tech/sim-binding-from-1-january-faster-tracing-of-cybercriminals-but-crores-of-nris-could-be-affected/3132138/"
+    }
+   ],
+   "opportunity": "해외 체류 고객 회선 유지형 로밍·인증 문자 결합",
+   "opp_detail": {
+    "target": "MVNO",
+    "partner": "해외 접속 시 SIM·로밍 확인을 도입하는 국내 은행·핀테크, 국제 SMS 제휴 CPaaS",
+    "model": "MVNO 가입자의 출국 기간 회선 유지 요금(저가 로밍 + 특정 금융 앱 데이터 무과금)을 금융사와 비용을 나눠 내는 제휴 상품으로 만들고, 해외 로밍 가입자 대상 인증 문자는 국제 SMS로 전달해 건당 수익을 얻는 구조입니다.",
+    "next": "국내 금융사가 해외 접속 때 SIM·로밍 확인을 도입하는지와, MVNO 로밍 원가에서 특정 앱 데이터 무과금이 가능한지 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Orange Egypt",
+     "role": "주체",
+     "country": "이집트"
+    },
+    {
+     "name": "Banque Misr",
+     "role": "제휴",
+     "country": "이집트"
+    },
+    {
+     "name": "National Bank of Egypt",
+     "role": "사례",
+     "country": "이집트"
+    },
+    {
+     "name": "CIB",
+     "role": "사례",
+     "country": "이집트"
+    },
+    {
+     "name": "WhatsApp",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Egypt Daily News",
+     "url": "https://egyptdailynews.com/banque-misr-and-orange-offer-free-overseas-data/"
+    },
+    {
+     "name": "News for Agent",
+     "url": "https://newsforagent.com/news/2026-12-30/banque-misr-orange-egypt-free-roaming-apps"
+    },
+    {
+     "name": "TechCocoon",
+     "url": "https://techcocoon.org/blog/nbe-banque-misr-cib-restrict-banking-apps-abroad-egyptian-sim/"
+    }
+   ],
+   "refs": [
+    {
+     "title": "해외여행 통신 eSIM 39%로 로밍(32%) 첫 추월…출장객은 로밍 47%",
+     "name": "Edaily",
+     "url": "https://en.edaily.co.kr/news/eda202612285299/",
+     "note": "번호 유지가 필요한 출장객은 여전히 로밍을 더 쓰고, 통신3사는 로밍 락인 상품을 늘리는 중"
+    }
+   ],
+   "follows": []
+  },
+  {
+   "key": "SATELLITE",
+   "topic": "leo_b2b",
+   "headline": "GEO→LEO 백홀 전환으로 커지는 MNO 대상 위성 도매 수요",
+   "score": 3,
+   "market": [
+    "콜롬비아 정보통신부(MinTIC)·통신규제위원회(CRC)·전파청(ANE)이 규제 샌드박스로 Claro와 Starlink의 위성 통신 시험을 승인했다고 12월 29~30일(현지시간) TeleSemana·Infobae 등이 보도했습니다. Claro는 아마소나스주 라 초레라의 기존 4G 기지국을 지금 쓰는 정지궤도(GEO) 위성 대신 Eutelsat OneWeb 저궤도(LEO) 위성으로 코어망에 연결하고, GEO 회선은 예비로 남깁니다. 주민은 쓰던 휴대폰을 그대로 쓰고, 국내 로밍으로 이 기지국을 쓰는 다른 통신사 가입자도 시험에 포함됩니다.",
+    "Claro 시험은 6개월(기술 조정 3개월·실험 2개월·결과 정리 1개월)이며 다운로드·업로드 속도, 응답 시간, 응답 시간 편차, 데이터 손실 5개 지표를 잽니다. CRC가 15일마다 점검하고 장애가 심하면 GEO로 되돌리게 했습니다. Starlink는 푼사·이바게 등 5곳에 기존보다 용량이 약 6배인 차세대 지상국(게이트웨이)을 시험합니다. 경쟁당국(SIC)은 12월 21일 의견에서 Starlink에 주파수를 자동·우선 배정하지 말고, Claro에는 다른 통신사 가입자를 차별하지 않을 의무를 두라고 권고했습니다. 이번 승인은 시험일 뿐 새 상용 서비스는 허용되지 않으며, 휴대폰 직접 연결(D2D)은 별도 의견수렴이 진행 중입니다."
+   ],
+   "implications": [
+    "통신사가 오지 기지국의 GEO 백홀을 LEO로 바꾸고 GEO를 예비로 두는 방식이 늘면서, 위성 사업자에게는 소비자 단말이 아니라 MNO 기지국을 고객으로 삼는 B2B 도매 수요가 커지고 있습니다. 나미비아 MTC도 12월 OneWeb 기반 백홀을 도입했습니다.",
+    "규제기관이 샌드박스에서 지연·손실 같은 품질 지표를 직접 측정하게 하면서, LEO 백홀은 수치로 비교되는 사업이 되고 있습니다. SK텔링크는 스타링크 망 재판매를 기지국·현장 백홀처럼 사업자용 이중화 회선으로 넓힐 수 있는지 검토할 수 있습니다(재판매 계약상 허용 범위 확인 필요)."
+   ],
+   "cases": [
+    {
+     "who": "Claro",
+     "what": "콜롬비아 라 초레라의 4G 기지국 백홀을 GEO에서 Eutelsat OneWeb LEO로 바꾸는 6개월 시험을 승인받았고, GEO는 예비 회선으로 유지합니다.",
+     "name": "Infobae",
+     "url": "https://www.infobae.com/tecno/2026/12/30/starlink-y-claro-tienen-aval-para-probar-internet-satelital-en-colombia-que-significa-para-los-usuarios/"
+    },
+    {
+     "who": "MTC·Q-KON",
+     "what": "나미비아 1위 통신사 MTC는 Q-KON의 Twoobii-OneWeb 서비스로 광케이블·마이크로웨이브가 어려운 지역의 셀룰러 백홀을 바꿔 2G~4G 커버리지를 넓힙니다. 회사 발표 기준 기지국당 최대 100Mbps, 지연 50ms 미만이며 12월 20일 공개됐습니다.",
+     "name": "Space in Africa",
+     "url": "https://spaceinafrica.com/2026/12/20/eutelsat-brings-faster-mobile-backhaul-to-remote-namibia-through-q-kon-and-mtc/"
+    },
+    {
+     "who": "Starlink",
+     "what": "같은 콜롬비아 샌드박스에서 5개 지역에 차세대 지상국을 설치해 용량을 시험합니다. 지상국 한 곳의 전송 용량이 이전 세대의 약 6배라고 소개됐습니다.",
+     "name": "TeleSemana",
+     "url": "https://www.telesemana.com/blog/2026/12/29/luz-verde-al-sandbox-regulatorio-que-habilita-a-starlink-y-a-claro-a-realizar-pruebas-satelitales-en-colombia/"
+    }
+   ],
+   "opportunity": "스타링크 기반 사업자용 백홀·이중화 상품 검토",
+   "opp_detail": {
+    "target": "위성",
+    "partner": "도서·산간 기지국을 운영하는 국내 통신사, 해양·건설·전력 현장 사업자",
+    "model": "스타링크 망 재판매를 기지국·현장 백홀용 B2B 회선으로 묶고, 기존 유선·GEO 회선과 병행하는 이중화 상품으로 월정액을 받는 구조입니다.",
+    "next": "스타링크 재판매 계약에서 사업자 백홀 용도가 허용되는지와 국내 도서 지역 기지국의 백홀 대체 수요를 확인합니다."
+   },
+   "players": [
+    {
+     "name": "Claro",
+     "role": "주체",
+     "country": "콜롬비아"
+    },
+    {
+     "name": "Eutelsat",
+     "role": "제휴",
+     "country": "유럽"
+    },
+    {
+     "name": "Starlink",
+     "role": "사례",
+     "country": "미국"
+    },
+    {
+     "name": "MTC",
+     "role": "사례",
+     "country": "나미비아"
+    },
+    {
+     "name": "Q-KON",
+     "role": "사례",
+     "country": "남아공"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TeleSemana",
+     "url": "https://www.telesemana.com/blog/2026/12/29/luz-verde-al-sandbox-regulatorio-que-habilita-a-starlink-y-a-claro-a-realizar-pruebas-satelitales-en-colombia/"
+    },
+    {
+     "name": "Infobae",
+     "url": "https://www.infobae.com/tecno/2026/12/30/starlink-y-claro-tienen-aval-para-probar-internet-satelital-en-colombia-que-significa-para-los-usuarios/"
+    },
+    {
+     "name": "El Fondo",
+     "url": "https://www.el-fondo.com/en/news/claro-gets-colombia-approval-to-test-satellite-internet"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "EMERGING_OPPORTUNITY",
+   "topic": "digital_identity",
+   "lens": "제도",
+   "headline": "기존 회선 재인증 의무화로 열리는 SIM 신원확인 시장",
+   "score": 3,
+   "market": [
+    "일본 총무성이 12월 21일 휴대전화 부정이용방지법 시행규칙 개정안을 공개해, 문자(SMS) 기능이 있는 데이터 전용 SIM도 2027년 4월 1일부터 계약 때 본인확인을 받게 하고 이미 쓰고 있는 미확인 회선은 2028년 4월 1일까지 확인을 마치게 했습니다. 확인에 응하지 않으면 통신사가 서비스를 멈출 수 있습니다. 개인당 음성 SIM과 SMS 데이터 SIM을 각각 5회선 넘게 계약하려 하면 정당한 용도가 확인되지 않는 한 거절할 수 있게 했고, 주소가 없는 단기체류 외국인은 여권번호 등으로 데이터 SIM을 개통할 수 있습니다. 의견수렴은 2027년 1월 25일까지입니다. 총무성은 다회선 계약의 재판매와 SNS 투자 사기·로맨스 스캠에 SMS 데이터 SIM이 악용된 점을 배경으로 들었습니다.",
+    "다른 나라도 기존 가입자까지 다시 확인하는 쪽으로 가고 있습니다. 브라질 통신규제청(Anatel)은 10월 말 MVNO를 포함한 모든 이동통신 사업자에 얼굴 인식·생체 여부 확인을 의무화하고, 기존 가입자(약 2억8천만 회선)는 2028년 12월 31일까지 재등록하게 했습니다. 러시아 디지털발전부는 온라인 SIM 구매 때 생체 정보나 전자서명으로 본인을 확인하게 하고, 통신사 시스템을 2026년 12월 31일까지 갖추게 할 계획이라고 12월 18일 보도됐습니다."
+   ],
+   "implications": [
+    "신규 개통뿐 아니라 이미 쓰는 회선까지 다시 확인하게 하는 규제가 일본·브라질에서 확정·추진되면서, 통신사와 MVNO에는 대량의 '기존 회선 재인증' 업무가 생깁니다. 신분증 IC 판독·얼굴 대조 같은 인증 수단과 이를 처리하는 운영 대행이 새 B2B 수요가 될 수 있습니다."
+   ],
+   "ideas": [
+    "(스마트카드) SIM O/S에 가입자 인증 상태를 안전하게 기록·조회하는 인증 애플릿을 올려, 재인증 의무가 생긴 해외 통신사·MVNO에 '규제 대응형 SIM'으로 제안하는 방안을 생각할 수 있습니다.",
+    "(MVNO) 외국인 선불 개통 제재와 전파사용료 감면 차등화에 대응하며 다듬는 본인확인 절차를 표준화해, 같은 의무를 지는 국내 중소 MVNO의 개통 인증 운영을 대행하는 사업으로 키울 수 있습니다. 대행 사업은 현재 역량이 없어 필요한 투자와 제도상 허용 여부부터 확인해야 합니다.",
+    "(국제 SMS) 일본 규제의 목적이 SMS 인증 악용 차단이므로, 인증 문자를 받는 번호가 실명 확인된 회선인지 함께 알려 주는 부가 서비스를 A2P 제휴사와 상품화할 여지가 있습니다."
+   ],
+   "checks": [
+    "한국에서도 데이터 전용 회선이나 기존 회선의 재인증을 강화하는 논의가 있는지 과기정통부·방미통위 동향을 확인해야 합니다.",
+    "일본 개정안이 1월 25일 의견수렴 뒤 원안대로 확정되는지, 일본 통신사·MVNO가 재인증을 어떤 수단(마이넘버카드 IC 판독 등)으로 처리하는지 확인해야 합니다."
+   ],
+   "cases": [
+    {
+     "who": "Anatel",
+     "what": "브라질 통신규제청은 10월 말 기술기준을 승인해 모든 이동통신 사업자(MVNO·재판매 포함)가 가입·재가입 때 얼굴 인식과 생체 여부 확인을 하게 했습니다. 신규 선불은 2027년 9월 30일, 기존 가입자 재등록은 2028년 12월 31일이 기한이고, 미확인 회선은 2029년 5월 해지됩니다.",
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/329855/20261102/brazil-sim-biometric-mandate-strains-eu-adequacy-before-anpd-finalizes-rules.htm"
+    },
+    {
+     "who": "러시아 디지털발전부",
+     "what": "온라인 SIM 구매 때 생체 정보나 강화된 전자서명으로 본인을 확인하도록 규칙을 강화하고, 통신사가 2026년 12월 31일까지 시스템을 갖추게 할 계획이라고 12월 18일 보도됐습니다. 생체 정보가 없는 eSIM 가입자는 감독기관에 보고하게 됩니다.",
+     "name": "vc.ru",
+     "url": "https://vc.ru/services/3331930-mincifry-uzhestochayut-pravila-pokupki-sim-kart"
+    }
+   ],
+   "opportunity": "회선 재인증 의무 대응 SIM·개통 인증 서비스",
+   "opp_detail": {
+    "target": "Smart Card",
+    "partner": "재인증 의무가 생긴 해외 통신사·MVNO, 본인확인(eKYC) 솔루션 기업",
+    "model": "SIM O/S 인증 기능을 얹은 SIM 공급과 eKYC 기업과의 개통 인증 제휴로, SIM 단가와 회선당 인증 수수료를 받는 구조입니다.",
+    "next": "일본·브라질 통신사가 재인증에 SIM 측 기능을 요구하는지, SIM 공급 입찰 조건을 확인합니다."
+   },
+   "players": [],
+   "sources": [
+    {
+     "name": "ケータイ Watch",
+     "url": "https://k-tai.watch.impress.co.jp/docs/news/2167353.html"
+    },
+    {
+     "name": "AppBank",
+     "url": "https://www.appbank.net/2026/12/25/iphone-news/3213866.php"
+    },
+    {
+     "name": "Selectra",
+     "url": "https://selectra.jp/telecom/news/data-sim-id-verification-required-april-2027"
+    }
+   ],
+   "refs": [],
+   "follows": []
+  },
+  {
+   "key": "THREAT_SIGNAL",
+   "topic": "supply_chain",
+   "lens": "지정학·공급망",
+   "headline": "성숙 공정·패키징 단가 인상에 따른 SIM·카드 칩 원가 압박",
+   "score": 3,
+   "market": [
+    "NXP가 11월 2일 자동차·산업·IoT용 일부 제품의 가격을 2027년 1월 1일부터 올린다는 올해 세 번째 인상 통지를 냈고, STMicroelectronics도 같은 날짜로 올해 네 번째 인상을 예고했다고 부품 유통 업계 매체 Utmel과 Amble Electronics가 전했습니다. 두 회사 모두 품목별 인상률은 공개하지 않았습니다.",
+    "윗단 원가도 오르고 있습니다. Utmel에 따르면 TSMC는 2027년 1월 주문부터 웨이퍼 가격을 3~6% 올리고 12·16·28nm 같은 성숙 공정은 최대 10%를 고객과 협의 중이며(닛케이 아시아 보도 인용), 패키징·테스트(OSAT) 견적은 10~30% 올랐습니다. Microchip은 11월 29일 고객 서한에서 2027년 가격 조정 가능성을 알리며 조기 주문을 요청했고 생산 주기는 16~20주라고 밝혔습니다. TokenPost는 10월 이후 10곳이 넘는 반도체 기업이 가격 인상을 통지했다고 전했습니다. 다만 이번 통지들이 보안칩·스마트카드 칩 품목을 명시하지는 않았습니다."
+   ],
+   "impact": "SIM·교통카드에 쓰이는 보안칩과 모듈은 성숙 공정과 후공정 비중이 커서, 칩 공급사가 오른 파운드리·패키징 원가를 넘기면 SK텔링크의 SIM·교통카드 제작 원가가 오를 수 있습니다. 통신사·교통카드사 납품가에 바로 반영하지 못하면 마진이 줄고, 칩 확보가 늦어지면 납기 위험도 생깁니다.",
+   "affected": [
+    "스마트카드"
+   ],
+   "implications": [
+    "AI 수요로 오른 파운드리·후공정 단가가 자동차·산업용 칩을 거쳐 범용 반도체 전반으로 번지고 있습니다. 칩 가격을 연 단위로 고정해 온 카드·SIM 제조는 원가 변동을 납품가에 연동하는 계약 조건을 갖추는 것이 중요해졌습니다."
+   ],
+   "ideas": [
+    "(스마트카드) 2027년 상반기 SIM·교통카드 칩 소요량을 공급사와 먼저 공유하고, 가격을 고정한 연간 할당 물량을 확보합니다.",
+    "(스마트카드) 통신사·교통카드사와의 납품 계약에 칩 원가 연동 조항이나 분기 단가 재협의 조건을 넣는 방안을 검토합니다.",
+    "(스마트카드) 보안칩 공급사를 복수화하고 같은 SIM O/S를 여러 칩에 올릴 수 있게 이식 준비를 해 두어, 특정 공급사의 인상·납기 지연에 대비합니다."
+   ],
+   "checks": [
+    "SK텔링크가 쓰는 SIM·교통카드 보안칩 공급사가 2027년 1월 가격 조정 대상인지, 인상 폭과 납기를 공급사에 확인해야 합니다.",
+    "보안칩에 쓰이는 공정·모듈 패키징이 이번 파운드리·OSAT 인상 대상에 실제로 포함되는지 확인해야 합니다."
+   ],
+   "cases": [
+    {
+     "who": "NXP",
+     "what": "11월 2일 2027년 1월 1일부터 적용되는 올해 세 번째 가격 조정을 통지했습니다. 대상은 자동차·산업·IoT의 일부 유통·직판 제품이며, 원자재·에너지·인건비·물류·윗단 제조 원가를 이유로 들었습니다.",
+     "name": "Utmel",
+     "url": "https://www.utmel.com/blog/news/semiconductor/nxp-s-third-letter-foundry-osat-pass-through-and-a-year-end-price-lock-checklist"
+    },
+    {
+     "who": "STMicroelectronics",
+     "what": "2027년 1월 1일부터 올해 네 번째 가격 인상을 적용합니다. 같은 자료는 Infineon·TI 등도 자동차용 MCU·전력·아날로그 칩 가격을 올렸다고 전했습니다.",
+     "name": "Amble Electronics",
+     "url": "https://ambleelec.com/en/NewsDetail/1538"
+    },
+    {
+     "who": "Microchip",
+     "what": "11월 29일 고객 서한에서 원가 압박이 큰 제품의 가격을 2027년에 조정할 수 있다고 알리고, 장기 주문 계획 공유와 조기 발주를 요청했습니다. 생산 주기는 16~20주이며 SMIC도 일부 생산능력 가격을 약 10% 올렸다고 보도됐습니다.",
+     "name": "The Inference",
+     "url": "https://theinference.org/article/microchip-asks-for-early-orders-and-flags-2027-price-rises-while-its-plants-run-half-empty"
+    }
+   ],
+   "opportunity": "칩 원가 연동 계약·보안칩 공급사 복수화",
+   "opp_detail": {},
+   "players": [
+    {
+     "name": "NXP",
+     "role": "주체",
+     "country": "네덜란드"
+    },
+    {
+     "name": "STMicroelectronics",
+     "role": "주체",
+     "country": "유럽"
+    },
+    {
+     "name": "Infineon",
+     "role": "사례",
+     "country": "독일"
+    },
+    {
+     "name": "TSMC",
+     "role": "사례",
+     "country": "대만"
+    },
+    {
+     "name": "Microchip",
+     "role": "사례",
+     "country": "미국"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Utmel",
+     "url": "https://www.utmel.com/blog/news/semiconductor/nxp-s-third-letter-foundry-osat-pass-through-and-a-year-end-price-lock-checklist"
+    },
+    {
+     "name": "Amble Electronics",
+     "url": "https://ambleelec.com/en/NewsDetail/1538"
+    },
+    {
+     "name": "The Inference",
+     "url": "https://theinference.org/article/microchip-asks-for-early-orders-and-flags-2027-price-rises-while-its-plants-run-half-empty"
+    }
+   ],
+   "refs": [
+    {
+     "title": "Semiconductor Firms Issue New Price-Increase Notices as Costs Rise",
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/business/72489",
+     "note": "10월 이후 NXP·ST·Microchip 등 10곳 넘는 반도체 기업이 가격 인상 통지"
+    }
+   ],
+   "follows": []
+  }
+ ]
+}
